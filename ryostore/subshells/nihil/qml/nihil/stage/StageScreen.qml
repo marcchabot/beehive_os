@@ -151,11 +151,22 @@ Scope {
             pace: 16
             onValueChanged: {
                 if (barShown.value.toFixed(2) === "0.00" || barShown.value.toFixed(2) === "1.00")
-                    console.info("[stage-dbg]", "spring=" + barShown.value.toFixed(3), "barWanted=" + stage.barWanted,
+                    console.warn("[stage-dbg]", "spring=" + barShown.value.toFixed(3), "barWanted=" + stage.barWanted,
                         "barOn=" + stage.barOn, "barOpen=" + (GlobalStates.barOpen ?? true), "full=" + stage.fullscreen,
                         "vis=" + stage.visibility, "outputs=" + stage.outputs.length, "edge=" + stage.edge,
                         "thick=" + NihilStyle.barThickness)
             }
+        }
+        Item {
+            property bool dbg: stage.barWanted
+            onDbgChanged: console.warn("[stage-dbg]", "barWanted ->", dbg)
+            Component.onCompleted: console.warn("[stage-dbg]",
+                "init barWanted=" + stage.barWanted, "barOn=" + stage.barOn,
+                "barOnComponents(nBar=" + stage.panelOn("nBar") + ", mods=" + (stage.nihil?.modules?.panel ?? true) +
+                ", barOpen=" + (GlobalStates.barOpen ?? true) + ")",
+                "fullscreen=" + stage.fullscreen, "onStage=" + NihilState.onStage,
+                "vis=" + stage.visibility, "widgetEdit=" + GlobalStates.widgetEditMode,
+                "outputs=" + stage.outputs.length, "inclOut=" + (stage.outputs.length === 0 || stage.outputs.includes(stage.output)))
         }
         readonly property real barSpace: NihilStyle.barSpace * barShown.value
 

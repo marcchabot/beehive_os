@@ -1,7 +1,7 @@
 #:schema ../../schema/item.schema.json
 id = "nihil"
 name = "niHIL"
-version = "0.5.20"
+version = "0.5.21"
 summary = "niHIL: glass panes subshell — port de la famille NiHiL de iNiR"
 description = """Port adapté pour Ryoku de la famille NiHiL du shell iNiR (snowarch).
 Barre flottante en verre sur n'importe quel bord, dashboard à pages, lock screen
