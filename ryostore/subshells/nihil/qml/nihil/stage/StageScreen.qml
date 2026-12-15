@@ -172,7 +172,11 @@ Scope {
         Item {
             property bool dbg2: Config.ready
             onDbg2Changed: console.warn("[stage-dbg]", "cfgChanged ->", dbg2,
-                "nBar=" + stage.panelOn("nBar"), "panels=" + JSON.stringify(Config.options?.enabledPanels))
+                "nBar=" + stage.panelOn("nBar"), "panels=" + JSON.stringify(Config.options?.enabledPanels),
+                "barOn=" + stage.barOn, "barWanted=" + stage.barWanted,
+                "mods=" + (stage.nihil?.modules?.panel ?? true), "barOpen=" + (GlobalStates.barOpen ?? true),
+                "full=" + stage.fullscreen, "onStage=" + NihilState.onStage,
+                "vis=" + stage.visibility, "we=" + GlobalStates.widgetEditMode, "outs=" + stage.outputs.length)
         }
         readonly property real barSpace: NihilStyle.barSpace * barShown.value
 
