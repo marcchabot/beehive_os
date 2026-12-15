@@ -46,7 +46,7 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "88f5c81c0860a09cb99dd364eac9e555c6f8e99d77da522d54b8ca882746b81a",
+      "sha256": "ee9e2951aac2b27bfec91a6c28aee7ec6e1c3cd139c2c4be5738473643d3cc6d",
       "size": 2257,
       "source": "item.toml"
     },
@@ -3038,8 +3038,8 @@
       "destination": "qml/nihil/control/NihilControl.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "7d201d0f728bcaec4be78e1dd4895ded5ad9d58ebd402275118af2b7600e62ff",
-      "size": 22504,
+      "sha256": "a5996004cc854d0e85cc87d3199251d9ed82a99a208665b36aefbade2d3b0679",
+      "size": 22868,
       "source": "qml/nihil/control/NihilControl.qml"
     },
     {
@@ -4502,8 +4502,8 @@
       "destination": "qml/plugin.json",
       "install": true,
       "mode": "0644",
-      "sha256": "ec3bdd4ccfe414dc19d1d558e0b4ca7e67d2de546ed48d3acdd4aec09c60c527",
-      "size": 5248,
+      "sha256": "dc447c4c921b625e79fa0b68137bcfd3c447e24a3bb49b9bc7963c7fb1512a39",
+      "size": 6096,
       "source": "qml/plugin.json"
     },
     {
@@ -8462,7 +8462,7 @@
   "id": "nihil",
   "parts": {
     "bar": {
-      "bytes": 8744355,
+      "bytes": 8745567,
       "files": [
         "qml/common/functions/ConfigMigrations.js",
         "qml/common/functions/md5.js",
@@ -9297,7 +9297,7 @@
       ]
     },
     "desktop": {
-      "bytes": 10406730,
+      "bytes": 10407942,
       "files": [
         "data/presets/nihil-default.json",
         "preview.webp",
@@ -9638,5 +9638,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.5.26"
+  "version": "0.5.27"
 }

@@ -10,7 +10,10 @@
   "version": "1.4.4",
   "versionEpoch": 1,
   "provides": "modules/nihil",
-  "loginScreen": { "look": "nihil", "reads": [] },
+  "loginScreen": {
+    "look": "nihil",
+    "reads": []
+  },
   "parts": {
     "critical": "critical/ShellNihilCriticalPanels.qml",
     "panels": "ShellNihilPanelsImpl.qml",
@@ -62,7 +65,7 @@
   "settings": {
     "settingsOverlay": {
       "key": "nihil.settings.overlay",
-      "fallback": false
+      "fallback": true
     },
     "scheme": {
       "key": "nihil.look.scheme",
@@ -106,21 +109,106 @@
       "readout"
     ],
     "faces": [
-      { "value": "iris", "label": "iRiS", "glyph": "blur_on", "family": "iris", "part": "widgetFace", "ignores": ["borderOpacity", "borderWidth"] },
-      { "value": "prism", "label": "Prism", "glyph": "flare", "family": "iris", "part": "widgetPrism",
-        "ignores": ["showBorder", "borderOpacity", "borderWidth", "showWeather"] }
+      {
+        "value": "iris",
+        "label": "iRiS",
+        "glyph": "blur_on",
+        "family": "iris",
+        "part": "widgetFace",
+        "ignores": [
+          "borderOpacity",
+          "borderWidth"
+        ]
+      },
+      {
+        "value": "prism",
+        "label": "Prism",
+        "glyph": "flare",
+        "family": "iris",
+        "part": "widgetPrism",
+        "ignores": [
+          "showBorder",
+          "borderOpacity",
+          "borderWidth",
+          "showWeather"
+        ]
+      }
     ]
   },
   "widgetOptions": {
     "palette": [
-      { "key": "nihil.source", "label": "Colours from", "type": "choice", "default": "wallpaper",
-        "when": { "wears": "nihil" }, "choices": [["wallpaper", "Wallpaper"], ["music", "Music"], ["random", "Random"]] }
+      {
+        "key": "nihil.source",
+        "label": "Colours from",
+        "type": "choice",
+        "default": "wallpaper",
+        "when": {
+          "wears": "nihil"
+        },
+        "choices": [
+          [
+            "wallpaper",
+            "Wallpaper"
+          ],
+          [
+            "music",
+            "Music"
+          ],
+          [
+            "random",
+            "Random"
+          ]
+        ]
+      }
     ],
     "*": [
-      { "key": "nihil.material", "label": "Surface", "type": "choice", "default": "auto", "page": "look", "tune": true,
-        "when": [{ "wears": "nihil" }, { "showBackground": true }],
-        "choices": [["auto", "Same as every widget"], ["glass", "Glass", "blur_circular"], ["tinted", "Tinted", "format_color_fill"], ["solid", "Solid", "square"]],
-        "keywords": ["glass", "tinted", "solid", "material", "background", "plate", "fondo", "vidrio"] }
+      {
+        "key": "nihil.material",
+        "label": "Surface",
+        "type": "choice",
+        "default": "auto",
+        "page": "look",
+        "tune": true,
+        "when": [
+          {
+            "wears": "nihil"
+          },
+          {
+            "showBackground": true
+          }
+        ],
+        "choices": [
+          [
+            "auto",
+            "Same as every widget"
+          ],
+          [
+            "glass",
+            "Glass",
+            "blur_circular"
+          ],
+          [
+            "tinted",
+            "Tinted",
+            "format_color_fill"
+          ],
+          [
+            "solid",
+            "Solid",
+            "square"
+          ]
+        ],
+        "keywords": [
+          "glass",
+          "tinted",
+          "solid",
+          "material",
+          "background",
+          "plate",
+          "fondo",
+          "vidrio"
+        ]
+      }
     ]
   },
   "flags": {

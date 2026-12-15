@@ -372,7 +372,13 @@ Item {
                     glyph: "contrast"
                     word: Translation.tr("Dark")
                     on: NihilStyle.dark
-                    onTapped: MaterialThemeLoader.setDarkMode(!NihilStyle.dark)
+                    onTapped: {
+                        // NiHiL keeps its own scheme: flip nihil.look.scheme (dark <-> light)
+                        // and keep the system palette in step.
+                        const next = NihilStyle.scheme === "dark" ? "light" : "dark"
+                        Config.setNestedValue("nihil.look.scheme", next)
+                        MaterialThemeLoader.setDarkMode(next === "dark")
+                    }
                 }
                 Key {
                     glyph: "flight"
