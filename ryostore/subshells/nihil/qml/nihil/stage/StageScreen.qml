@@ -187,7 +187,6 @@ Scope {
                 id: bar
                 anchors.fill: parent
                 output: stage.output
-                screen: stage.modelData
                 clear: stage.clear
             }
         }
