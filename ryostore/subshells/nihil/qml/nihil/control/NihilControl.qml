@@ -382,6 +382,8 @@ Item {
                     onTapped: {
                         if (root.airplane) {
                             Network.enableWifi(true)
+                            if (Bluetooth.defaultAdapter)
+                                Bluetooth.defaultAdapter.enabled = true
                             return
                         }
                         Network.enableWifi(false)

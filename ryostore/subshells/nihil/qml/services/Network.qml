@@ -75,8 +75,15 @@ Singleton {
 
     // Control
     function enableWifi(enabled = true): void {
-        const cmd = enabled ? "on" : "off";
-        enableWifiProc.exec(["nmcli", "radio", "wifi", cmd]);
+        // Robust toggle: NM radio block AND rfkill software block, else devices
+        // whose rfkill state lags stay dead (seen on Acer: airplane off left
+        // wifi unremovable via nmcli alone).
+        if (enabled) {
+            enableWifiProc.exec(["sh", "-c",
+                "nmcli radio wifi on; rfkill unblock wifi; sleep 2; nmcli device connect wlan0 2>/dev/null || true"]);
+            return;
+        }
+        enableWifiProc.exec(["nmcli", "radio", "wifi", "off"]);
     }
 
     function toggleWifi(): void {
