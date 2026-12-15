@@ -4,7 +4,7 @@ import QtQuick
 import nihil
 import services
 import common
-import "../../shared/background/widgets"
+import "../../modules/shared/background/widgets"
 import "../style"
 
 // Every widget at once, as the shelf's Style page and Settings show it: the design they wear, the glass NiHiL's faces

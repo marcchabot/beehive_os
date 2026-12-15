@@ -1,6 +1,6 @@
 import QtQuick
 import QtQuick.Effects
-import "../../shared/background/edit"
+import "../../modules/shared/background/edit"
 
 // A column that scrolls. A thin pill shows where it stands while it moves and for a moment after, or while the pointer
 // rests at its edge; at rest it is gone. `reveal` brings a row into view.

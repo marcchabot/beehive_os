@@ -4,8 +4,8 @@ import QtQuick
 import nihil
 import services
 import common
-import "../../shared/background/edit"
-import "../../shared/background/widgets"
+import "../../modules/shared/background/edit"
+import "../../modules/shared/background/widgets"
 import "../style"
 import "../edit"
 

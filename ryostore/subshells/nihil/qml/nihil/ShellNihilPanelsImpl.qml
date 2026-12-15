@@ -1,9 +1,9 @@
 pragma ComponentBehavior: Bound
 
-import "../shared/lock"
-import "../shared/mascot"
-import "../shared/regionSelector"
-import "../shared/overlay"
+import "../modules/shared/lock"
+import "../modules/shared/mascot"
+import "../modules/shared/regionSelector"
+import "../modules/shared/overlay"
 
 import QtQuick
 import Quickshell
