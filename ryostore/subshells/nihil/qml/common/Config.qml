@@ -9,7 +9,7 @@ import "." as Schema
 Singleton {
     id: root
 
-    property string filePath: `${Directories.dataHome}/ryoku/subshells/nihil/config.json`
+    property string filePath: `${Directories.config}/ryoku/subshells/nihil/config.json`
     property var options: ({})
     property bool ready: false
     property int revision: 0
