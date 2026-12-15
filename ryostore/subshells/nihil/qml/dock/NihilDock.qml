@@ -5,7 +5,7 @@ import Quickshell
 import Quickshell.Wayland
 import "../nihil"
 import "../common"
-services
+import "../services"
 import "../nihil/style"
 import "../nihil/state"
 import "../nihil/overview"

@@ -1,7 +1,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-services
+import "../services"
 import "../common"
 import "../nihil/style"
 

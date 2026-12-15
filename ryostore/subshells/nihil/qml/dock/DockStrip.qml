@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell
 import "../common"
-services
+import "../services"
 import "../nihil/style"
 import "../nihil/state"
 

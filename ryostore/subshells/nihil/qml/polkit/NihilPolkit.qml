@@ -4,7 +4,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Wayland
 import "../nihil"
-services
+import "../services"
 import "../common"
 import "../nihil/style"
 

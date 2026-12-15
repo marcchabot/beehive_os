@@ -46,7 +46,7 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "341a4048be949e091742a192fff2812e7e0a4e3a3a2b58864f06990f73c9e061",
+      "sha256": "df31a2d94ac918bc2c9582ba2527d1e62bee6eb0d0e9b1a3b8a09f3ff762514d",
       "size": 2236,
       "source": "item.toml"
     },
@@ -2790,24 +2790,24 @@
       "destination": "qml/dock/DockPreview.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "f284d08373e7384170e9abdbc5029387a2312b2e54c47b5c383bcd842884c8e2",
-      "size": 8106,
+      "sha256": "4bbf830d88a63abf3d183d954f108878d4303a01f22c36e38ec01c59c5717f43",
+      "size": 8118,
       "source": "qml/dock/DockPreview.qml"
     },
     {
       "destination": "qml/dock/DockStrip.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "1ce0bd39a6eca26fe66c2c716bac2b84b1c6526cda9d5538d92029b166afbee0",
-      "size": 22875,
+      "sha256": "f6870bc690ad85f009176acfa6bfc5cbb51cdb7c802c2e62bbb19679e03eb15e",
+      "size": 22887,
       "source": "qml/dock/DockStrip.qml"
     },
     {
       "destination": "qml/dock/NihilDock.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "114b4a82ec7b62b3067696002c66ed7767a8f446350410a06ce89fec19063c00",
-      "size": 15605,
+      "sha256": "4b029e911d31f35f701e54285b057d8d5317a56bda97dda41e2aaf3fa0bce2b7",
+      "size": 15617,
       "source": "qml/dock/NihilDock.qml"
     },
     {
@@ -4502,16 +4502,16 @@
       "destination": "qml/polkit/NihilPolkit.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "b230c4ad0c1c959aa2794e4d0446f7b90ded391e7ee7db2e72825791603e1472",
-      "size": 1253,
+      "sha256": "b93b39304ddb86839078a28d5c2e2e726de97a3e8f20ca507d826a3c5c13f57a",
+      "size": 1265,
       "source": "qml/polkit/NihilPolkit.qml"
     },
     {
       "destination": "qml/polkit/NihilPolkitCard.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "e075092f9fd4671e74aa647faf9db416f7646da25f1d8feeb774dfa3804d958e",
-      "size": 3909,
+      "sha256": "03c050500c76281faf8d2fd5a0576c6018fc68a46b60a22c03bc94ab0330b816",
+      "size": 3921,
       "source": "qml/polkit/NihilPolkitCard.qml"
     },
     {
@@ -9072,7 +9072,7 @@
       ]
     },
     "desktop": {
-      "bytes": 10402388,
+      "bytes": 10402448,
       "files": [
         "data/presets/nihil-default.json",
         "preview.webp",
@@ -10042,5 +10042,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.5.7"
+  "version": "0.5.8"
 }
