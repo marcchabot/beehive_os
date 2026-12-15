@@ -18,7 +18,7 @@ import services
 //      nothing of its own, so only a family with that part offers it.
 //      `options`: its rows for Settings and the edit sheet (DesktopWidgetOptions has the `when` language). `bare`: it
 //      stands with no plate by default (its `showBackground` and `showBorder` start off). `plate: false`: it draws its own card, so the plate rows leave.
-//   3. Its config block in modules/common/Config.qml (`background.widgets.<key>`, `enable` at `defaultOn`).
+//   3. Its config block in common/Config.qml (`background.widgets.<key>`, `enable` at `defaultOn`).
 //   4. A family's own face stays that family's, in its plugin.json parts; with `lock`, its Component in the family's lock.
 // The iRiS gallery keeps its own order (IrisFaceData.order, a widget it lacks goes last).
 Singleton {
@@ -34,7 +34,7 @@ Singleton {
         printErrors: false
     }
     function _readNow(file: string): string {
-        probe.path = Quickshell.shellPath("modules/shared/background/widgets/" + file)
+        probe.path = Quickshell.shellPath("shared/background/widgets/" + file)
         probe.reload()
         return String(probe.text() ?? "")
     }
@@ -46,7 +46,7 @@ Singleton {
             try {
                 const entry = JSON.parse(root._readNow(`${key}/widget.json`))
                 entry.key = key
-                entry.file = Quickshell.shellPath(`modules/shared/background/widgets/${key}/${entry.main}`)
+                entry.file = Quickshell.shellPath(`shared/background/widgets/${key}/${entry.main}`)
                 read.push(entry)
             } catch (error) {
                 console.warn("[DesktopWidgetRegistry] bad widget.json in", key, error)

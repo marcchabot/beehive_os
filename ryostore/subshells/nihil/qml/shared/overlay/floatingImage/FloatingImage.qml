@@ -6,6 +6,7 @@ import Qt5Compat.GraphicalEffects
 import nihil
 import common
 import "../../../common/functions"
+import "../../../common/utils"
 import "../../../nihil/style"
 import "../../../common/widgets"
 import ".."

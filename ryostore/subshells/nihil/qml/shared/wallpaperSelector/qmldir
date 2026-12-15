@@ -1,4 +1,3 @@
-module shared.wallpaperSelector
 OnlineWallpapers 1.0 OnlineWallpapers.qml
 WallpaperCoverflow 1.0 WallpaperCoverflow.qml
 WallpaperCoverflowGallery 1.0 WallpaperCoverflowGallery.qml

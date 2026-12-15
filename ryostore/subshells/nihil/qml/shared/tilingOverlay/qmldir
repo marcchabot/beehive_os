@@ -1,4 +1,3 @@
-module shared.tilingOverlay
 LayoutPreview 1.0 LayoutPreview.qml
 TilingOverlay 1.0 TilingOverlay.qml
 TilingOverlayRouter 1.0 TilingOverlayRouter.qml

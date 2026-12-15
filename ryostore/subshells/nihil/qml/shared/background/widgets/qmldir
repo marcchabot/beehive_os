@@ -1,4 +1,3 @@
-module shared.background.widgets
 AbstractBackgroundWidget 1.0 AbstractBackgroundWidget.qml
 singleton DesktopWidgetDesign 1.0 DesktopWidgetDesign.qml
 singleton DesktopWidgetLook 1.0 DesktopWidgetLook.qml

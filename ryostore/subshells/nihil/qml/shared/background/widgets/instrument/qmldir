@@ -1,4 +1,3 @@
-module shared.background.widgets.instrument
 InstrumentBrackets 1.0 InstrumentBrackets.qml
 InstrumentField 1.0 InstrumentField.qml
 InstrumentLabel 1.0 InstrumentLabel.qml

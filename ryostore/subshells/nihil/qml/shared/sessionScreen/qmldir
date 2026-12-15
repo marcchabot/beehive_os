@@ -1,3 +1,2 @@
-module shared.sessionScreen
 SessionActionButton 1.0 SessionActionButton.qml
 SessionScreen 1.0 SessionScreen.qml

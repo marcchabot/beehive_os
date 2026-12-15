@@ -1,4 +1,3 @@
-module shared.cheatsheet
 Cheatsheet 1.0 Cheatsheet.qml
 CheatsheetElementLegend 1.0 CheatsheetElementLegend.qml
 CheatsheetKeybindRow 1.0 CheatsheetKeybindRow.qml

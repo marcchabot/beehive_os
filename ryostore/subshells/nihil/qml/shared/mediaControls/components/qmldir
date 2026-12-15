@@ -1,4 +1,3 @@
-module shared.mediaControls.components
 MediaOrganicEdgeAura 1.0 MediaOrganicEdgeAura.qml
 MediaVisualizerOverlay 1.0 MediaVisualizerOverlay.qml
 PlayKey 1.0 PlayKey.qml

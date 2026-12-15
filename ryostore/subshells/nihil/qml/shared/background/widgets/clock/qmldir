@@ -1,4 +1,3 @@
-module shared.background.widgets.clock
 AndroidStackedClock 1.0 AndroidStackedClock.qml
 ClockWidget 1.0 ClockWidget.qml
 CookieClock 1.0 CookieClock.qml

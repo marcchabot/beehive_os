@@ -1,4 +1,3 @@
-module shared.overlay
 Overlay 1.0 Overlay.qml
 OverlayButton 1.0 OverlayButton.qml
 OverlayCaptureTile 1.0 OverlayCaptureTile.qml

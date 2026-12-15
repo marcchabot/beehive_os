@@ -1,2 +1,1 @@
-module shared.background.widgets.worldClock
 WorldClockWidget 1.0 WorldClockWidget.qml

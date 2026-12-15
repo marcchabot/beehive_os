@@ -1,3 +1,2 @@
-module shared.background.widgets.screenTime
 ScreenTimeInstrument 1.0 ScreenTimeInstrument.qml
 ScreenTimeWidget 1.0 ScreenTimeWidget.qml

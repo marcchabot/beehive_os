@@ -1,3 +1,2 @@
-module shared.closeConfirm
 CloseConfirm 1.0 CloseConfirm.qml
 CloseConfirmContent 1.0 CloseConfirmContent.qml

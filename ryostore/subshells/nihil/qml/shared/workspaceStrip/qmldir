@@ -1,4 +1,3 @@
-module shared.workspaceStrip
 WorkspaceStrip 1.0 WorkspaceStrip.qml
 WorkspaceStripCard 1.0 WorkspaceStripCard.qml
 WorkspaceStripDetail 1.0 WorkspaceStripDetail.qml

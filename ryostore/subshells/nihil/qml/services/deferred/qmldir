@@ -1,4 +1,3 @@
-module services.deferred
 singleton AnimeService 1.0 AnimeService.qml
 singleton CavaService 1.0 CavaService.qml
 singleton Cliphist 1.0 Cliphist.qml

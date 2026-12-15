@@ -1,4 +1,3 @@
-module shared.livePins
 LivePinCard 1.0 LivePinCard.qml
 LivePinDesk 1.0 LivePinDesk.qml
 LivePinFramer 1.0 LivePinFramer.qml

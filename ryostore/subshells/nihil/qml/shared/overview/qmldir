@@ -1,4 +1,3 @@
-module shared.overview
 ActionModeView 1.0 ActionModeView.qml
 OrbitFocusLens 1.0 OrbitFocusLens.qml
 OrbitOrbitalStage 1.0 OrbitOrbitalStage.qml

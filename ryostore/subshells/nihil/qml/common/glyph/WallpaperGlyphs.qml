@@ -5,9 +5,9 @@ pragma ComponentBehavior: Bound
 // a word instead. Off, nothing of it exists.
 
 import QtQuick
-import nihil
-import services
-import common
+import "."
+import "../../services"
+import "../../common"
 import "GlyphArt.js" as Glyphs
 
 Loader {

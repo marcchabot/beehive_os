@@ -7,6 +7,7 @@
 //@ pragma Env QSG_RENDER_LOOP=threaded
 
 import common
+import nihil
 import "./common/widgets"
 
 import QtQuick

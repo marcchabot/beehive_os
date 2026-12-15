@@ -59,6 +59,31 @@ Singleton {
         const transformed = root.glyphPaletteColours.length === samples.length ? root.glyphPaletteColours : samples
         return Glyphs.representativeAccent(samples, transformed) ?? root.rawWallpaperDominantColor
     }
+
+    component AdaptedMaterialScheme: QtObject {
+        id: amsInline
+        required property color color
+        readonly property bool colorIsDark: amsInline.color.hslLightness < 0.5
+        function adapted(base: color, amount: real): color {
+            const mixed = ColorUtils.mix(base, amsInline.color, amount)
+            return base.a < 0.01 ? mixed : ColorUtils.atTone(mixed, ColorUtils.toneOf(base))
+        }
+        property color colLayer0: amsInline.adapted(root.colors.colLayer0, (colorIsDark && root.m3colors.darkmode) ? 0.6 : 0.5)
+        property color colLayer1: amsInline.adapted(root.colors.colLayer1, 0.5)
+        property color colOnLayer0: amsInline.adapted(root.colors.colOnLayer0, 0.5)
+        property color colOnLayer1: amsInline.adapted(root.colors.colOnLayer1, 0.5)
+        property color colSubtext: amsInline.adapted(root.colors.colOnLayer1, 0.5)
+        property color colPrimary: amsInline.adapted(ColorUtils.adaptToAccent(root.colors.colPrimary, root.color), 0.5)
+        property color colPrimaryHover: amsInline.adapted(ColorUtils.adaptToAccent(root.colors.colPrimaryHover, root.color), 0.3)
+        property color colPrimaryActive: amsInline.adapted(ColorUtils.adaptToAccent(root.colors.colPrimaryActive, root.color), 0.3)
+        property color colSecondary: amsInline.adapted(ColorUtils.adaptToAccent(root.colors.colSecondary, root.color), 0.5)
+        property color colSecondaryContainer: amsInline.adapted(root.colors.colSecondaryContainer, 0.15)
+        property color colSecondaryContainerHover: amsInline.adapted(root.colors.colSecondaryContainerHover, 0.3)
+        property color colSecondaryContainerActive: amsInline.adapted(root.colors.colSecondaryContainerActive, 0.5)
+        property color colOnPrimary: amsInline.adapted(ColorUtils.adaptToAccent(root.colors.colOnPrimary, root.color), 0.5)
+        property color colOnSecondaryContainer: amsInline.adapted(root.colors.colOnSecondaryContainer, 0.5)
+    }
+
     readonly property QtObject wallpaperBlendedColors: AdaptedMaterialScheme {
         color: ColorUtils.mix(root.wallpaperDominantColor, root.colors.colPrimaryContainer, 0.8) || root.m3colors.m3secondaryContainer
     }

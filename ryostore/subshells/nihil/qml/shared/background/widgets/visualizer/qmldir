@@ -1,3 +1,2 @@
-module shared.background.widgets.visualizer
 VisualizerField 1.0 VisualizerField.qml
 VisualizerWidget 1.0 VisualizerWidget.qml

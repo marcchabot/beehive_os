@@ -1,4 +1,3 @@
-module common.functions
 singleton ColorUtils 1.0 ColorUtils.qml
 singleton DateUtils 1.0 DateUtils.qml
 singleton FileUtils 1.0 FileUtils.qml

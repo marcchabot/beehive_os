@@ -1,3 +1,2 @@
-module shared.background.widgets.weather
 WeatherForecast 1.0 WeatherForecast.qml
 WeatherWidget 1.0 WeatherWidget.qml

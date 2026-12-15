@@ -1,4 +1,3 @@
-module shared.mediaControls.presets
 AlbumArtPlayer 1.0 AlbumArtPlayer.qml
 ClassicPlayer 1.0 ClassicPlayer.qml
 CompactPlayer 1.0 CompactPlayer.qml

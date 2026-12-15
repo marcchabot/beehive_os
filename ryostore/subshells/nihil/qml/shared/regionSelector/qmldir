@@ -1,4 +1,3 @@
-module shared.regionSelector
 AnnotationEditor 1.0 AnnotationEditor.qml
 CircleSelectionDetails 1.0 CircleSelectionDetails.qml
 OptionsToolbar 1.0 OptionsToolbar.qml

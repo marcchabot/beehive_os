@@ -4,7 +4,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell
 import Quickshell.Io
-import "NihilConfigSchema.qml" as Schema
+import "." as Schema
 
 Singleton {
     id: root

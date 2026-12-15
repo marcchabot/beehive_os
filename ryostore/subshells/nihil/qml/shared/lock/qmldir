@@ -1,4 +1,3 @@
-module shared.lock
 Lock 1.0 Lock.qml
 LockContext 1.0 LockContext.qml
 LockKeyboard 1.0 LockKeyboard.qml

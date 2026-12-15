@@ -1,5 +1,7 @@
 pragma Singleton
 
+import Quickshell
+import Quickshell.Io
 import QtQuick
 
 // Embedded defaults for the niHIL subshell shim. The 47 `nihil.*` paths are
@@ -51,7 +53,7 @@ Singleton {
         mascot: { enable: false, companion: { enable: false } },
         time: { format: "HH:mm" },
         apps: { pinned: [] },
-        enabledPanels: ["nBar"]
+        enabledPanels: ["nBar"],
         performance: {},
         appearance: { typography: { mainFont: "sans-serif" } },
         wallhaven: { enable: false, limit: 20 },

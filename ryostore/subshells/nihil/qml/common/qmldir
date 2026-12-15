@@ -9,3 +9,15 @@ singleton LiquidStyle 1.0 LiquidStyle.qml
 singleton NihilConfigSchema 1.0 NihilConfigSchema.qml
 singleton Persistent 1.0 Persistent.qml
 singleton ThemePresets 1.0 ThemePresets.qml
+singleton AiProviderPresets 1.0 AiProviderPresets.qml
+singleton ConfigFactory 1.0 ConfigFactory.qml
+ConfigOptions 1.0 ConfigOptions.qml
+FamilyPartLoader 1.0 FamilyPartLoader.qml
+singleton Images 1.0 Images.qml
+KeepWarm 1.0 KeepWarm.qml
+singleton MascotCatalog 1.0 MascotCatalog.qml
+singleton MediaArtworkCache 1.0 MediaArtworkCache.qml
+NetworkTraffic 1.0 NetworkTraffic.qml
+singleton TextEditMenu 1.0 TextEditMenu.qml
+ToastManager 1.0 ToastManager.qml
+singleton Voice 1.0 Voice.qml

@@ -1,4 +1,3 @@
-module common.glyph
 singleton Glyph 1.0 Glyph.qml
 GlyphArt 1.0 GlyphArt.qml
 GlyphAtlas 1.0 GlyphAtlas.qml

@@ -46,7 +46,7 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "04dffd4ad2fbbc7e6e31928902f94d81d99e42d2b3345aa6f9a1d3a512ba3656",
+      "sha256": "848dfa6e48a6f629677414f1b2c968ee60c59974f7d33fb64bbf1f09e24a7b32",
       "size": 2200,
       "source": "item.toml"
     },
@@ -67,20 +67,44 @@
       "source": "qml/GlobalStates.qml"
     },
     {
+      "destination": "qml/common/AiProviderPresets.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "6ca411ff1b1b74f00ad9e0d1df848e102540ad32603067d6894f8ea05251e726",
+      "size": 9634,
+      "source": "qml/common/AiProviderPresets.qml"
+    },
+    {
       "destination": "qml/common/Appearance.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "11b38cf07ddbb51c231d7de104748912cd6655d02a94a2ae97a806b4c992f62a",
-      "size": 153365,
+      "sha256": "13c62825309cd93a694d69088a8afc98f81f774aa0f912c5a9a582c3c9d9ab6a",
+      "size": 155328,
       "source": "qml/common/Appearance.qml"
     },
     {
       "destination": "qml/common/Config.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "87cc821bc0dc1648e7ffe0bdd14c5e5e2ae40525f8575a4490c9f1b044084479",
-      "size": 7736,
+      "sha256": "a0912ccee2267e987e0787ea1f24abf52d06a1431bc7a7d17faf1c8049989b3e",
+      "size": 7716,
       "source": "qml/common/Config.qml"
+    },
+    {
+      "destination": "qml/common/ConfigFactory.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "2af49f5311fa8e3c14874605d55a3a70478d5b001f8b03c7851365ae3bc37107",
+      "size": 5605,
+      "source": "qml/common/ConfigFactory.qml"
+    },
+    {
+      "destination": "qml/common/ConfigOptions.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "d17ab59caf8b895e9702e73b5f2dd833c034391a05545392703e6568b33d3463",
+      "size": 129504,
+      "source": "qml/common/ConfigOptions.qml"
     },
     {
       "destination": "qml/common/Directories.qml",
@@ -89,6 +113,14 @@
       "sha256": "dd8ee97cf83fdcdde8a3aa0dcc8b38fb18a8642cd27ebcadc9dc912ef3f885a4",
       "size": 11149,
       "source": "qml/common/Directories.qml"
+    },
+    {
+      "destination": "qml/common/FamilyPartLoader.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "86a88f66ed146b583bb19770dab3d3d7a0c06edb8a179896ff55986bfe1b3ad0",
+      "size": 1244,
+      "source": "qml/common/FamilyPartLoader.qml"
     },
     {
       "destination": "qml/common/FamilyStyle.qml",
@@ -110,9 +142,25 @@
       "destination": "qml/common/Icons.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "99cbbae4a3fe080203508b7bfa8b064df91d31f0b85c44ed942c5de0e1987393",
-      "size": 2037,
+      "sha256": "3bb86d349ca05a60142e39abfe4916588b432ad1145605783f48aa1a33c435a9",
+      "size": 2092,
       "source": "qml/common/Icons.qml"
+    },
+    {
+      "destination": "qml/common/Images.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "7605aa07cea9a2cabedefa6ef11c44622a59015c80e883a0df6767759e8ca071",
+      "size": 1517,
+      "source": "qml/common/Images.qml"
+    },
+    {
+      "destination": "qml/common/KeepWarm.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "1eeea0ce15a48426bcf628c0ecc56c4c4bbc686e8af4bf1762a674c7996abe4f",
+      "size": 1308,
+      "source": "qml/common/KeepWarm.qml"
     },
     {
       "destination": "qml/common/LiquidStyle.qml",
@@ -123,11 +171,35 @@
       "source": "qml/common/LiquidStyle.qml"
     },
     {
+      "destination": "qml/common/MascotCatalog.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "8d878677ca8ba09da3945073e1edb7b0496db7af0f01aab63cba6233adc0eb57",
+      "size": 10438,
+      "source": "qml/common/MascotCatalog.qml"
+    },
+    {
+      "destination": "qml/common/MediaArtworkCache.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "d6df7260141c809b06d891f8d6975c4359d5f890785be25f75bc61ff07a5c362",
+      "size": 778,
+      "source": "qml/common/MediaArtworkCache.qml"
+    },
+    {
+      "destination": "qml/common/NetworkTraffic.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "e40431c4ed8584c602e91ce6901057fc1b6997da981af14948b804c6416457a9",
+      "size": 2977,
+      "source": "qml/common/NetworkTraffic.qml"
+    },
+    {
       "destination": "qml/common/NihilConfigSchema.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "b8980bc7f651d2cdf32bf6c787ddc8fd913eeb1acb8dda71096986f711d9e10d",
-      "size": 2910,
+      "sha256": "fab3bb369cbaac80058581188d57e4972bf7e2edc5ce0027609ffe7a9e16966a",
+      "size": 2950,
       "source": "qml/common/NihilConfigSchema.qml"
     },
     {
@@ -139,12 +211,36 @@
       "source": "qml/common/Persistent.qml"
     },
     {
+      "destination": "qml/common/TextEditMenu.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "f52352350875c073dcefda5ab7222e0dacf1f129c259fab8982f0a4da912ef12",
+      "size": 13318,
+      "source": "qml/common/TextEditMenu.qml"
+    },
+    {
       "destination": "qml/common/ThemePresets.qml",
       "install": true,
       "mode": "0644",
       "sha256": "b60a71b1a9b1450886cb83cfc0f789893d6f21aaf9202aea8be7fa81c3e4062b",
       "size": 154494,
       "source": "qml/common/ThemePresets.qml"
+    },
+    {
+      "destination": "qml/common/ToastManager.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "8e492db663ac91b4643393745035fbf361d6aa0fc5777d0755808d2166e51ba5",
+      "size": 10670,
+      "source": "qml/common/ToastManager.qml"
+    },
+    {
+      "destination": "qml/common/Voice.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "a773377c9672ecafedc67430fa225b78d020acba4d81fe4c0c4c31a78c07c993",
+      "size": 1411,
+      "source": "qml/common/Voice.qml"
     },
     {
       "destination": "qml/common/functions/ArrangeMath.js",
@@ -158,8 +254,8 @@
       "destination": "qml/common/functions/ColorUtils.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "33e87c79772ca145d3949a5521d856ba4910f53c6469005ea25c3eb79ea1316b",
-      "size": 22192,
+      "sha256": "68a41c0e0fa77ea9ce0ef84d9bd5b4fc9f7247ac79dfa923a74cd882d0c9b159",
+      "size": 22338,
       "source": "qml/common/functions/ColorUtils.qml"
     },
     {
@@ -294,8 +390,8 @@
       "destination": "qml/common/functions/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "d132cff2badb2e1fc4148a10c2ae9dee73826b0713c80ba513a9ba0d3f7096e0",
-      "size": 418,
+      "sha256": "e4165189a3420981c8f2c9f3999280da2935329506ff94bc74010b2a8170a2e5",
+      "size": 394,
       "source": "qml/common/functions/qmldir"
     },
     {
@@ -574,24 +670,72 @@
       "destination": "qml/common/glyph/WallpaperGlyphs.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "713567ada421bad06892cd3c3ddad4363675116c9ede8852e4f30773b7e39815",
-      "size": 7565,
+      "sha256": "7fdba0f7c996cf3a1c8fe94afcbcba56cd36b92b3bc538bcf713ead79a3e0311",
+      "size": 7579,
       "source": "qml/common/glyph/WallpaperGlyphs.qml"
     },
     {
       "destination": "qml/common/glyph/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "22b17382fbbd38e02288fc4ade060d3bd116a1ed023d8a042e727e1d0b202cd9",
-      "size": 418,
+      "sha256": "b39fdff24701385c1799edc5333a0c345f0fe8a53615eea023618771222f114f",
+      "size": 398,
       "source": "qml/common/glyph/qmldir"
+    },
+    {
+      "destination": "qml/common/m3/M3Palette.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "71162ffc968ada0690761c6ceaf261138392e2cd5157b604fc3bc2625bc2a29b",
+      "size": 6547,
+      "source": "qml/common/m3/M3Palette.qml"
+    },
+    {
+      "destination": "qml/common/m3/M3ToolTip.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "4896b50c05c918657b0c265400274e377ca6cafabf48dcdac168901ce34d3922",
+      "size": 2275,
+      "source": "qml/common/m3/M3ToolTip.qml"
+    },
+    {
+      "destination": "qml/common/models/AdaptedMaterialScheme.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "31a49693bcfde610ddc4bf74a3db206c398fb17881c87dcce1ce320672163d67",
+      "size": 2334,
+      "source": "qml/common/models/AdaptedMaterialScheme.qml"
+    },
+    {
+      "destination": "qml/common/models/AnimatedTabIndexPair.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "e3d48da0f8b3b5c63ddfad673171dc6ff890637428e33a9466a705306d1b07a3",
+      "size": 647,
+      "source": "qml/common/models/AnimatedTabIndexPair.qml"
+    },
+    {
+      "destination": "qml/common/models/FolderListModelWithHistory.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "15d0e24023b85dc9a7d82ec0a9bc0ca58b9fe1e8e9b7f344da85b8ae4557b588",
+      "size": 1444,
+      "source": "qml/common/models/FolderListModelWithHistory.qml"
+    },
+    {
+      "destination": "qml/common/models/LauncherSearchResult.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "1d9c8ce2f1bdabb158c9adfcb531cd5d5034719f3878474ac4159daceade8400",
+      "size": 911,
+      "source": "qml/common/models/LauncherSearchResult.qml"
     },
     {
       "destination": "qml/common/models/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "ff913d66d0e2fccc73f9c1aea4fdaac4b78745c8ff9e95870acbbffbba9cd4f3",
-      "size": 21,
+      "sha256": "6d604310612ba7ff385a382d6bd1a163480d995f842f133826c97e28397bc843",
+      "size": 214,
       "source": "qml/common/models/qmldir"
     },
     {
@@ -758,17 +902,201 @@
       "destination": "qml/common/models/quickToggles/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "197fd07db85f81f7880635a580204be3357701e5ad6fe610c00106bd822daff7",
-      "size": 872,
+      "sha256": "6e861e0f2f2324a178dd09237f8bcf498eaaad45a1c412bd0ab6085a1556ccf0",
+      "size": 838,
       "source": "qml/common/models/quickToggles/qmldir"
+    },
+    {
+      "destination": "qml/common/pill/HeatHold.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "80e66db3b9319d74573d08cfa1fd6514a892b0da060a4ebbb9626d28d992a160",
+      "size": 1852,
+      "source": "qml/common/pill/HeatHold.qml"
+    },
+    {
+      "destination": "qml/common/pill/IslandPanel.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "3d082e8b4e813afe9872c1fef151df94753308c93673cebfc7736ba698781493",
+      "size": 81,
+      "source": "qml/common/pill/IslandPanel.qml"
+    },
+    {
+      "destination": "qml/common/pill/PillMotion.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "0e931586afe580f358b7c7e9fb896914b00aab52612c88cc72d4551b03c1a7e9",
+      "size": 1282,
+      "source": "qml/common/pill/PillMotion.qml"
+    },
+    {
+      "destination": "qml/common/pill/PillTheme.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "c52eda4b50c3b8ab62b2b5860fe57f102332044a4c507592676340da107a68da",
+      "size": 7626,
+      "source": "qml/common/pill/PillTheme.qml"
     },
     {
       "destination": "qml/common/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "65d1a891c7b0b162b93eed05afeeca9df863e3517ab04aef5090cb3ff78755d6",
-      "size": 436,
+      "sha256": "a2eee5e11dc9346f2da3b440479109117e75b28aff393613cab3dd7ff2452914",
+      "size": 918,
       "source": "qml/common/qmldir"
+    },
+    {
+      "destination": "qml/common/utils/ImageDownloaderProcess.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "b7f777d3a297401fd82505aa9c865b13f6157391c8500de8711b1a7e3dcb08be",
+      "size": 2468,
+      "source": "qml/common/utils/ImageDownloaderProcess.qml"
+    },
+    {
+      "destination": "qml/common/utils/qmldir",
+      "install": true,
+      "mode": "0644",
+      "sha256": "a2e8eea666ca18a4e781efaf91bc55c60c94cdac8ca580b0ebe47388d6883bd0",
+      "size": 74,
+      "source": "qml/common/utils/qmldir"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeActionButton.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "5b3e446e02dbd64e698e522cbcea23031f6462d96baf99a63086410c6f84d59b",
+      "size": 2139,
+      "source": "qml/common/welcome/WelcomeActionButton.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeChoiceRow.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "c1fac0ad83f2bb16e4cd4878b268c89fca01498c4469f40648028347752ad9a0",
+      "size": 3592,
+      "source": "qml/common/welcome/WelcomeChoiceRow.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeDesk.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "962e4a0ae6f21fc26650408723a88993e4d2b987c747683ae4760e5a7fd67ab4",
+      "size": 1086,
+      "source": "qml/common/welcome/WelcomeDesk.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeFeaturesPage.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "2cba0efba60a786c0d1a4aae4c14fe46cb288e56b3eb630c54a322cf0de0bd26",
+      "size": 4006,
+      "source": "qml/common/welcome/WelcomeFeaturesPage.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeFill.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "b2b9e3120a07c1e6cb387252bed881fbddbbe24e2314799ef20790ec380746ad",
+      "size": 547,
+      "source": "qml/common/welcome/WelcomeFill.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeHost.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "b886ec51781e7ee26cea881ef4bb6dd7e6030a650f6888a37b1bcfab97f60d2d",
+      "size": 200,
+      "source": "qml/common/welcome/WelcomeHost.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeIcon.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "7034e80a4ab7ebaad4586351d85e309bb0ab7a05253b3906e30679db0fd9373b",
+      "size": 704,
+      "source": "qml/common/welcome/WelcomeIcon.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeIntroPage.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "fd7c3e208546e94c8b9d7f52a5042039e1325e68dc0ac4ce8c6c91e286ceefa1",
+      "size": 12348,
+      "source": "qml/common/welcome/WelcomeIntroPage.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeKey.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "a1e2d1386cb86022ff1c3b93ca5a230e7e02cf07495d11c13945a3b343a37ee6",
+      "size": 792,
+      "source": "qml/common/welcome/WelcomeKey.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeLayoutPage.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "66f5e33344285b5041614b10278d20def87de70ade0259ddc324188362cb2f74",
+      "size": 2802,
+      "source": "qml/common/welcome/WelcomeLayoutPage.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeListAction.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "68b06cbbb366cde1059a55f5ebc59adf7863fd39fe958c602531c83ee01e9516",
+      "size": 2892,
+      "source": "qml/common/welcome/WelcomeListAction.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomePlate.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "367b5df61bf9ba24d7b5544a27cf68bc8cf83a8b771940591f6910161e94b63a",
+      "size": 863,
+      "source": "qml/common/welcome/WelcomePlate.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomePoster.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "922741198ecd198545ebab201307142778f42ad1c3aef980156a596832337b06",
+      "size": 5258,
+      "source": "qml/common/welcome/WelcomePoster.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeReadyPage.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "67162884fc5d8ae4e6d52e98c25580ccd41199551c03d38995177baef8489e5c",
+      "size": 6363,
+      "source": "qml/common/welcome/WelcomeReadyPage.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeSegmentedControl.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "e8dcce6719f1e885e6fbff4ddee55fe269bfb77e3ef4f13f7128cc3d02e4dac6",
+      "size": 4034,
+      "source": "qml/common/welcome/WelcomeSegmentedControl.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeText.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "8be783c3ab13d963fd584c96ab19d0a35930c78b527fdee8f2287ff7605eb10e",
+      "size": 448,
+      "source": "qml/common/welcome/WelcomeText.qml"
+    },
+    {
+      "destination": "qml/common/welcome/WelcomeThemePage.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "90d7ff619afe4d88b0a741aa9d09a69fcc7a295381e3206bb310a9e3aaa08c62",
+      "size": 10554,
+      "source": "qml/common/welcome/WelcomeThemePage.qml"
     },
     {
       "destination": "qml/common/widgets/AddressBar.qml",
@@ -2270,8 +2598,8 @@
       "destination": "qml/common/widgets/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "299477d675337f77774c0297ad8a3c05ea2a19de351f69c6c75ea6e94a8ea998",
-      "size": 7438,
+      "sha256": "125b0ecf05e6b41648de86b413f263b92c019efdcb878ab94052532ee08d3a4b",
+      "size": 7465,
       "source": "qml/common/widgets/qmldir"
     },
     {
@@ -2342,8 +2670,8 @@
       "destination": "qml/common/widgets/shapes/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "728787b99e92001d46289e29fca9c2dc69d3a280128271accd06f09c7ccf1fdb",
-      "size": 101,
+      "sha256": "cfbc9dd626567e70fc732098b8a28131c08b7c528a4b1256db8eb13a64c59119",
+      "size": 72,
       "source": "qml/common/widgets/shapes/qmldir"
     },
     {
@@ -2435,6 +2763,30 @@
       "source": "qml/common/widgets/shapes/shapes/utils.js"
     },
     {
+      "destination": "qml/common/widgets/widgetCanvas/AbstractOverlayWidget.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "4f71a6af4933cbfb288d352d78e89dcc071956e3ed4b024b79623cccf3686634",
+      "size": 1374,
+      "source": "qml/common/widgets/widgetCanvas/AbstractOverlayWidget.qml"
+    },
+    {
+      "destination": "qml/common/widgets/widgetCanvas/AbstractWidget.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "f1e26f3e157260df2f190aafa82efb69bdd8dff20faf8514ebb576d9b8d17059",
+      "size": 3708,
+      "source": "qml/common/widgets/widgetCanvas/AbstractWidget.qml"
+    },
+    {
+      "destination": "qml/common/widgets/widgetCanvas/WidgetCanvas.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "784dbd3930293150f9f9f2a5c53f159a879aad8178734f6d95611c8816725143",
+      "size": 140,
+      "source": "qml/common/widgets/widgetCanvas/WidgetCanvas.qml"
+    },
+    {
       "destination": "qml/nihil/GlobalStates.qml",
       "install": true,
       "mode": "0644",
@@ -2478,8 +2830,8 @@
       "destination": "qml/nihil/ShellNihilPanelsImpl.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "ea1a0479871e890eb1ceb22789e9166990ad1cfb7db8aab58a02e5a9caf492fb",
-      "size": 3822,
+      "sha256": "dfc4d3a66957edd2914411f7ab539bc4747abba6acd5cc3b07540e5633184fe5",
+      "size": 3782,
       "source": "qml/nihil/ShellNihilPanelsImpl.qml"
     },
     {
@@ -2534,8 +2886,8 @@
       "destination": "qml/nihil/apps/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "f69812ceebdb77caf0ff55b3a221faa22063ce6fc70e376161377ec1cd2a8c57",
-      "size": 218,
+      "sha256": "453a283dab1bfb9e563ecf2e58774ece0058910667512e6569c13d006940a890",
+      "size": 200,
       "source": "qml/nihil/apps/qmldir"
     },
     {
@@ -2550,8 +2902,8 @@
       "destination": "qml/nihil/background/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "768370f6bdaf2b0c9eb75ecc02bd05d9fe11801cf5888ed8bd43fa5f0b9aec6b",
-      "size": 66,
+      "sha256": "0281234ec8091670572c6d68ebf043c913b1a91f40c112f5b9ca7050c8711f44",
+      "size": 42,
       "source": "qml/nihil/background/qmldir"
     },
     {
@@ -2582,8 +2934,8 @@
       "destination": "qml/nihil/bar/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "2afbe9510d255fd1ef8480133ceac07e0caa79290e85c7067cb16d7deef76beb",
-      "size": 79,
+      "sha256": "8f74535217d7987d99e3722269b30d850149b27df8097fa63589663104150164",
+      "size": 62,
       "source": "qml/nihil/bar/qmldir"
     },
     {
@@ -2614,8 +2966,8 @@
       "destination": "qml/nihil/clipboard/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "64ec1a42186515d293d249ad4702c554669ed77b67a418a8482adfdefefc6c76",
-      "size": 117,
+      "sha256": "b610c0ab13f9d0d9032e3760bc498e4f9297be254f482bf4eb9dc8eb2a1b89a6",
+      "size": 94,
       "source": "qml/nihil/clipboard/qmldir"
     },
     {
@@ -2638,8 +2990,8 @@
       "destination": "qml/nihil/control/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "0f1286702e979f74d08218a0f7c7a709612ee728e5485f9b892857ce47b27f49",
-      "size": 87,
+      "sha256": "529c567eba5b8755b018f6b2f90fdcb9be2149fc529aa08f8d5317ea1417fc8e",
+      "size": 66,
       "source": "qml/nihil/control/qmldir"
     },
     {
@@ -2662,8 +3014,8 @@
       "destination": "qml/nihil/critical/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "df9f972668064843cf5b5738077be6876086b3417fb532ef9c1a568a04960add",
-      "size": 110,
+      "sha256": "2b6c622e1536b840b18d0af2f1d5d2432d6b6ce9e54a5654e95525e91d6491f1",
+      "size": 88,
       "source": "qml/nihil/critical/qmldir"
     },
     {
@@ -2686,8 +3038,8 @@
       "destination": "qml/nihil/dashboard/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "4577a396e3da145c1084b53a8c9f44ac90dd34c05faa03cc395299ce496d1adc",
-      "size": 107,
+      "sha256": "67ef1d8c41865ec36fcd31b7151ded9aeb936ab4d1a1a433b39ef216d7348d7a",
+      "size": 84,
       "source": "qml/nihil/dashboard/qmldir"
     },
     {
@@ -2718,8 +3070,8 @@
       "destination": "qml/nihil/dock/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "8f3e1458d191d1916043cb0418cb70e174f82114ab77e31e8cfafc2aeec8c506",
-      "size": 106,
+      "sha256": "08dd52aa1d9e1cd678c43de866d0a198957995f0762d19608bc9422b50d7da0d",
+      "size": 88,
       "source": "qml/nihil/dock/qmldir"
     },
     {
@@ -2798,8 +3150,8 @@
       "destination": "qml/nihil/edit/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "38802f02b0e71c67b6908ec479c7ea5284cd14bea936055899180a57b2fd694f",
-      "size": 362,
+      "sha256": "7706366937adf94429a20feb03eb67aec6076b0d2e6b1e94a3f2898eccb556ee",
+      "size": 344,
       "source": "qml/nihil/edit/qmldir"
     },
     {
@@ -2814,8 +3166,8 @@
       "destination": "qml/nihil/focus/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "90eb28857759464b2cdbc4ffb09a35b62e617eac32f2e4d7fb8ea3974bcd82d3",
-      "size": 49,
+      "sha256": "a35d137f18fd16ec7b5d89c885ad27e3aaa7c7725efc341e62b73a6e875ef3b6",
+      "size": 30,
       "source": "qml/nihil/focus/qmldir"
     },
     {
@@ -2830,8 +3182,8 @@
       "destination": "qml/nihil/lock/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "eaa0fd05cdaa42694c79cac9bdb378bf486abd9cd22a05fc4dc9e54a3af556f7",
-      "size": 60,
+      "sha256": "19c1d4c917a1199f751bb5cc60c44889d82720cad8402fec5c13c0d51fed3e0d",
+      "size": 42,
       "source": "qml/nihil/lock/qmldir"
     },
     {
@@ -2846,8 +3198,8 @@
       "destination": "qml/nihil/media/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "3618d26acaf8916b02ac5bfa76d520a763b4094c960981e48b1cd880662658d1",
-      "size": 49,
+      "sha256": "6b2be44650ccfe348bf3ffd68dd057606a644218d369ef6c4ff9976a5aafb7f9",
+      "size": 30,
       "source": "qml/nihil/media/qmldir"
     },
     {
@@ -2870,8 +3222,8 @@
       "destination": "qml/nihil/notifications/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "128605eccce7472e9fbc3ab7fb1d7279dbf62b4a1cea05e97f5638ac201ecd9b",
-      "size": 123,
+      "sha256": "98a51788869ea40a9aae645ead5a3a4e9dd6b48c54c5ba9323815d597caf7d48",
+      "size": 96,
       "source": "qml/nihil/notifications/qmldir"
     },
     {
@@ -2886,8 +3238,8 @@
       "destination": "qml/nihil/osd/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "35cd8690783820ac97c89d162657c30db74520836e03f5503f206378477979bf",
-      "size": 43,
+      "sha256": "819678f4294996f41214e2e62366074695f8f6e6f6d45f0855f34c144506d960",
+      "size": 26,
       "source": "qml/nihil/osd/qmldir"
     },
     {
@@ -2958,8 +3310,8 @@
       "destination": "qml/nihil/overview/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "210c96f20cd0790311a0c6b4c3311993cad540be61366b80924522aaeeb5a208",
-      "size": 272,
+      "sha256": "44688f4d6a891e1853d971de14ed3cc6d1d898285e18e13ca5daf14e2655f7fc",
+      "size": 250,
       "source": "qml/nihil/overview/qmldir"
     },
     {
@@ -2982,8 +3334,8 @@
       "destination": "qml/nihil/polkit/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "3012435b675de639b64b71c72efaa23ce836c1ff7cddec22e6fec7789b51e5ab",
-      "size": 92,
+      "sha256": "24dc400fabe3e81d84f4cc87059f940c0c2ad33f440f46a11a0e94305fa9040e",
+      "size": 72,
       "source": "qml/nihil/polkit/qmldir"
     },
     {
@@ -2998,8 +3350,8 @@
       "destination": "qml/nihil/power/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "608efa9c89f7c1aba6e86fa7f6fedc133b195a8cda6d00689c7f16995b420b24",
-      "size": 49,
+      "sha256": "80eabe447ecd39fc14c3280d7d42842156cf396016026aecf94a4da69d7721c0",
+      "size": 30,
       "source": "qml/nihil/power/qmldir"
     },
     {
@@ -3174,8 +3526,8 @@
       "destination": "qml/nihil/settings/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "c2b81636c0d40a2973caddbed7af6350da5f11e81ee7649d2393661103d95fe0",
-      "size": 650,
+      "sha256": "aa414a338c903046e28c1d3fed9344009efd36b8750c4fbd9287f73831ce1e8e",
+      "size": 628,
       "source": "qml/nihil/settings/qmldir"
     },
     {
@@ -3198,8 +3550,8 @@
       "destination": "qml/nihil/stage/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "ca4688752296ebc3c808a505d18d5c457de4161ef81ccfe7d4fbf7d0d884bceb",
-      "size": 81,
+      "sha256": "2decc2067376afe764b247e5a37388d60747d5ddaa3bfed4edbdd58b2fa6a3d2",
+      "size": 62,
       "source": "qml/nihil/stage/qmldir"
     },
     {
@@ -3222,8 +3574,8 @@
       "destination": "qml/nihil/state/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "9cb6368a57f06582670ddeb0f9738f0bf0150873309bf22a703043aaa4282bf4",
-      "size": 59,
+      "sha256": "d11a82aeea6b00f4beac5536e411d5dab612adef67e1c9e8516ab36e08ef6c28",
+      "size": 40,
       "source": "qml/nihil/state/qmldir"
     },
     {
@@ -3558,8 +3910,8 @@
       "destination": "qml/nihil/style/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "ae0436ff46c3374a926666e8a708e20632b4d7b55f3e547b6af9437828698c32",
-      "size": 883,
+      "sha256": "00c6f32d7ad5ad9910177ce0bfb58eac06fe208fc29f4cac2dc65cad1cceaf44",
+      "size": 864,
       "source": "qml/nihil/style/qmldir"
     },
     {
@@ -3606,8 +3958,8 @@
       "destination": "qml/nihil/today/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "4873edd23e5abf88159c9f2376add7172e1c02842e229aee11f98f975694f271",
-      "size": 117,
+      "sha256": "35e2398037d180f220f045a598da2e9260cf340540c20012ee51fa5ce3d40dbe",
+      "size": 98,
       "source": "qml/nihil/today/qmldir"
     },
     {
@@ -3790,8 +4142,8 @@
       "destination": "qml/nihil/wallpapers/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "8ed83818e4fd113ecc3c9a651796c53ba020a3c7f6fba8da95a6542bd4dcc84f",
-      "size": 172,
+      "sha256": "4890eb7a71f8d13dc40b8146848b4970c99478726e0b2fe7ed005b9603394206",
+      "size": 148,
       "source": "qml/nihil/wallpapers/qmldir"
     },
     {
@@ -3830,8 +4182,8 @@
       "destination": "qml/nihil/welcome/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "1834e5345401b4f45ee7e1d83c51b79e097ac8c9f245790d58a1db0e1ae563b9",
-      "size": 165,
+      "sha256": "47efb2676c61584615e81ec8f30e4da55a9e25e666654d2009488ee71dd7042f",
+      "size": 144,
       "source": "qml/nihil/welcome/qmldir"
     },
     {
@@ -4086,8 +4438,8 @@
       "destination": "qml/nihil/widgets/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "edf66255b69d47c20f44a609a0fdb859207a7d2296f9fdb63cd5cb07730b05de",
-      "size": 1245,
+      "sha256": "d865564c4eea7f4811507252e3b06a56fa1c5513901e35900f37a8643813a6d4",
+      "size": 1224,
       "source": "qml/nihil/widgets/qmldir"
     },
     {
@@ -4102,9 +4454,25 @@
       "destination": "qml/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "9595e870845bedce9df42468250ed77147006419e224ca78f40b785f0b116252",
-      "size": 104,
+      "sha256": "f97588bab59faa242525cbb1e2f6518854abc3003dc0fb63b1f754fe9584bf98",
+      "size": 44,
       "source": "qml/qmldir"
+    },
+    {
+      "destination": "qml/services/Ai.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "add2d0c9d41cf9156c08d52619bcc7a381e2993bacba29950e30be55435cb305",
+      "size": 84406,
+      "source": "qml/services/Ai.qml"
+    },
+    {
+      "destination": "qml/services/AppCatalog.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "37e2f47b973f68c5a3348c4d9ebd555b0c1fa208324b068c28a61856409db6bb",
+      "size": 12852,
+      "source": "qml/services/AppCatalog.qml"
     },
     {
       "destination": "qml/services/AppLauncher.qml",
@@ -4131,11 +4499,19 @@
       "source": "qml/services/Audio.qml"
     },
     {
+      "destination": "qml/services/Autostart.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "329c63c24384d5259ffcbc49c040997800dcb224a943a3dff1492332ee002180",
+      "size": 28304,
+      "source": "qml/services/Autostart.qml"
+    },
+    {
       "destination": "qml/services/AwwwBackend.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "d20d0ef80e6b9ae2dfb1e402c9434fec705af45ba4eaabbc9858643b8ba3ed50",
-      "size": 20513,
+      "sha256": "cc75cbe67c168335b974790255031b8665e69ebf33915f039c95dd11f27d0657",
+      "size": 20505,
       "source": "qml/services/AwwwBackend.qml"
     },
     {
@@ -4155,6 +4531,22 @@
       "source": "qml/services/BluetoothStatus.qml"
     },
     {
+      "destination": "qml/services/Booru.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "6f193084c14d87a32a4820a0a2eef135e3d95987d61859b5197020703afcfda5",
+      "size": 25668,
+      "source": "qml/services/Booru.qml"
+    },
+    {
+      "destination": "qml/services/BooruResponseData.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "2e8bc77649957081e00134a3df4c9c97f63dd49f1fd0512969ec598f08954b4c",
+      "size": 290,
+      "source": "qml/services/BooruResponseData.qml"
+    },
+    {
       "destination": "qml/services/Brightness.qml",
       "install": true,
       "mode": "0644",
@@ -4169,6 +4561,14 @@
       "sha256": "ba52cd06c5f9b428a86848b98543a51413dfec25b1ebbad3e7b95c0db4ba123b",
       "size": 13353,
       "source": "qml/services/CalendarSync.qml"
+    },
+    {
+      "destination": "qml/services/CavaTheme.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "bb07a9aa41342d7144749b08449702d8b5c2b9c6c7373724074e894903b6b8a3",
+      "size": 7341,
+      "source": "qml/services/CavaTheme.qml"
     },
     {
       "destination": "qml/services/CompositorConfig.qml",
@@ -4187,6 +4587,14 @@
       "source": "qml/services/CompositorHyprland.qml"
     },
     {
+      "destination": "qml/services/CompositorJay.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "371ff7178b5c2fa2f74ebaf63a1085f7edd78b50b1613d3c5a2c2b0fa85b1d4a",
+      "size": 19460,
+      "source": "qml/services/CompositorJay.qml"
+    },
+    {
       "destination": "qml/services/CompositorRules.qml",
       "install": true,
       "mode": "0644",
@@ -4203,6 +4611,22 @@
       "source": "qml/services/CompositorService.qml"
     },
     {
+      "destination": "qml/services/CompositorSettingRows.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "5ad1e480ddaa60c2f41a65f0f32cc3f178f1a2eebcf7928d1fa1f66a6be30968",
+      "size": 49334,
+      "source": "qml/services/CompositorSettingRows.qml"
+    },
+    {
+      "destination": "qml/services/ConflictKiller.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "558140bc1ddcdc4f60db85900fe16d802099edfb7f8f315f75352f05a8b62b84",
+      "size": 2301,
+      "source": "qml/services/ConflictKiller.qml"
+    },
+    {
       "destination": "qml/services/CustomWidgets.qml",
       "install": true,
       "mode": "0644",
@@ -4211,12 +4635,92 @@
       "source": "qml/services/CustomWidgets.qml"
     },
     {
+      "destination": "qml/services/DankSocket.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "65a1653c8d0cc02e6235b8cb0ab4878f0f76e439bf44d6a136729b29ff566d3a",
+      "size": 2013,
+      "source": "qml/services/DankSocket.qml"
+    },
+    {
       "destination": "qml/services/DateTime.qml",
       "install": true,
       "mode": "0644",
       "sha256": "c7206b9c046c4d239de2195740f34b6da76005f3aa691499c02b0440f71649e0",
       "size": 2692,
       "source": "qml/services/DateTime.qml"
+    },
+    {
+      "destination": "qml/services/DesktopArrange.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "ec67b00e2045416297bc4e323ed74d619615696db2dc63a1fa57425deea3ca2e",
+      "size": 9478,
+      "source": "qml/services/DesktopArrange.qml"
+    },
+    {
+      "destination": "qml/services/DesktopEditHistory.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "8ca456b814c5f8e256c6e3f1aaf12f7f0fec57c702bd54d35e7ac51f890b07d8",
+      "size": 14068,
+      "source": "qml/services/DesktopEditHistory.qml"
+    },
+    {
+      "destination": "qml/services/DesktopEditStage.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "4fc05f1d481f1dd337d2614078b6a0f2dfa2b59c0ec481f5058fe380e70900d2",
+      "size": 15924,
+      "source": "qml/services/DesktopEditStage.qml"
+    },
+    {
+      "destination": "qml/services/DesktopItems.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "eae4fe8ea7076bc0523b39ab413a0ea65684481df4f127221772dae47830b05a",
+      "size": 15809,
+      "source": "qml/services/DesktopItems.qml"
+    },
+    {
+      "destination": "qml/services/DesktopPresets.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "441b9ac5683efa48752688a3971aaba994f38fca27785fce8ec03628d58a01a2",
+      "size": 11343,
+      "source": "qml/services/DesktopPresets.qml"
+    },
+    {
+      "destination": "qml/services/DesktopWidgetLayout.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "1443624f0d0203e5a050e54911e6fa97ced5a496381a70fb462b41cb0d97f42b",
+      "size": 32318,
+      "source": "qml/services/DesktopWidgetLayout.qml"
+    },
+    {
+      "destination": "qml/services/DesktopWidgetStacks.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "afe7ddd8d95bd47da5b317d917170deeb628878c08996d2068e9752cc4c46533",
+      "size": 24486,
+      "source": "qml/services/DesktopWidgetStacks.qml"
+    },
+    {
+      "destination": "qml/services/DevNavigation.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "f2745ca1de3f7390b7d12b9fad076d29a210fd7d3b44fd9ff3ff1fa4c7db186b",
+      "size": 13568,
+      "source": "qml/services/DevNavigation.qml"
+    },
+    {
+      "destination": "qml/services/DeviceEvents.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "bdb80780d81064711d35cea0d4763c840195c2600902446f820c8a5eb6c52853",
+      "size": 22144,
+      "source": "qml/services/DeviceEvents.qml"
     },
     {
       "destination": "qml/services/Edid.js",
@@ -4235,12 +4739,44 @@
       "source": "qml/services/Events.qml"
     },
     {
+      "destination": "qml/services/FirstRunExperience.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "771ef1654e07e8c696a65898d5c8c6cb60214357938b8770a1f1d2b14d4d807e",
+      "size": 2359,
+      "source": "qml/services/FirstRunExperience.qml"
+    },
+    {
+      "destination": "qml/services/FontSyncService.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "d2746ab1e26af1bc7a4481de72378d63d0e6645a836ac25c6e0f8afbd1988901",
+      "size": 5864,
+      "source": "qml/services/FontSyncService.qml"
+    },
+    {
       "destination": "qml/services/GameMode.qml",
       "install": true,
       "mode": "0644",
       "sha256": "3b0e389b8820cb3645f240604455b962320508577e987856e04919f47d3a8b71",
       "size": 17840,
       "source": "qml/services/GameMode.qml"
+    },
+    {
+      "destination": "qml/services/GamePerformanceService.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "63cb8379c57d5d03dfe354519fa417c4544f8de5a29ae827739e8d02d080804f",
+      "size": 39217,
+      "source": "qml/services/GamePerformanceService.qml"
+    },
+    {
+      "destination": "qml/services/GlobalActions.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "17f42bfd72dbc363d260404aa80783f99532ac5d67404424fe52d9505171b1a4",
+      "size": 43232,
+      "source": "qml/services/GlobalActions.qml"
     },
     {
       "destination": "qml/services/Hub.qml",
@@ -4259,12 +4795,60 @@
       "source": "qml/services/HyprlandModel.js"
     },
     {
+      "destination": "qml/services/Hyprsunset.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "1be60082d6bb660fda59509236f529e81ed3b28bfa0c1ab02910bc772c87f7ee",
+      "size": 9916,
+      "source": "qml/services/Hyprsunset.qml"
+    },
+    {
+      "destination": "qml/services/IconThemeService.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "dc580492a86db0c03ff46d795b71f1a798da2506547c0a74ce911fd69f9743b2",
+      "size": 15288,
+      "source": "qml/services/IconThemeService.qml"
+    },
+    {
+      "destination": "qml/services/Idle.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "909ae339d1ff70ba096ed6e283ca03f37a61cb88fbb03baa885e28463888b4e4",
+      "size": 8437,
+      "source": "qml/services/Idle.qml"
+    },
+    {
+      "destination": "qml/services/JapaneseDictionary.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "a7d9bb90bb245bd80954ae3b35a7a8947325ae3a554bf92c0be44a6a35cbd735",
+      "size": 13614,
+      "source": "qml/services/JapaneseDictionary.qml"
+    },
+    {
+      "destination": "qml/services/KeyboardIndicators.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "68468085379f05a7f898a986703ff50c65621e4704c56f25d66b26efb03f3240",
+      "size": 14787,
+      "source": "qml/services/KeyboardIndicators.qml"
+    },
+    {
       "destination": "qml/services/LiveActivities.qml",
       "install": true,
       "mode": "0644",
       "sha256": "6400232bc298ab241a00eede6a21d6265a4b8206efed7c9b79eb7e82d5b92338",
       "size": 8590,
       "source": "qml/services/LiveActivities.qml"
+    },
+    {
+      "destination": "qml/services/LivePins.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "4f9bf8561bab8c16a3b96b5fa7a7a478d45d70d503906e159a637a79c7a186a5",
+      "size": 8606,
+      "source": "qml/services/LivePins.qml"
     },
     {
       "destination": "qml/services/Lume.qml",
@@ -4275,12 +4859,44 @@
       "source": "qml/services/Lume.qml"
     },
     {
+      "destination": "qml/services/LyricsService.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "16b2f570caf6919cfe3a46e1981be3e21794ee3c0e1b0abfd018dfd801a85d11",
+      "size": 13865,
+      "source": "qml/services/LyricsService.qml"
+    },
+    {
+      "destination": "qml/services/MascotChaos.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "f6e73dc0acd2e20f21c4e77949283aab20a8b5c2cb8003d3a4489757fe314708",
+      "size": 4043,
+      "source": "qml/services/MascotChaos.qml"
+    },
+    {
+      "destination": "qml/services/MascotMood.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "a3788cb2d34097b840ed4a71f1ce58d6a9ad91b784156f3613533dfe580e5a42",
+      "size": 2207,
+      "source": "qml/services/MascotMood.qml"
+    },
+    {
       "destination": "qml/services/MaterialThemeLoader.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "d89dc7278ecc0378e69931e8ec4e17a518e1a423fd48ddc4b93b264f8809b33e",
-      "size": 31905,
+      "sha256": "3476914e1f2a1a71ec6186de1d639881560da1c514a072d63b87d4f6668085ae",
+      "size": 31897,
       "source": "qml/services/MaterialThemeLoader.qml"
+    },
+    {
+      "destination": "qml/services/MemoryPressureService.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "d6880e55ca8e62dbfad1e8e63f4361961f9d60d85932f96acddce759a991c823",
+      "size": 8733,
+      "source": "qml/services/MemoryPressureService.qml"
     },
     {
       "destination": "qml/services/MinimizedWindows.qml",
@@ -4307,12 +4923,28 @@
       "source": "qml/services/Network.qml"
     },
     {
+      "destination": "qml/services/NiriAnimationPresets.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "af2ab6063852063a4ef98839ca967ad8375dd60ff6bc5758fa4f1dd106366533",
+      "size": 9434,
+      "source": "qml/services/NiriAnimationPresets.qml"
+    },
+    {
       "destination": "qml/services/NiriService.qml",
       "install": true,
       "mode": "0644",
       "sha256": "e133791b3f220aa03b6628bf55a11b6b69b638a7183352dcc9c8931faa1e6d94",
       "size": 80850,
       "source": "qml/services/NiriService.qml"
+    },
+    {
+      "destination": "qml/services/Notepad.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "3dc7aa4b9b9f9ad2b00e4b2c6042a9b396f08fd6060fb32ca5b2fdc223cc6acd",
+      "size": 4649,
+      "source": "qml/services/Notepad.qml"
     },
     {
       "destination": "qml/services/Notifications.qml",
@@ -4347,6 +4979,22 @@
       "source": "qml/services/PolkitServiceImpl.qml"
     },
     {
+      "destination": "qml/services/PowerProfilePersistence.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "4778195f449ae42008c059d0e03904be769a2caef0ba75617b06dae5e774ed8e",
+      "size": 3800,
+      "source": "qml/services/PowerProfilePersistence.qml"
+    },
+    {
+      "destination": "qml/services/Privacy.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "c1c82da5deefc2a25aca2b9f52067cc80092c738fdd3ef867d9a5ca4ce3b72d5",
+      "size": 10065,
+      "source": "qml/services/Privacy.qml"
+    },
+    {
       "destination": "qml/services/RecorderStatus.qml",
       "install": true,
       "mode": "0644",
@@ -4361,6 +5009,22 @@
       "sha256": "345647333f85f51e1b8c2acc5b2e2e804a6269e1eee4351159a456da754cfb74",
       "size": 23969,
       "source": "qml/services/ResourceUsage.qml"
+    },
+    {
+      "destination": "qml/services/ScreenTime.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "b69c02c6ab7617cac9093791e9ad42b84138ad759dbd8a25c87e1ab74ceb2ca1",
+      "size": 22285,
+      "source": "qml/services/ScreenTime.qml"
+    },
+    {
+      "destination": "qml/services/ShellEditSession.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "935632d5b09fa5684cc2a421e561cc34ab40596d0590e1bcf9a5524d82a678d0",
+      "size": 29625,
+      "source": "qml/services/ShellEditSession.qml"
     },
     {
       "destination": "qml/services/ShellLayoutController.qml",
@@ -4387,12 +5051,36 @@
       "source": "qml/services/SystemInfo.qml"
     },
     {
+      "destination": "qml/services/TaskbarApps.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "fa6161b045a589a76adb82b865fe73de07d78082c994d8497d442e0956c681bd",
+      "size": 4893,
+      "source": "qml/services/TaskbarApps.qml"
+    },
+    {
       "destination": "qml/services/ThemeService.qml",
       "install": true,
       "mode": "0644",
       "sha256": "64216597be087f363aaf281b801b6ef4125e09e30319b2cf840aeda1dd897cad",
       "size": 22426,
       "source": "qml/services/ThemeService.qml"
+    },
+    {
+      "destination": "qml/services/TimerService.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "acebf5b6cf266f6b553f9f1fd74901d0cbfdb9d3f9ccd13129b3dc3e5f972259",
+      "size": 17806,
+      "source": "qml/services/TimerService.qml"
+    },
+    {
+      "destination": "qml/services/Todo.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "bbb2d63efc790c0bb618dc6e767a43bd586946caaa091970f76792ac6db512d7",
+      "size": 8953,
+      "source": "qml/services/Todo.qml"
     },
     {
       "destination": "qml/services/Translation.qml",
@@ -4435,6 +5123,38 @@
       "source": "qml/services/Undo.qml"
     },
     {
+      "destination": "qml/services/Updates.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "47fb0a24822f7754eb74956fdc75b84f16e0891b5e8925e1eca25574219b5f40",
+      "size": 6373,
+      "source": "qml/services/Updates.qml"
+    },
+    {
+      "destination": "qml/services/VoiceSearch.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "ada24041b30791903795d81ee468af8ad074d6eec48639c9cb6ea086396ccde2",
+      "size": 12082,
+      "source": "qml/services/VoiceSearch.qml"
+    },
+    {
+      "destination": "qml/services/Vpn.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "57f3ce896752a87b60ec123c74cdd9cf9f4f83d59861c262cb0ea9f82e823b15",
+      "size": 20913,
+      "source": "qml/services/Vpn.qml"
+    },
+    {
+      "destination": "qml/services/Wallhaven.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "5da361e33af09affc1d0092d9770c6263898ed9798adc4040feff4c434778211",
+      "size": 63297,
+      "source": "qml/services/Wallhaven.qml"
+    },
+    {
       "destination": "qml/services/WallpaperListener.qml",
       "install": true,
       "mode": "0644",
@@ -4462,25 +5182,49 @@
       "destination": "qml/services/Wallpapers.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "11a6d572eef46fd13a7f7ce9941513c3451f7ee089de0f00c8989e386c35795f",
-      "size": 2958,
+      "sha256": "994ff86f28ea6c024844ee4385761659f00e16ea9ec719520da95e3100f28b77",
+      "size": 2977,
       "source": "qml/services/Wallpapers.qml"
     },
     {
       "destination": "qml/services/Weather.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "e3bb27a501e0a2d30ce84598123af9c7b64f8ee27e6506366ea25e0844003bcd",
-      "size": 2723,
+      "sha256": "1e70cbf5e6272bde526ddb33e33d6a9546b39cde11f852b710e24e580215a13b",
+      "size": 2762,
       "source": "qml/services/Weather.qml"
     },
     {
       "destination": "qml/services/WebWallpaper.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "b62e698164dce291bc5701405372cbfd65d8f3f9dd12eeaa31c85b51425a5e73",
-      "size": 5126,
+      "sha256": "a3c14f0e9800ef09343f003bd3142f5fcc0373043ca6dc7f58efdd363ba33654",
+      "size": 5110,
       "source": "qml/services/WebWallpaper.qml"
+    },
+    {
+      "destination": "qml/services/WidgetPowerManager.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "1ec20c80ad2711f26964ed67264de6a7a959de8c7e46a8f18764f4be451d058b",
+      "size": 6757,
+      "source": "qml/services/WidgetPowerManager.qml"
+    },
+    {
+      "destination": "qml/services/WindowPreviewService.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "45f7cf569908a0205c93e21fb691c289aad3bda2f02273640d656ac6de2d03d2",
+      "size": 18496,
+      "source": "qml/services/WindowPreviewService.qml"
+    },
+    {
+      "destination": "qml/services/WorldClock.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "8733e91b3bd14fc9d38d9885240c2b7919a55a33ca8ddb388c310861a04ef90b",
+      "size": 10419,
+      "source": "qml/services/WorldClock.qml"
     },
     {
       "destination": "qml/services/YtMusic.qml",
@@ -4489,6 +5233,86 @@
       "sha256": "9460134d609f81b33d83b0ffef18ec7f673addeda99feddb384955a69c023a46",
       "size": 84026,
       "source": "qml/services/YtMusic.qml"
+    },
+    {
+      "destination": "qml/services/ai/AiMessageData.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "c043f801a7310c09cc1862752213e71edc69c47ef86cb2469b518564ada9d498",
+      "size": 739,
+      "source": "qml/services/ai/AiMessageData.qml"
+    },
+    {
+      "destination": "qml/services/ai/AiModel.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "0823cdeb63bb7911b58cb784f70d170620b26aa289695b984d7ee452a95cb3b4",
+      "size": 2085,
+      "source": "qml/services/ai/AiModel.qml"
+    },
+    {
+      "destination": "qml/services/ai/AiProviderCatalog.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "9de5a2a9dc930b345ba0d5f408c199fa50d52af738b987cbaab70489637e348d",
+      "size": 10267,
+      "source": "qml/services/ai/AiProviderCatalog.qml"
+    },
+    {
+      "destination": "qml/services/ai/AnthropicApiStrategy.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "bd3f01b7dc18ae0f7eaf6d0ca8a8e55ea014127fc1c1e9c29c2a8d428877c90c",
+      "size": 7648,
+      "source": "qml/services/ai/AnthropicApiStrategy.qml"
+    },
+    {
+      "destination": "qml/services/ai/ApiStrategy.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "274e776eacaef35e230b2acabaf239f1c71078af1ef217e15039b16b18e4791d",
+      "size": 607,
+      "source": "qml/services/ai/ApiStrategy.qml"
+    },
+    {
+      "destination": "qml/services/ai/GeminiApiStrategy.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "39a65db9a54ce50c0c36015db8b557b4f7301d78fedd80aa9f387dbbcad75ec2",
+      "size": 8725,
+      "source": "qml/services/ai/GeminiApiStrategy.qml"
+    },
+    {
+      "destination": "qml/services/ai/MistralApiStrategy.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "47155a877c3807eea1cda514eeb4334b52544bd4be23e5966900441c5a769d4d",
+      "size": 164,
+      "source": "qml/services/ai/MistralApiStrategy.qml"
+    },
+    {
+      "destination": "qml/services/ai/OpenAiApiStrategy.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "5677ba2d761df8126aee76af3fb41188c82e7517228eda59f749c44eba644245",
+      "size": 7327,
+      "source": "qml/services/ai/OpenAiApiStrategy.qml"
+    },
+    {
+      "destination": "qml/services/ai/OpenAiResponseApiStrategy.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "3f63f0a24df6ce1c2b28651064f72a3cf40c1980530041d1f58094eb20f0e8f9",
+      "size": 3348,
+      "source": "qml/services/ai/OpenAiResponseApiStrategy.qml"
+    },
+    {
+      "destination": "qml/services/ai/qmldir",
+      "install": true,
+      "mode": "0644",
+      "sha256": "6b7d3eb300cf1ed6acb221f013aeadfdbeed4d13b3bcf521a1a602bd4ca22c21",
+      "size": 390,
+      "source": "qml/services/ai/qmldir"
     },
     {
       "destination": "qml/services/brightnessPolicy.js",
@@ -4662,8 +5486,8 @@
       "destination": "qml/services/deferred/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "189452ee0db2b485c8541f595e87ac038c4c2d767eeaa35aeb11bc3f42178fc9",
-      "size": 791,
+      "sha256": "c0e0e8d82f814174a67527f8fbc1e411eece7cc5ad47449d63b52feec2b94070",
+      "size": 766,
       "source": "qml/services/deferred/qmldir"
     },
     {
@@ -4686,16 +5510,16 @@
       "destination": "qml/services/network/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "f299b70c84447b7da8b51ac816118ea201abf344976c8a21b02cfe3a25c13110",
-      "size": 64,
+      "sha256": "8198de253dd512884a755d59040c9ea46509eb7fcb1658ff71ac6e14c598655f",
+      "size": 40,
       "source": "qml/services/network/qmldir"
     },
     {
       "destination": "qml/services/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "2c6aa46f1a2a3f394746e54d30b9d3cbcf8e0580e27bc88bfb1f1a69f1f1fbcb",
-      "size": 1834,
+      "sha256": "01e4aa032c9ca841a3cf343ee7044ed2dce61a9cb7efca2fe9f1d4626eed83a0",
+      "size": 4048,
       "source": "qml/services/qmldir"
     },
     {
@@ -4718,8 +5542,8 @@
       "destination": "qml/shared/altSwitcher/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "c36179b90a2c731cb841607faad002bac84912715afbc87091b72b840dd82778",
-      "size": 106,
+      "sha256": "32b634556af48757a5cc4659de90a965e1c75df691ca4d5f826c2708464997b2",
+      "size": 80,
       "source": "qml/shared/altSwitcher/qmldir"
     },
     {
@@ -4774,8 +5598,8 @@
       "destination": "qml/shared/background/desktopItems/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "28e5d9cc5acd3ff80d3099d13f74f66bec093412e46e76d305e7a9dde3af0647",
-      "size": 186,
+      "sha256": "820a82195ff027552d1705850154550645a5f37220fd9569f590d6d94a35538c",
+      "size": 148,
       "source": "qml/shared/background/desktopItems/qmldir"
     },
     {
@@ -4830,16 +5654,16 @@
       "destination": "qml/shared/background/edit/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "61d0a12139016a28b585207df45a77c0efd15a5b9ccf05758272055e01a23f47",
-      "size": 186,
+      "sha256": "4b0b6bb546d7ed566575bed639e5744ea29446a3ba530b3462ffce9ad2630f1e",
+      "size": 156,
       "source": "qml/shared/background/edit/qmldir"
     },
     {
       "destination": "qml/shared/background/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "b35357d0deac1b0b114e1e3aee1f002d82a8128f6d263d3f47f4f8eb15ee7498",
-      "size": 123,
+      "sha256": "8e609aa67ce8be6a5994ff8087cb281eb4aeff03913fb7e2a2e408928dc23417",
+      "size": 98,
       "source": "qml/shared/background/qmldir"
     },
     {
@@ -4870,16 +5694,16 @@
       "destination": "qml/shared/background/widgets/DesktopWidgetOptions.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "f1560f23205d7cb05b13626e9a69890034299eda8c8196738bd17930fa49574b",
-      "size": 38091,
+      "sha256": "ed4bcd6e8d181d7c4bc922c2653a34af21517269281356e70efa871dc74f5e5d",
+      "size": 38094,
       "source": "qml/shared/background/widgets/DesktopWidgetOptions.qml"
     },
     {
       "destination": "qml/shared/background/widgets/DesktopWidgetRegistry.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "2a5b8f3276804c34e68e68fc2e2938f90b9b6dc41d340370c75a26f2f77caf39",
-      "size": 7183,
+      "sha256": "d1793163fa2bf76b8e0a26b56ea1013f6a7d414be88a3d5efb184d66422b6b7f",
+      "size": 7159,
       "source": "qml/shared/background/widgets/DesktopWidgetRegistry.qml"
     },
     {
@@ -5110,8 +5934,8 @@
       "destination": "qml/shared/background/widgets/battery/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "595bfa2a3e359b282ca2b655494677ba2fa10c25c0d00b4a83374c9759387de5",
-      "size": 77,
+      "sha256": "4d53e8bf95aadc8b10b30227206ade804055c36006e8d5cd16e713707e1a1352",
+      "size": 36,
       "source": "qml/shared/background/widgets/battery/qmldir"
     },
     {
@@ -5134,8 +5958,8 @@
       "destination": "qml/shared/background/widgets/calendarUpcoming/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "3b7a989d750a6a1ff326bb5100452d8db6b4f83287d21c144fe8cb1031c5a188",
-      "size": 104,
+      "sha256": "bbc74171253f3bac0870e270c2625bd4454162edef964bdaf5ee0f99730bab2c",
+      "size": 54,
       "source": "qml/shared/background/widgets/calendarUpcoming/qmldir"
     },
     {
@@ -5262,8 +6086,8 @@
       "destination": "qml/shared/background/widgets/clock/dateIndicator/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "03c73f1ec3028277b215a4c2342ea41c950a78283225791e731d0867a4dc8e7d",
-      "size": 189,
+      "sha256": "fc738a818dcdc6c2dcc37284cd283d6287a035a3a2f107505146e0f6f97bf148",
+      "size": 136,
       "source": "qml/shared/background/widgets/clock/dateIndicator/qmldir"
     },
     {
@@ -5302,16 +6126,16 @@
       "destination": "qml/shared/background/widgets/clock/minuteMarks/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "afa22c61143b55fe857705007609b96e2d5919ee632fbeca0f1cba7d795d17cb",
-      "size": 159,
+      "sha256": "7caa1a92f6e8f29c62b7eb89704d673cd1d8c5a6bf122bc81a11e96cfc5fb867",
+      "size": 108,
       "source": "qml/shared/background/widgets/clock/minuteMarks/qmldir"
     },
     {
       "destination": "qml/shared/background/widgets/clock/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "717aed761a3959dc6aae3afd80ef2ee66f9a1fd5f0917876cab75d1d3727d486",
-      "size": 357,
+      "sha256": "75fd6fcda33384e0e9f1c75505f6a873abaa3eb00ed5bc1a3098bd95127120f5",
+      "size": 318,
       "source": "qml/shared/background/widgets/clock/qmldir"
     },
     {
@@ -5342,8 +6166,8 @@
       "destination": "qml/shared/background/widgets/controls/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "3cdd94f7866c623273a85c421a0d7cfa3aa390e4fd43d158ed0c0450ce480cee",
-      "size": 126,
+      "sha256": "1142af250375302529170a4500bc0bea054dfd986b03d8a1781771248a1045b1",
+      "size": 84,
       "source": "qml/shared/background/widgets/controls/qmldir"
     },
     {
@@ -5366,8 +6190,8 @@
       "destination": "qml/shared/background/widgets/customImage/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "13420a2c7a9b75a8a2e06466c60f487155144f5e5464649bc0f41cf048a2038c",
-      "size": 89,
+      "sha256": "edd70dc349c27e37c946009c57346655fa58feb7733429f6d9138467f8a8f898",
+      "size": 44,
       "source": "qml/shared/background/widgets/customImage/qmldir"
     },
     {
@@ -5390,8 +6214,8 @@
       "destination": "qml/shared/background/widgets/dateBadge/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "570af1454d359b214d2bdd8508155008dd86389dd083bcaf86fbec68087b34a2",
-      "size": 83,
+      "sha256": "83cfe29229474e3189f2a37295dcbd4f2758e0fa64628cdec9a48ee97a3edaa4",
+      "size": 40,
       "source": "qml/shared/background/widgets/dateBadge/qmldir"
     },
     {
@@ -5414,8 +6238,8 @@
       "destination": "qml/shared/background/widgets/dayProgress/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "9a7c3a8e445d569acd171f6dfe0c9d7263d87abd781eaa0de2f1eec1ac47fa01",
-      "size": 89,
+      "sha256": "d4b2503c12de8aa1a9e5d58a71ffdb70642dc29d76a637ff3e87a1e7564e3c2b",
+      "size": 44,
       "source": "qml/shared/background/widgets/dayProgress/qmldir"
     },
     {
@@ -5438,8 +6262,8 @@
       "destination": "qml/shared/background/widgets/editorial/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "2a5799c8e339110671ed3c0a2fedafd4d5742370b5cd0c5a183a528c20c0f8de",
-      "size": 83,
+      "sha256": "7091176501748cf3fd9c9f5011431c56759d48e42aa9603f6690c28ec4d6a02f",
+      "size": 40,
       "source": "qml/shared/background/widgets/editorial/qmldir"
     },
     {
@@ -5462,8 +6286,8 @@
       "destination": "qml/shared/background/widgets/imageConverter/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "ab972ad7f6a395051bb921a3dafbafc50d9e77b0ba437b744456b11ee32589e5",
-      "size": 98,
+      "sha256": "a44fbec9e40381312735d11a4ca472b0b0c6873d5ef4ecaeda20fbffe176d838",
+      "size": 50,
       "source": "qml/shared/background/widgets/imageConverter/qmldir"
     },
     {
@@ -5518,8 +6342,8 @@
       "destination": "qml/shared/background/widgets/instrument/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "cda39dbf1fc6ad1141d985dfddb141c8581a762ea36b0b148ba3b5699f9f6729",
-      "size": 248,
+      "sha256": "32e1a8326e28497234c8e28c2ac0338dd3ebc423e6d6309763693999088d4a24",
+      "size": 204,
       "source": "qml/shared/background/widgets/instrument/qmldir"
     },
     {
@@ -5550,8 +6374,8 @@
       "destination": "qml/shared/background/widgets/japaneseTypography/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "2fa5f612e8f864570fb9859fb748ee99355025c8ad44f3fa70a9b08c69dddfb1",
-      "size": 160,
+      "sha256": "e63962cb14b514678ed5b75f96737cd5d68bffa3d9f1589d2ef4c27b12ff90ee",
+      "size": 108,
       "source": "qml/shared/background/widgets/japaneseTypography/qmldir"
     },
     {
@@ -5574,8 +6398,8 @@
       "destination": "qml/shared/background/widgets/lyrics/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "be5457e25c06deb82ef317c1d6f3f871726fed62025b9f33ce0821aea5906265",
-      "size": 74,
+      "sha256": "108c1001f6001392213b7ce597de0692a06865ad117e855fdc0ff389c5cc0927",
+      "size": 34,
       "source": "qml/shared/background/widgets/lyrics/qmldir"
     },
     {
@@ -5598,8 +6422,8 @@
       "destination": "qml/shared/background/widgets/mascot/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "e9c2a970062bb07e00f51ff10fe8f6cc156755fefec7efadaa91a9ae1663801e",
-      "size": 74,
+      "sha256": "58e120473cb94c92508a729dcece20e10782b158350995bb9e6c0c7bb5dbb87d",
+      "size": 34,
       "source": "qml/shared/background/widgets/mascot/qmldir"
     },
     {
@@ -5638,8 +6462,8 @@
       "destination": "qml/shared/background/widgets/mediaControls/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "8caa00b848327622e0e8631d619359836ecf5f33862b098a845dab14f04f7574",
-      "size": 165,
+      "sha256": "cc52b4e3d61a1664d9cbfb35b1f14ffcd59ff7f8be8e74255fc7ea89f5e4d9d0",
+      "size": 118,
       "source": "qml/shared/background/widgets/mediaControls/qmldir"
     },
     {
@@ -5662,8 +6486,8 @@
       "destination": "qml/shared/background/widgets/monthCalendar/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "65d4c03c4c0d7ad5e4d3b421a05ae69c716b2b478db82523c64463643b59b470",
-      "size": 95,
+      "sha256": "cbff4f1e6750ff217b8365d97a3d4e7a43de3cbedfd2eae85357c6db66d5d017",
+      "size": 48,
       "source": "qml/shared/background/widgets/monthCalendar/qmldir"
     },
     {
@@ -5686,8 +6510,8 @@
       "destination": "qml/shared/background/widgets/newsTicker/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "40d04c46dc8f6409d4435cb01d4b680e11630918c61d5e74acf4549baecd04af",
-      "size": 86,
+      "sha256": "9d66c28a48e38676c0c612906166edd52de4013d96091f9e3f0f29b48c171ae5",
+      "size": 42,
       "source": "qml/shared/background/widgets/newsTicker/qmldir"
     },
     {
@@ -5710,8 +6534,8 @@
       "destination": "qml/shared/background/widgets/notes/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "c36ef55b65f8c2355fd74dfba388b5e274ee0e1afd9b612f5daf49c0ad1525cc",
-      "size": 71,
+      "sha256": "783238321c00b5f00cb73b4498c254b3daf02ef801ec8828a6e2b61052ffeff2",
+      "size": 32,
       "source": "qml/shared/background/widgets/notes/qmldir"
     },
     {
@@ -5734,8 +6558,8 @@
       "destination": "qml/shared/background/widgets/palette/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "d4686758e69950e4f5a37eb54dc1b026819df7db71315794497ffee8546f07f3",
-      "size": 77,
+      "sha256": "077ea8035cc1da7ccda533037c6c59f7308e5169f04ed327f903fa3c8abab5c9",
+      "size": 36,
       "source": "qml/shared/background/widgets/palette/qmldir"
     },
     {
@@ -5750,8 +6574,8 @@
       "destination": "qml/shared/background/widgets/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "137d260835abe4f172e1113fa95cd37802496798fa88c75d5c8601deccaf03b2",
-      "size": 1443,
+      "sha256": "a6f628b816f25819bc9a03729a7ceaef820490b9eb69f5d4e8e8079e60bf0ee7",
+      "size": 1410,
       "source": "qml/shared/background/widgets/qmldir"
     },
     {
@@ -5774,8 +6598,8 @@
       "destination": "qml/shared/background/widgets/screenTime/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "e64995852cb39d047d79c9611aba7fdcdb2e32dd83e7b17c6d172284cb4950da",
-      "size": 136,
+      "sha256": "f4899db5bc7661f79370b962b1ed2e05a7f86c2e9b5633972d2db5a73717af69",
+      "size": 92,
       "source": "qml/shared/background/widgets/screenTime/qmldir"
     },
     {
@@ -5798,8 +6622,8 @@
       "destination": "qml/shared/background/widgets/shape/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "e899419af495784b57a71bf4ea34c3bf11e89491124df6c436c1db819a71f2bc",
-      "size": 71,
+      "sha256": "b20f5e083e2333b7cb86e7ab77217d8b7c23c5346085abada762920139f72968",
+      "size": 32,
       "source": "qml/shared/background/widgets/shape/qmldir"
     },
     {
@@ -5822,8 +6646,8 @@
       "destination": "qml/shared/background/widgets/systemMonitor/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "52a40e1da5ba0eed2006718ec4f84ed0e274fa455aae448bcbc71ef745ddaafb",
-      "size": 95,
+      "sha256": "0bbcb67d1fd68e984a107cb804880d09c2aa8f66c6f82f2350d71a4ffd91bf20",
+      "size": 48,
       "source": "qml/shared/background/widgets/systemMonitor/qmldir"
     },
     {
@@ -5846,8 +6670,8 @@
       "destination": "qml/shared/background/widgets/timers/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "1c153258e9deb6e92b4b773641b935e010233795ee715722992b48763a4200d3",
-      "size": 72,
+      "sha256": "9e060aedd74f156ebb24dab574d930e0fe3e09681d1da03b5e40b65d8706aec9",
+      "size": 32,
       "source": "qml/shared/background/widgets/timers/qmldir"
     },
     {
@@ -5870,8 +6694,8 @@
       "destination": "qml/shared/background/widgets/todo/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "f4d2b877d884d6d34e9b9b748c602ac88e04b2dbf3a4f09fc742625cadd8f548",
-      "size": 68,
+      "sha256": "dc2e32f2b0ebea8fdc94d6089f9e612472fc7052859145598d22fbce18b97be3",
+      "size": 30,
       "source": "qml/shared/background/widgets/todo/qmldir"
     },
     {
@@ -5902,8 +6726,8 @@
       "destination": "qml/shared/background/widgets/uptime/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "b12741ea2ea4e745008c99b26eecb8b4f3d80d4a5c53c3863c925c6a25f1c843",
-      "size": 102,
+      "sha256": "9a85d633e9343e86766c7df60032ee5662d5e560d64409be5f48058aca942b5d",
+      "size": 62,
       "source": "qml/shared/background/widgets/uptime/qmldir"
     },
     {
@@ -5926,8 +6750,8 @@
       "destination": "qml/shared/background/widgets/userCard/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "ce9b59cbaa2341bd41df1feacc3041f032765936c40cabb34a4f46e3f863282d",
-      "size": 80,
+      "sha256": "f6ffe1f83e9e31afee69bb3e61d92117ffb0652b1f0ef60703e41a3daee2bbe6",
+      "size": 38,
       "source": "qml/shared/background/widgets/userCard/qmldir"
     },
     {
@@ -5958,8 +6782,8 @@
       "destination": "qml/shared/background/widgets/visualizer/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "c4f241b960faddd500a7e979cedd72a702327a2148cd315d2e391d35a6921a90",
-      "size": 126,
+      "sha256": "79783b74ccb14d1ce3483b762986ecdffd23f2a7e0f6f607563223a0f05bb311",
+      "size": 82,
       "source": "qml/shared/background/widgets/visualizer/qmldir"
     },
     {
@@ -5990,8 +6814,8 @@
       "destination": "qml/shared/background/widgets/weather/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "886f6699d2c316ec06ebf668dce13f48cc5281b3fd3702edff9b510d487cf1e7",
-      "size": 117,
+      "sha256": "5db1533fb69d233f5fd7409832fd7b51ecba43d101d8e591d242ee10a0853ad7",
+      "size": 76,
       "source": "qml/shared/background/widgets/weather/qmldir"
     },
     {
@@ -6022,8 +6846,8 @@
       "destination": "qml/shared/background/widgets/worldClock/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "09510a39eb004159e6c1da44552a9dd3ad50219ca20ab2f324348bca1485509e",
-      "size": 86,
+      "sha256": "3c8a739e294946ebc5696793598ec7adeca4909e5e943782cb6ef3c599b6b56c",
+      "size": 42,
       "source": "qml/shared/background/widgets/worldClock/qmldir"
     },
     {
@@ -6046,8 +6870,8 @@
       "destination": "qml/shared/bootGreeting/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "ad743b7c637ff0b65413fa22e0d705c8daac6869e745591f99396dafe9180f58",
-      "size": 61,
+      "sha256": "8a3b85594597e8682929b4d26fccf0280f5333200a3c454fa69e5abb5f1f2d06",
+      "size": 34,
       "source": "qml/shared/bootGreeting/qmldir"
     },
     {
@@ -6126,8 +6950,8 @@
       "destination": "qml/shared/cheatsheet/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "f4f82310bd4354f7ba89e010940229a5980afc5f2239f9bb8372272154c20b62",
-      "size": 381,
+      "sha256": "dd3f890b6d5c61a7386dc3aef705f277ccb569e78601b610097b03c19f39f07f",
+      "size": 356,
       "source": "qml/shared/cheatsheet/qmldir"
     },
     {
@@ -6150,8 +6974,8 @@
       "destination": "qml/shared/clipboard/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "d968e504ec55f203623358cfaab7adc47cad86f6aa5b3c138248c9e11bc90965",
-      "size": 98,
+      "sha256": "9a76b678a60efc4f1783ecfc89b21b059826e774fa34b36c3cef3ca3d30ce2c9",
+      "size": 74,
       "source": "qml/shared/clipboard/qmldir"
     },
     {
@@ -6174,8 +6998,8 @@
       "destination": "qml/shared/closeConfirm/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "ca9eef8cffaeaf9f528352bccd487febc1647db1f99e7a44dc1699763231345e",
-      "size": 109,
+      "sha256": "b6cf45c571fdf35b9a73218729a224bb1bbd9275c099e921e375d2282017457f",
+      "size": 82,
       "source": "qml/shared/closeConfirm/qmldir"
     },
     {
@@ -6190,8 +7014,8 @@
       "destination": "qml/shared/japaneseLookup/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "99ecee2a436f78ba3f336715d02134ce66b16fd10e2166dedc4034119ab64cba",
-      "size": 67,
+      "sha256": "ee521153c947d2b8d063675c8cd4bc91b56565bb082a3ee7000bea511e98a136",
+      "size": 38,
       "source": "qml/shared/japaneseLookup/qmldir"
     },
     {
@@ -6230,8 +7054,8 @@
       "destination": "qml/shared/livePins/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "007eed7687f22a3fdc213dfe0634675860fd0fff87766412e7d70727ade11cc4",
-      "size": 157,
+      "sha256": "496adca219ce5e2cd830e80d9bc54612c657a763c4e55d7c29823e56bd480050",
+      "size": 134,
       "source": "qml/shared/livePins/qmldir"
     },
     {
@@ -6326,8 +7150,8 @@
       "destination": "qml/shared/lock/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "930d2991c0ed53d89068fbe6e6974f1432a23a04750ed830b24e5a5b8b1b18f6",
-      "size": 341,
+      "sha256": "f6a1232102eebc79735322fdb175a3ac0db902ddd74840314bdb7e22a88ee22f",
+      "size": 322,
       "source": "qml/shared/lock/qmldir"
     },
     {
@@ -6350,8 +7174,8 @@
       "destination": "qml/shared/mascot/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "478acf3ac51bb3b68783dcbb3eb919fa6538ecfe7b80b45d93ae414f5c588269",
-      "size": 91,
+      "sha256": "a4ff0f7f7477fc05738ab82a17b26fef09b0f36a716d73c3ff1c841ed9d74c6a",
+      "size": 70,
       "source": "qml/shared/mascot/qmldir"
     },
     {
@@ -6462,8 +7286,8 @@
       "destination": "qml/shared/mediaControls/components/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "73eb87eb9107d7e313636abb6acc1ac7fecc682ae90db017de24a84b5f47cab2",
-      "size": 405,
+      "sha256": "0cb19b78c049c9e03e8e59810201bc413f2b86321b3bc32a5d9dc5c0d8571984",
+      "size": 366,
       "source": "qml/shared/mediaControls/components/qmldir"
     },
     {
@@ -6558,16 +7382,16 @@
       "destination": "qml/shared/mediaControls/presets/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "a9aad025417e7cb23b80fc9b8af256ecb7552547c6cd8e16ce5c1f2d5055f7c9",
-      "size": 446,
+      "sha256": "2de032f98be12be307592678130207692a84ba699cd235aac70cb7c083709824",
+      "size": 410,
       "source": "qml/shared/mediaControls/presets/qmldir"
     },
     {
       "destination": "qml/shared/mediaControls/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "3b7e23a02ebba3450c6d6f14936bdb06fb74d3675e2ff0f7f6fd28fd6e9a274b",
-      "size": 136,
+      "sha256": "7eb070da4f8210f72b2e452ffd5e588900f4a161452bf2d53ab0e324c2e82c10",
+      "size": 108,
       "source": "qml/shared/mediaControls/qmldir"
     },
     {
@@ -6606,8 +7430,8 @@
       "destination": "qml/shared/onScreenKeyboard/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "4bf7d124aad55d6f9ec080c1ea64b0ae0ada3aa254cfa9274ede53f5698ce41c",
-      "size": 125,
+      "sha256": "f23af6fd3422d397051f5c06db8390996c09ce552573f85b95e9449e51852f9f",
+      "size": 94,
       "source": "qml/shared/onScreenKeyboard/qmldir"
     },
     {
@@ -6726,8 +7550,8 @@
       "destination": "qml/shared/overlay/clock/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "b80557d5a149362303f000eb730247afa174a6f75c769c29ae9d64894aa3e9cd",
-      "size": 48,
+      "sha256": "615c7065102b17aa7bda217689407bd05e10b9f4780312990e7163ba1ebdb528",
+      "size": 20,
       "source": "qml/shared/overlay/clock/qmldir"
     },
     {
@@ -6750,8 +7574,8 @@
       "destination": "qml/shared/overlay/crosshair/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "3a7f6121f94b5ecc337fd5231808663ade0b479c1a02aa1dbb75ced0ac06bfe9",
-      "size": 102,
+      "sha256": "4ac03165967a500d21613188d33e7b3458dae6a879d26db36d2287c36fe1bb43",
+      "size": 70,
       "source": "qml/shared/overlay/crosshair/qmldir"
     },
     {
@@ -6766,24 +7590,24 @@
       "destination": "qml/shared/overlay/discord/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "2d47a0d002f65e4aaba47c1f8974ebe4f95f937d42f37dbd3b66e6e0901ca983",
-      "size": 54,
+      "sha256": "135262e0686a0395da64490920ae9ed5b3b07647655c09b324563fdad38af62d",
+      "size": 24,
       "source": "qml/shared/overlay/discord/qmldir"
     },
     {
       "destination": "qml/shared/overlay/floatingImage/FloatingImage.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "928e6f6b7e5fa296fb92faef98aec38af746b8df022dcce7a1ebadd61d76dfd8",
-      "size": 11026,
+      "sha256": "d7d01776a8ec8ac5665babb434f609ff0007227f50da8c8771724bba19fe04dc",
+      "size": 11057,
       "source": "qml/shared/overlay/floatingImage/FloatingImage.qml"
     },
     {
       "destination": "qml/shared/overlay/floatingImage/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "7cab968ea49d38add4d4186f65e95a3e9d181ea6ed0530c36dd8e2a91115c5aa",
-      "size": 72,
+      "sha256": "aa531effc31e0a98137874b5eb86c9161ae3098c970812783ca3447e14654e1a",
+      "size": 36,
       "source": "qml/shared/overlay/floatingImage/qmldir"
     },
     {
@@ -6798,8 +7622,8 @@
       "destination": "qml/shared/overlay/fpsLimiter/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "d1c8553037175618dee221857c9328d7a14ef0714b6825a2a3f8f8dbc80f2e97",
-      "size": 63,
+      "sha256": "2d05e98318a4a50829517645e0ec5b70840cceabf5869c110134584b4fa1af2f",
+      "size": 30,
       "source": "qml/shared/overlay/fpsLimiter/qmldir"
     },
     {
@@ -6814,8 +7638,8 @@
       "destination": "qml/shared/overlay/gamePerformance/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "13852937ce910a72cee642f9d631652c126e1c2e28d64589378659a5e93d62cb",
-      "size": 78,
+      "sha256": "c48a249f61e75d60ea25a4c179e693320edb47f8779b96c62843226d77ac3572",
+      "size": 40,
       "source": "qml/shared/overlay/gamePerformance/qmldir"
     },
     {
@@ -6830,8 +7654,8 @@
       "destination": "qml/shared/overlay/network/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "64df4de951c8ed8a869aa6708a6c7088f2d9832c266d458f2c424980a7787130",
-      "size": 54,
+      "sha256": "1a485377d98cc30a8147fe56da1eb747ab3d1d7957146cffceab10d75e479f1d",
+      "size": 24,
       "source": "qml/shared/overlay/network/qmldir"
     },
     {
@@ -6854,8 +7678,8 @@
       "destination": "qml/shared/overlay/notes/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "063f489f3e3476401dfa3ff5c2ae0ec490d6e63eb5a9b3d9d51adfd60c11bdc5",
-      "size": 82,
+      "sha256": "8e51d85731a587f6789feb0a2ac7f04b709c051c1d52d92676c0673e780d4632",
+      "size": 54,
       "source": "qml/shared/overlay/notes/qmldir"
     },
     {
@@ -6870,16 +7694,16 @@
       "destination": "qml/shared/overlay/notifications/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "47e69fe62a4ff402ced578cb7d02a5f01194d2b8b17b9f7e38f8325a6b5ee804",
-      "size": 72,
+      "sha256": "e725004250e5cbb36892d5145f38e96d6b96c6847430963b93fab5a635b7edbf",
+      "size": 36,
       "source": "qml/shared/overlay/notifications/qmldir"
     },
     {
       "destination": "qml/shared/overlay/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "266f95153b73bba79828d0fa36bfcbc7070e6be6c19c20447aa73fccae91c38f",
-      "size": 554,
+      "sha256": "ac3b9ce6f65b0d18334d598cda7a1646324cd8cc2550faa697306b85c2c0c733",
+      "size": 532,
       "source": "qml/shared/overlay/qmldir"
     },
     {
@@ -6894,8 +7718,8 @@
       "destination": "qml/shared/overlay/recorder/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "99b6b8ba564f62009d716741a92474223651b4b1aac1a577f8c34f0501f821d3",
-      "size": 57,
+      "sha256": "8f7d91bcab9a2f3a3d7f15a883581906e1bbf2e88cf3bbbb2df9a11a50fbe958",
+      "size": 26,
       "source": "qml/shared/overlay/recorder/qmldir"
     },
     {
@@ -6910,16 +7734,16 @@
       "destination": "qml/shared/overlay/resources/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "c1ad90f2d9b4e241017f31b5e5f5f63845c78e8ba32613a960355db5713e1d25",
-      "size": 60,
+      "sha256": "9e211e29e70fd5fbabc7cb80252dbabe5be3eacb0ce6be08b8203ef3cf9a6f8e",
+      "size": 28,
       "source": "qml/shared/overlay/resources/qmldir"
     },
     {
       "destination": "qml/shared/overlay/sidebarRight/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "5afe3c19dcefd7b646081af42b4e6485f5d8c5f925950cb3ec39826b6bb3a2a2",
-      "size": 35,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1,
       "source": "qml/shared/overlay/sidebarRight/qmldir"
     },
     {
@@ -6942,8 +7766,8 @@
       "destination": "qml/shared/overlay/sidebarRight/volumeMixer/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "13cdb7fcdf11cb283968440ac4ca509c5227aad11ab34a14c70f14c77aaf1dc6",
-      "size": 137,
+      "sha256": "181f1e57b00d7d842b02d848566803ed6ff545a2066f7f5419e5feb09f8406f6",
+      "size": 90,
       "source": "qml/shared/overlay/sidebarRight/volumeMixer/qmldir"
     },
     {
@@ -6958,8 +7782,8 @@
       "destination": "qml/shared/overlay/timer/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "4101e0f56d8ca3af20ef3af527ea18ec002bb3b498d65410fa686a454d96f84e",
-      "size": 56,
+      "sha256": "0ca1dde52635fbe411ff44cafcf3c7ba6651c3e95f5625ec6623c615d503847e",
+      "size": 28,
       "source": "qml/shared/overlay/timer/qmldir"
     },
     {
@@ -6974,8 +7798,8 @@
       "destination": "qml/shared/overlay/volumeMixer/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "83a814334220cbf4f24d5890b287cc331f863f5f3c85cf4af2204c33762f4b09",
-      "size": 66,
+      "sha256": "d1a5e1430edc4a057c4dacf245c8f120e342ecbf90231dfb3f172b3ec6b6b067",
+      "size": 32,
       "source": "qml/shared/overlay/volumeMixer/qmldir"
     },
     {
@@ -7102,8 +7926,8 @@
       "destination": "qml/shared/overview/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "8a0d5c20eaf9ce4972be7464a002afe7205ac43052083e1d340951c518a8d754",
-      "size": 585,
+      "sha256": "a91a16fed4a0a2889e5233ff2198a3d67f796331a42f6a8a02e4972f9c7207df",
+      "size": 562,
       "source": "qml/shared/overview/qmldir"
     },
     {
@@ -7126,8 +7950,8 @@
       "destination": "qml/shared/polkit/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "150dd610cded34a35ccc1b9e57b465e197a5599d40bc66db1d6b0c6fd0ee417a",
-      "size": 79,
+      "sha256": "f26263ad6a804a04756ce924fe411702bcb26eeb78a525f40f0deb7b906fc550",
+      "size": 58,
       "source": "qml/shared/polkit/qmldir"
     },
     {
@@ -7150,8 +7974,8 @@
       "destination": "qml/shared/recordingOsd/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "3cadf919688cb37a421b46ea2ddecbf541c1e7b8d86a220933b302c03f82180e",
-      "size": 61,
+      "sha256": "d87894002bc77571765225be8504237a5a94e4895f4e821b778bed30688a15aa",
+      "size": 34,
       "source": "qml/shared/recordingOsd/qmldir"
     },
     {
@@ -7230,8 +8054,8 @@
       "destination": "qml/shared/regionSelector/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "f9e428729b55c9f83443a9d1f7a35b30bbab3e64e06dfbe264c3eec5f5fae024",
-      "size": 439,
+      "sha256": "a2d95c2991fc79f4e2b8981f2552822f3980bc81e0f89e2991801838adea8bf5",
+      "size": 410,
       "source": "qml/shared/regionSelector/qmldir"
     },
     {
@@ -7246,8 +8070,8 @@
       "destination": "qml/shared/rest/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "1a25c7c90235f7035d81a920e3bf5b1a803ebda5a9015382cdbcc322c8167176",
-      "size": 49,
+      "sha256": "e78b710367268640c95006e3b0618a1baa83cac56bf5b22cd49af47096db4763",
+      "size": 30,
       "source": "qml/shared/rest/qmldir"
     },
     {
@@ -7262,8 +8086,8 @@
       "destination": "qml/shared/screenCorners/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "514f7536f677cdaa336a84b23abc3b6c732e772fcd961a513d5232f5f9f7a51d",
-      "size": 64,
+      "sha256": "299bdb6600244d86acb46b8ae71420952c42f9c99179ff64a7c0e5ddd0a4eb55",
+      "size": 36,
       "source": "qml/shared/screenCorners/qmldir"
     },
     {
@@ -7286,8 +8110,8 @@
       "destination": "qml/shared/sessionScreen/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "d5849b4c991d97f9c6e93cead3f266a1c6b9d0b21b820f8b29140040508d5609",
-      "size": 112,
+      "sha256": "7cb1ac7ee5732993b0b40e9945270fced6c2bc02de26afac04247b46bf78ccc2",
+      "size": 84,
       "source": "qml/shared/sessionScreen/qmldir"
     },
     {
@@ -7302,8 +8126,8 @@
       "destination": "qml/shared/shellUpdate/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "0b22b24c5b3ffa069d3c85a2a43f1f94866be90575564701c784c9f5102fdb5a",
-      "size": 72,
+      "sha256": "3044d46c8bea93d3dfee59764384cb039888aadd1ad4638f1540dbe5e9751c48",
+      "size": 46,
       "source": "qml/shared/shellUpdate/qmldir"
     },
     {
@@ -7334,8 +8158,8 @@
       "destination": "qml/shared/tilingOverlay/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "d83b892abf2433ae59136f1653f31186f9b8151aef490e93fe2b6d307589d3f7",
-      "size": 148,
+      "sha256": "ae61dd1f39598e4b9a9764d915ce1c91e8a7c67eb6b5475679378e762fa6fee3",
+      "size": 120,
       "source": "qml/shared/tilingOverlay/qmldir"
     },
     {
@@ -7382,8 +8206,8 @@
       "destination": "qml/shared/wallpaperLauncher/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "2b138f2fef18a811d879bb901fc02dc1bfd5c9954b9a16620e33c3c8b078f80c",
-      "size": 280,
+      "sha256": "9a315f67021baa571dbf68cdc1ebac3f521235cfc8b57f488ef22acdeb0951d5",
+      "size": 248,
       "source": "qml/shared/wallpaperLauncher/qmldir"
     },
     {
@@ -7486,8 +8310,8 @@
       "destination": "qml/shared/wallpaperSelector/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "a2f0283ebe4094c16e349807d520616ddc27bb9b8a95536bcee0f87a7cdecb31",
-      "size": 640,
+      "sha256": "103c1e468f32c7dc287ada6ae8faaafd90c4a3c9f5eea5c0bdcd2bfa081679fe",
+      "size": 608,
       "source": "qml/shared/wallpaperSelector/qmldir"
     },
     {
@@ -7542,34 +8366,43 @@
       "destination": "qml/shared/workspaceStrip/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "f6da3bede85eefc969182a4fb1e12fd05391f8a7c3a90b93452a571c20fbec68",
-      "size": 323,
+      "sha256": "8b58b64de2c528485c9ca25c3a641dc3f3d79705006a9525a5d7441e61133ba4",
+      "size": 294,
       "source": "qml/shared/workspaceStrip/qmldir"
     },
     {
       "destination": "qml/shell.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "37d7a0169a053a317c4e18b0f24424eb9e967d631e5e5914e54889212d37000e",
-      "size": 531,
+      "sha256": "a6a0c626ec93b6a3057b5adeaed498cc40bcc0cccc1742e1b459e257dba4d963",
+      "size": 544,
       "source": "qml/shell.qml"
     }
   ],
   "id": "nihil",
   "parts": {
     "bar": {
-      "bytes": 4731163,
+      "bytes": 5978235,
       "files": [
         "qml/GlobalStates.qml",
+        "qml/common/AiProviderPresets.qml",
         "qml/common/Appearance.qml",
         "qml/common/Config.qml",
+        "qml/common/ConfigFactory.qml",
+        "qml/common/ConfigOptions.qml",
         "qml/common/Directories.qml",
+        "qml/common/FamilyPartLoader.qml",
         "qml/common/FamilyStyle.qml",
         "qml/common/Icons.qml",
+        "qml/common/Images.qml",
         "qml/common/LiquidStyle.qml",
+        "qml/common/MascotCatalog.qml",
+        "qml/common/MediaArtworkCache.qml",
         "qml/common/NihilConfigSchema.qml",
         "qml/common/Persistent.qml",
+        "qml/common/TextEditMenu.qml",
         "qml/common/ThemePresets.qml",
+        "qml/common/Voice.qml",
         "qml/common/functions/ArrangeMath.js",
         "qml/common/functions/ColorUtils.qml",
         "qml/common/functions/ConfigMigrations.js",
@@ -7589,11 +8422,27 @@
         "qml/common/functions/md5.js",
         "qml/common/functions/parallax.js",
         "qml/common/glyph/Glyph.qml",
+        "qml/common/glyph/GlyphArt.frag.qsb",
         "qml/common/glyph/GlyphArt.js",
+        "qml/common/glyph/GlyphArt.qml",
+        "qml/common/glyph/GlyphAtlas.qml",
+        "qml/common/glyph/GlyphBloom.frag.qsb",
+        "qml/common/glyph/GlyphBreeze.frag.qsb",
+        "qml/common/glyph/GlyphBreeze.qml",
+        "qml/common/glyph/GlyphCompose.frag.qsb",
         "qml/common/glyph/GlyphField.frag.qsb",
         "qml/common/glyph/GlyphField.qml",
+        "qml/common/glyph/GlyphForms.frag.qsb",
+        "qml/common/glyph/GlyphStats.frag.qsb",
+        "qml/common/glyph/GlyphWord.qml",
+        "qml/common/glyph/LitGlyph.frag.qsb",
+        "qml/common/glyph/LitGlyph.qml",
+        "qml/common/glyph/WallpaperGlyphs.qml",
+        "qml/common/models/AdaptedMaterialScheme.qml",
+        "qml/common/models/LauncherSearchResult.qml",
         "qml/common/widgets/AngelPartialBorder.qml",
         "qml/common/widgets/AudioVisualizerLayer.qml",
+        "qml/common/widgets/CatalogImageSource.qml",
         "qml/common/widgets/CavaProcess.qml",
         "qml/common/widgets/CavaSpectrum.qml",
         "qml/common/widgets/Circle.qml",
@@ -7722,53 +8571,112 @@
         "qml/nihil/style/NihilStyle.qml",
         "qml/plugin.json",
         "qml/qmldir",
+        "qml/services/Ai.qml",
+        "qml/services/AppCatalog.qml",
         "qml/services/AppLauncher.qml",
         "qml/services/AppSearch.qml",
         "qml/services/Audio.qml",
+        "qml/services/Autostart.qml",
         "qml/services/AwwwBackend.qml",
         "qml/services/Battery.qml",
         "qml/services/BluetoothStatus.qml",
+        "qml/services/Booru.qml",
+        "qml/services/BooruResponseData.qml",
         "qml/services/Brightness.qml",
         "qml/services/CalendarSync.qml",
+        "qml/services/CavaTheme.qml",
         "qml/services/CompositorConfig.qml",
         "qml/services/CompositorHyprland.qml",
+        "qml/services/CompositorJay.qml",
         "qml/services/CompositorRules.qml",
         "qml/services/CompositorService.qml",
+        "qml/services/CompositorSettingRows.qml",
+        "qml/services/ConflictKiller.qml",
         "qml/services/CustomWidgets.qml",
+        "qml/services/DankSocket.qml",
         "qml/services/DateTime.qml",
+        "qml/services/DesktopArrange.qml",
+        "qml/services/DesktopEditHistory.qml",
+        "qml/services/DesktopEditStage.qml",
+        "qml/services/DesktopItems.qml",
+        "qml/services/DesktopPresets.qml",
+        "qml/services/DesktopWidgetLayout.qml",
+        "qml/services/DesktopWidgetStacks.qml",
+        "qml/services/DevNavigation.qml",
+        "qml/services/DeviceEvents.qml",
         "qml/services/Edid.js",
         "qml/services/Events.qml",
+        "qml/services/FirstRunExperience.qml",
+        "qml/services/FontSyncService.qml",
         "qml/services/GameMode.qml",
+        "qml/services/GamePerformanceService.qml",
+        "qml/services/GlobalActions.qml",
         "qml/services/Hub.qml",
         "qml/services/HyprlandModel.js",
+        "qml/services/Hyprsunset.qml",
+        "qml/services/IconThemeService.qml",
+        "qml/services/Idle.qml",
+        "qml/services/JapaneseDictionary.qml",
+        "qml/services/KeyboardIndicators.qml",
         "qml/services/LiveActivities.qml",
+        "qml/services/LivePins.qml",
         "qml/services/Lume.qml",
+        "qml/services/LyricsService.qml",
+        "qml/services/MascotChaos.qml",
+        "qml/services/MascotMood.qml",
         "qml/services/MaterialThemeLoader.qml",
+        "qml/services/MemoryPressureService.qml",
         "qml/services/MinimizedWindows.qml",
         "qml/services/MprisController.qml",
         "qml/services/Network.qml",
+        "qml/services/NiriAnimationPresets.qml",
         "qml/services/NiriService.qml",
+        "qml/services/Notepad.qml",
         "qml/services/Notifications.qml",
         "qml/services/Plugins.qml",
         "qml/services/PolkitService.qml",
         "qml/services/PolkitServiceImpl.qml",
+        "qml/services/PowerProfilePersistence.qml",
+        "qml/services/Privacy.qml",
         "qml/services/RecorderStatus.qml",
         "qml/services/ResourceUsage.qml",
+        "qml/services/ScreenTime.qml",
+        "qml/services/ShellEditSession.qml",
         "qml/services/ShellLayoutController.qml",
         "qml/services/ShellUpdates.qml",
         "qml/services/SystemInfo.qml",
+        "qml/services/TaskbarApps.qml",
         "qml/services/ThemeService.qml",
+        "qml/services/TimerService.qml",
+        "qml/services/Todo.qml",
         "qml/services/Translation.qml",
         "qml/services/TrayService.qml",
         "qml/services/UmbrielModel.js",
         "qml/services/UmbrielToml.js",
         "qml/services/Undo.qml",
+        "qml/services/Updates.qml",
+        "qml/services/VoiceSearch.qml",
+        "qml/services/Vpn.qml",
+        "qml/services/Wallhaven.qml",
         "qml/services/WallpaperListener.qml",
         "qml/services/WallpaperLuma.qml",
+        "qml/services/WallpaperSources.js",
         "qml/services/Wallpapers.qml",
         "qml/services/Weather.qml",
         "qml/services/WebWallpaper.qml",
+        "qml/services/WidgetPowerManager.qml",
+        "qml/services/WindowPreviewService.qml",
+        "qml/services/WorldClock.qml",
         "qml/services/YtMusic.qml",
+        "qml/services/ai/AiMessageData.qml",
+        "qml/services/ai/AiModel.qml",
+        "qml/services/ai/AiProviderCatalog.qml",
+        "qml/services/ai/AnthropicApiStrategy.qml",
+        "qml/services/ai/ApiStrategy.qml",
+        "qml/services/ai/GeminiApiStrategy.qml",
+        "qml/services/ai/MistralApiStrategy.qml",
+        "qml/services/ai/OpenAiApiStrategy.qml",
+        "qml/services/ai/OpenAiResponseApiStrategy.qml",
         "qml/services/brightnessPolicy.js",
         "qml/services/calendar_ics.js",
         "qml/services/deferred/AnimeService.qml",
@@ -7790,6 +8698,7 @@
         "qml/services/deferred/Shelf.qml",
         "qml/services/deferred/SongRec.qml",
         "qml/services/deferred/Ydotool.qml",
+        "qml/services/idlePolicy.js",
         "qml/services/network/WifiAccessPoint.qml",
         "qml/shared/background/Backdrop.qml",
         "qml/shared/background/Background.qml",
@@ -7959,11 +8868,12 @@
         "qml/shared/overlay/OverlayLook.qml",
         "qml/shared/overlay/OverlaySegments.qml",
         "qml/shared/overlay/OverlaySlider.qml",
-        "qml/shared/overlay/OverlaySwitch.qml"
+        "qml/shared/overlay/OverlaySwitch.qml",
+        "qml/shared/wallpaperSelector/OnlineWallpapers.qml"
       ]
     },
     "core": {
-      "bytes": 34305,
+      "bytes": 34385,
       "files": [
         "LICENSE",
         "NOTICE",
@@ -7975,6 +8885,7 @@
         "qml/common/models/qmldir",
         "qml/common/models/quickToggles/qmldir",
         "qml/common/qmldir",
+        "qml/common/utils/qmldir",
         "qml/common/widgets/qmldir",
         "qml/common/widgets/shapes/qmldir",
         "qml/nihil/apps/qmldir",
@@ -8003,6 +8914,7 @@
         "qml/nihil/wallpapers/qmldir",
         "qml/nihil/welcome/qmldir",
         "qml/nihil/widgets/qmldir",
+        "qml/services/ai/qmldir",
         "qml/services/deferred/qmldir",
         "qml/services/network/qmldir",
         "qml/services/qmldir",
@@ -8085,21 +8997,33 @@
       ]
     },
     "desktop": {
-      "bytes": 9022417,
+      "bytes": 10176397,
       "files": [
         "data/presets/nihil-default.json",
         "preview.webp",
         "qml/GlobalStates.qml",
+        "qml/common/AiProviderPresets.qml",
         "qml/common/Appearance.qml",
         "qml/common/Config.qml",
+        "qml/common/ConfigFactory.qml",
+        "qml/common/ConfigOptions.qml",
         "qml/common/Directories.qml",
+        "qml/common/FamilyPartLoader.qml",
         "qml/common/FamilyStyle.qml",
         "qml/common/FamilyTransitionOverlay.qml",
         "qml/common/Icons.qml",
+        "qml/common/Images.qml",
+        "qml/common/KeepWarm.qml",
         "qml/common/LiquidStyle.qml",
+        "qml/common/MascotCatalog.qml",
+        "qml/common/MediaArtworkCache.qml",
+        "qml/common/NetworkTraffic.qml",
         "qml/common/NihilConfigSchema.qml",
         "qml/common/Persistent.qml",
+        "qml/common/TextEditMenu.qml",
         "qml/common/ThemePresets.qml",
+        "qml/common/ToastManager.qml",
+        "qml/common/Voice.qml",
         "qml/common/functions/ArrangeMath.js",
         "qml/common/functions/ColorUtils.qml",
         "qml/common/functions/ConfigMigrations.js",
@@ -8153,6 +9077,12 @@
         "qml/common/glyph/LitGlyph.frag.qsb",
         "qml/common/glyph/LitGlyph.qml",
         "qml/common/glyph/WallpaperGlyphs.qml",
+        "qml/common/m3/M3Palette.qml",
+        "qml/common/m3/M3ToolTip.qml",
+        "qml/common/models/AdaptedMaterialScheme.qml",
+        "qml/common/models/AnimatedTabIndexPair.qml",
+        "qml/common/models/FolderListModelWithHistory.qml",
+        "qml/common/models/LauncherSearchResult.qml",
         "qml/common/models/quickToggles/AntiFlashbangToggle.qml",
         "qml/common/models/quickToggles/AudioToggle.qml",
         "qml/common/models/quickToggles/BluetoothToggle.qml",
@@ -8173,6 +9103,28 @@
         "qml/common/models/quickToggles/QuickToggleModel.qml",
         "qml/common/models/quickToggles/ScreenSnipToggle.qml",
         "qml/common/models/quickToggles/VpnToggle.qml",
+        "qml/common/pill/HeatHold.qml",
+        "qml/common/pill/IslandPanel.qml",
+        "qml/common/pill/PillMotion.qml",
+        "qml/common/pill/PillTheme.qml",
+        "qml/common/utils/ImageDownloaderProcess.qml",
+        "qml/common/welcome/WelcomeActionButton.qml",
+        "qml/common/welcome/WelcomeChoiceRow.qml",
+        "qml/common/welcome/WelcomeDesk.qml",
+        "qml/common/welcome/WelcomeFeaturesPage.qml",
+        "qml/common/welcome/WelcomeFill.qml",
+        "qml/common/welcome/WelcomeHost.qml",
+        "qml/common/welcome/WelcomeIcon.qml",
+        "qml/common/welcome/WelcomeIntroPage.qml",
+        "qml/common/welcome/WelcomeKey.qml",
+        "qml/common/welcome/WelcomeLayoutPage.qml",
+        "qml/common/welcome/WelcomeListAction.qml",
+        "qml/common/welcome/WelcomePlate.qml",
+        "qml/common/welcome/WelcomePoster.qml",
+        "qml/common/welcome/WelcomeReadyPage.qml",
+        "qml/common/welcome/WelcomeSegmentedControl.qml",
+        "qml/common/welcome/WelcomeText.qml",
+        "qml/common/welcome/WelcomeThemePage.qml",
         "qml/common/widgets/AddressBar.qml",
         "qml/common/widgets/AddressBreadcrumb.qml",
         "qml/common/widgets/AngelPartialBorder.qml",
@@ -8379,6 +9331,9 @@
         "qml/common/widgets/shapes/shapes/rounded-corner.js",
         "qml/common/widgets/shapes/shapes/rounded-polygon.js",
         "qml/common/widgets/shapes/shapes/utils.js",
+        "qml/common/widgets/widgetCanvas/AbstractOverlayWidget.qml",
+        "qml/common/widgets/widgetCanvas/AbstractWidget.qml",
+        "qml/common/widgets/widgetCanvas/WidgetCanvas.qml",
         "qml/nihil/GlobalStates.qml",
         "qml/nihil/NihilConfigSchema.qml",
         "qml/nihil/NihilFamilyStyle.qml",
@@ -8562,54 +9517,112 @@
         "qml/nihil/widgets/NihilWorldClockFace.qml",
         "qml/plugin.json",
         "qml/qmldir",
+        "qml/services/Ai.qml",
+        "qml/services/AppCatalog.qml",
         "qml/services/AppLauncher.qml",
         "qml/services/AppSearch.qml",
         "qml/services/Audio.qml",
+        "qml/services/Autostart.qml",
         "qml/services/AwwwBackend.qml",
         "qml/services/Battery.qml",
         "qml/services/BluetoothStatus.qml",
+        "qml/services/Booru.qml",
+        "qml/services/BooruResponseData.qml",
         "qml/services/Brightness.qml",
         "qml/services/CalendarSync.qml",
+        "qml/services/CavaTheme.qml",
         "qml/services/CompositorConfig.qml",
         "qml/services/CompositorHyprland.qml",
+        "qml/services/CompositorJay.qml",
         "qml/services/CompositorRules.qml",
         "qml/services/CompositorService.qml",
+        "qml/services/CompositorSettingRows.qml",
+        "qml/services/ConflictKiller.qml",
         "qml/services/CustomWidgets.qml",
+        "qml/services/DankSocket.qml",
         "qml/services/DateTime.qml",
+        "qml/services/DesktopArrange.qml",
+        "qml/services/DesktopEditHistory.qml",
+        "qml/services/DesktopEditStage.qml",
+        "qml/services/DesktopItems.qml",
+        "qml/services/DesktopPresets.qml",
+        "qml/services/DesktopWidgetLayout.qml",
+        "qml/services/DesktopWidgetStacks.qml",
+        "qml/services/DevNavigation.qml",
+        "qml/services/DeviceEvents.qml",
         "qml/services/Edid.js",
         "qml/services/Events.qml",
+        "qml/services/FirstRunExperience.qml",
+        "qml/services/FontSyncService.qml",
         "qml/services/GameMode.qml",
+        "qml/services/GamePerformanceService.qml",
+        "qml/services/GlobalActions.qml",
         "qml/services/Hub.qml",
         "qml/services/HyprlandModel.js",
+        "qml/services/Hyprsunset.qml",
+        "qml/services/IconThemeService.qml",
+        "qml/services/Idle.qml",
+        "qml/services/JapaneseDictionary.qml",
+        "qml/services/KeyboardIndicators.qml",
         "qml/services/LiveActivities.qml",
+        "qml/services/LivePins.qml",
         "qml/services/Lume.qml",
+        "qml/services/LyricsService.qml",
+        "qml/services/MascotChaos.qml",
+        "qml/services/MascotMood.qml",
         "qml/services/MaterialThemeLoader.qml",
+        "qml/services/MemoryPressureService.qml",
         "qml/services/MinimizedWindows.qml",
         "qml/services/MprisController.qml",
         "qml/services/Network.qml",
+        "qml/services/NiriAnimationPresets.qml",
         "qml/services/NiriService.qml",
+        "qml/services/Notepad.qml",
         "qml/services/Notifications.qml",
         "qml/services/Plugins.qml",
         "qml/services/PolkitService.qml",
         "qml/services/PolkitServiceImpl.qml",
+        "qml/services/PowerProfilePersistence.qml",
+        "qml/services/Privacy.qml",
         "qml/services/RecorderStatus.qml",
         "qml/services/ResourceUsage.qml",
+        "qml/services/ScreenTime.qml",
+        "qml/services/ShellEditSession.qml",
         "qml/services/ShellLayoutController.qml",
         "qml/services/ShellUpdates.qml",
         "qml/services/SystemInfo.qml",
+        "qml/services/TaskbarApps.qml",
         "qml/services/ThemeService.qml",
+        "qml/services/TimerService.qml",
+        "qml/services/Todo.qml",
         "qml/services/Translation.qml",
         "qml/services/TrayService.qml",
         "qml/services/UmbrielModel.js",
         "qml/services/UmbrielToml.js",
         "qml/services/Undo.qml",
+        "qml/services/Updates.qml",
+        "qml/services/VoiceSearch.qml",
+        "qml/services/Vpn.qml",
+        "qml/services/Wallhaven.qml",
         "qml/services/WallpaperListener.qml",
         "qml/services/WallpaperLuma.qml",
         "qml/services/WallpaperSources.js",
         "qml/services/Wallpapers.qml",
         "qml/services/Weather.qml",
         "qml/services/WebWallpaper.qml",
+        "qml/services/WidgetPowerManager.qml",
+        "qml/services/WindowPreviewService.qml",
+        "qml/services/WorldClock.qml",
         "qml/services/YtMusic.qml",
+        "qml/services/ai/AiMessageData.qml",
+        "qml/services/ai/AiModel.qml",
+        "qml/services/ai/AiProviderCatalog.qml",
+        "qml/services/ai/AnthropicApiStrategy.qml",
+        "qml/services/ai/ApiStrategy.qml",
+        "qml/services/ai/GeminiApiStrategy.qml",
+        "qml/services/ai/MistralApiStrategy.qml",
+        "qml/services/ai/OpenAiApiStrategy.qml",
+        "qml/services/ai/OpenAiResponseApiStrategy.qml",
         "qml/services/brightnessPolicy.js",
         "qml/services/calendar_ics.js",
         "qml/services/deferred/AnimeService.qml",
@@ -8945,5 +9958,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.5.1"
+  "version": "0.5.2"
 }

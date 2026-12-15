@@ -1,4 +1,3 @@
-module nihil.style
 NAppIcon 1.0 NAppIcon.qml
 NButton 1.0 NButton.qml
 NDial 1.0 NDial.qml

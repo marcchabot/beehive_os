@@ -1,4 +1,3 @@
-module nihil.clipboard
 ClipPreview 1.0 ClipPreview.qml
 ClipRow 1.0 ClipRow.qml
 NihilClipboard 1.0 NihilClipboard.qml

@@ -1,4 +1,3 @@
-module shared.background.edit
 EditWallpaperStrip 1.0 EditWallpaperStrip.qml
 ScrollEdgeFade 1.0 ScrollEdgeFade.qml
 WidgetPortraits 1.0 WidgetPortraits.qml

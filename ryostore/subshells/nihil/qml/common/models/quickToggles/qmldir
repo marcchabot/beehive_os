@@ -1,4 +1,3 @@
-module common.models.quickToggles
 AntiFlashbangToggle 1.0 AntiFlashbangToggle.qml
 AudioToggle 1.0 AudioToggle.qml
 BluetoothToggle 1.0 BluetoothToggle.qml

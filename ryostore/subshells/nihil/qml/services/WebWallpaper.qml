@@ -56,7 +56,7 @@ Singleton {
         id: hostProbeProc
         command: [
             root.runner,
-            Quickshell.shellPath("modules/shared/background/WebWallpaperHost.qml"),
+            Quickshell.shellPath("shared/background/WebWallpaperHost.qml"),
             "--", "--probe"
         ]
         stderr: StdioCollector { id: hostProbeErr }
@@ -76,7 +76,7 @@ Singleton {
             required property var modelData
 
             readonly property string screenName: modelData?.name ?? ""
-            readonly property string hostPath: Quickshell.shellPath("modules/shared/background/WebWallpaperHost.qml")
+            readonly property string hostPath: Quickshell.shellPath("shared/background/WebWallpaperHost.qml")
             property bool wantStart: false
             property bool restarting: false
 

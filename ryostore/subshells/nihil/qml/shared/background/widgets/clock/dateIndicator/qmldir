@@ -1,4 +1,3 @@
-module shared.background.widgets.clock.dateIndicator
 BubbleDate 1.0 BubbleDate.qml
 DateIndicator 1.0 DateIndicator.qml
 RectangleDate 1.0 RectangleDate.qml

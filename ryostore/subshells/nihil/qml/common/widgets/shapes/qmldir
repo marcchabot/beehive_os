@@ -1,3 +1,2 @@
-module common.widgets.shapes
 ShapeCanvas 1.0 ShapeCanvas.qml
 StandaloneShape 1.0 StandaloneShape.qml

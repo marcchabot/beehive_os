@@ -1,4 +1,3 @@
-module nihil.settings
 AboutView 1.0 AboutView.qml
 AccentSwatches 1.0 AccentSwatches.qml
 BarArrangement 1.0 BarArrangement.qml

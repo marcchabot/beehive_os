@@ -1,4 +1,3 @@
-module common.widgets
 AddressBar 1.0 AddressBar.qml
 AddressBreadcrumb 1.0 AddressBreadcrumb.qml
 AngelPartialBorder 1.0 AngelPartialBorder.qml
@@ -175,3 +174,4 @@ ZzzPanelBackdrop 1.0 ZzzPanelBackdrop.qml
 ZzzPlate 1.0 ZzzPlate.qml
 ZzzSurfaceAccent 1.0 ZzzSurfaceAccent.qml
 ZzzTechFrame 1.0 ZzzTechFrame.qml
+WallpaperGlyphs 1.0 ../glyph/WallpaperGlyphs.qml

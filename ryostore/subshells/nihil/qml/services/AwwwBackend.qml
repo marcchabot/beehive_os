@@ -8,7 +8,7 @@ import Quickshell.Io
 import common
 import "../common/functions"
 import services
-import "../modules/common/functions/WallpaperTransitions.js" as TransitionPolicy
+import "../common/functions/WallpaperTransitions.js" as TransitionPolicy
 
 Singleton {
     id: root

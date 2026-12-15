@@ -75,8 +75,8 @@ Singleton {
      * @returns {Qt.rgba} The resulting color.
      */
     function adaptToAccent(color1, color2) {
-        var c1 = Qt.color(color1);
-        var c2 = Qt.color(color2);
+        var c1 = (color1 === undefined || color1 === null || color1 === "") ? Qt.rgba(0,0,0,0) : Qt.color(color1);
+        var c2 = (color2 === undefined || color2 === null || color2 === "") ? c1 : Qt.color(color2);
 
         var hue = c2.hslHue;
         var sat = c2.hslSaturation;

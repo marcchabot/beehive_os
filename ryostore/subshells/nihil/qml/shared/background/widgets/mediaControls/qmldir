@@ -1,4 +1,3 @@
-module shared.background.widgets.mediaControls
 InstrumentPlayer 1.0 InstrumentPlayer.qml
 MediaControlsWidget 1.0 MediaControlsWidget.qml
 MediaRest 1.0 MediaRest.qml
