@@ -46,7 +46,7 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "834a08377aac282421cd769a4eedfe967f5870215907e74159bf57e74b78439b",
+      "sha256": "d8b746cb46a13c5fd8542f3cdfb11b652f64256ffe77d4909dc7a26d532e3892",
       "size": 2200,
       "source": "item.toml"
     },
@@ -9958,5 +9958,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.5.4"
+  "version": "0.5.5"
 }

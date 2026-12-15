@@ -6260,7 +6260,7 @@
    "description": "Port adapté pour Ryoku de la famille NiHiL du shell iNiR (snowarch).\nBarre flottante en verre sur n'importe quel bord, dashboard à pages, lock screen\npropre, OSD, notifications, dock et widgets desktop — le look « panes of glass\nin front of your wallpaper ».",
    "id": "nihil",
    "manifest": "manifest.json",
-   "manifestSha256": "27959c23fcaf9ff1a0086dea45d19aa3cc94056e400a1f8d48811e3c4783d2c6",
+   "manifestSha256": "dee1f44da99f451820fe954126420a1ac9f8e46a0ee4f8c935e6025fd90f1a47",
    "metadata": {
     "standaloneBar": true
    },
@@ -6297,7 +6297,7 @@
     "lock"
    ],
    "upstream": "https://github.com/snowarch/iNiR",
-   "version": "0.5.2"
+   "version": "0.5.5"
   },
   {
    "accent": "#c75a2b",
