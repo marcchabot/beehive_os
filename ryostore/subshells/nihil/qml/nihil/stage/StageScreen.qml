@@ -186,7 +186,7 @@ Scope {
             NihilBar {
                 id: bar
                 anchors.fill: parent
-                output: stage.output
+                modelData: stage.modelData
                 clear: stage.clear
             }
         }
