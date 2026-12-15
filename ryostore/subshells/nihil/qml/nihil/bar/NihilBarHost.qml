@@ -5,7 +5,7 @@ import Quickshell
 import Quickshell.Wayland
 import shell.services as Ryoku
 import nihil
-import ".."
+import "../style"
 
 // The bar's own layer window: the Ryoku contract asks the bar scene to bring its
 // own PanelWindow (chroma's bar does the same); the Frame host mounts the scene
