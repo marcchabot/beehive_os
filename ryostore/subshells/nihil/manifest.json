@@ -46,7 +46,7 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "81bf7a6d6c0676d50f0bf0988a1767d7b84ec472127aa8bbe0eb938065d1d546",
+      "sha256": "f5abf98d310f61d156debac0047393ca2b82ab87fb9a3bedb842a1b84f9a82b6",
       "size": 2200,
       "source": "item.toml"
     },
@@ -2478,16 +2478,16 @@
       "destination": "qml/nihil/apps/AppTile.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "227474a22a94c026a130ff556734140ffefbe68b4661238f53ff37ab944b7a45",
-      "size": 7973,
+      "sha256": "2948242c7373b51bda8e41f60640a1efc425f13b8cfd0f149e5d6ed23e6bf31b",
+      "size": 7977,
       "source": "qml/nihil/apps/AppTile.qml"
     },
     {
       "destination": "qml/nihil/apps/FolderView.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "647e1ec1f6c0250fcf3448d36fd35e2cede6eedd66086f457e3641da0ce347df",
-      "size": 7051,
+      "sha256": "fd5baf8a721d53dc441886030059a4e4c04795dddabc5597858d8eee17718001",
+      "size": 7055,
       "source": "qml/nihil/apps/FolderView.qml"
     },
     {
@@ -2502,24 +2502,24 @@
       "destination": "qml/nihil/apps/NihilApps.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "01576e5b123d8e1473dcc13dac56f7fd1ae447e35dc202c589bcebf95ea5d64c",
-      "size": 12608,
+      "sha256": "5b518eb5bdb09f82f7bd35c8e98abaeeb9007dfa1fec58551952b2cdf2fb7562",
+      "size": 12612,
       "source": "qml/nihil/apps/NihilApps.qml"
     },
     {
       "destination": "qml/nihil/apps/NihilLauncher.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "50e0ade6250737eb7da417973dc14aaebb6c16279c2d6699be6f5f29dd37f297",
-      "size": 8150,
+      "sha256": "be4f8e3ecda66ca9665a936e43e99412b437e09b63f3c443e8c9d5d2fcf78f77",
+      "size": 8154,
       "source": "qml/nihil/apps/NihilLauncher.qml"
     },
     {
       "destination": "qml/nihil/apps/NihilSearchResults.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "43bfb3ff966936b9c090fd4246d37808c53376b92949802dbdbb362f3e80e68e",
-      "size": 8844,
+      "sha256": "69a3e0bb1776834c97f9df40a195e2406f86f73e47050ed1a33913e89351c015",
+      "size": 8848,
       "source": "qml/nihil/apps/NihilSearchResults.qml"
     },
     {
@@ -2534,8 +2534,8 @@
       "destination": "qml/nihil/background/NihilDesktopMenu.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "99026cfcda78c95edf56425c2310ab074320a2c5e0ef79081de486a113699512",
-      "size": 7404,
+      "sha256": "c7c8df11adb68b185bed0254e6837942cd2761d1f4b7a26bc0222be06597ae68",
+      "size": 7406,
       "source": "qml/nihil/background/NihilDesktopMenu.qml"
     },
     {
@@ -2558,16 +2558,16 @@
       "destination": "qml/nihil/bar/NihilBar.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "e55d737df72e1cd8efc392ec0ac92c4a9d3d9c7bd26bba61a62c4beb6837edf0",
-      "size": 37693,
+      "sha256": "d643a617ea743720c4ed1b7800613642aa2f68978e9c0c3a3f8e1ecc09042f36",
+      "size": 37697,
       "source": "qml/nihil/bar/NihilBar.qml"
     },
     {
       "destination": "qml/nihil/bar/NihilTrayMenu.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "7956e00dd22dbb224e54d623c9df428240206af9c656a5dbb99f841888dae050",
-      "size": 14876,
+      "sha256": "5147feb543796b3c0f471b5dbda795b972335793b1131797135020e9ceeea9a7",
+      "size": 14878,
       "source": "qml/nihil/bar/NihilTrayMenu.qml"
     },
     {
@@ -2582,24 +2582,24 @@
       "destination": "qml/nihil/clipboard/ClipPreview.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "1a867b14a2abd5973f675226d50e6827fa0a8667fa3ee91120dde86091c12793",
-      "size": 2480,
+      "sha256": "cb478af09190f4ab6d9a55b0e043296e9e949c4b520b254446b94b38f7ed924a",
+      "size": 2482,
       "source": "qml/nihil/clipboard/ClipPreview.qml"
     },
     {
       "destination": "qml/nihil/clipboard/ClipRow.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "b2a3f1c5369d8293a25cbea1bb52b62a1959dbc77b1bd60b53fcc0a73b68101f",
-      "size": 2082,
+      "sha256": "936b8440b3f4f1dc2277f40aeb73764e427392fa2051ae53bef47140eba0a782",
+      "size": 2084,
       "source": "qml/nihil/clipboard/ClipRow.qml"
     },
     {
       "destination": "qml/nihil/clipboard/NihilClipboard.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "bde72db3e9fa4c98d2a8183b9cc3f13ceff7912cf2000dc1f963133932129354",
-      "size": 9149,
+      "sha256": "fb631307a25cb5039b6912d6c565bd9dcaec84402387187d251a5e71b5572a72",
+      "size": 9153,
       "source": "qml/nihil/clipboard/NihilClipboard.qml"
     },
     {
@@ -2614,16 +2614,16 @@
       "destination": "qml/nihil/control/ControlList.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "81c43f2ee81c463e8327f0e5b017160895fc91c7c2b892675bef5f575f32f04c",
-      "size": 22838,
+      "sha256": "992116885ff5951993c02b15ee060c1b6314e1b24ed8c88357642a04d1021e1a",
+      "size": 22840,
       "source": "qml/nihil/control/ControlList.qml"
     },
     {
       "destination": "qml/nihil/control/NihilControl.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "d92039d767b37237ec93ee381fe25f8c949392265351fd7f323e67db17b08dcb",
-      "size": 22354,
+      "sha256": "291d2991a794ac645b74e18ff3dc53918b2a780ccd593858b836e909d9dbd2c8",
+      "size": 22358,
       "source": "qml/nihil/control/NihilControl.qml"
     },
     {
@@ -2638,16 +2638,16 @@
       "destination": "qml/nihil/critical/NihilVerbs.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "d9d3767d38e36f9107533ad6be5d19a641aba0f33c6c5e105e912145a978e514",
-      "size": 1344,
+      "sha256": "7ee1f1c905e56645b50f4f13235cb356356ec6848d16d1c1389b5e0406579ffa",
+      "size": 1346,
       "source": "qml/nihil/critical/NihilVerbs.qml"
     },
     {
       "destination": "qml/nihil/critical/ShellNihilCriticalPanels.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "5d4a5191f36fd6192f6f27e337ecd6fa70eca1cdb995e797b4fe86767e2a9572",
-      "size": 1995,
+      "sha256": "b7e0a43488eb6e93f9b3a3e1baaee343a95cf3e68eee4b53e53efb7769c2acfc",
+      "size": 2001,
       "source": "qml/nihil/critical/ShellNihilCriticalPanels.qml"
     },
     {
@@ -2662,16 +2662,16 @@
       "destination": "qml/nihil/dashboard/NihilDashboard.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "109109dd03b2fa96f43106341b038a565b9afa644cd1eda1c6333c85dc159b9a",
-      "size": 20643,
+      "sha256": "60ec6c061a28bf82c873c0aa778d9b0d89bda3d32a4c2353591a3118e472b221",
+      "size": 20647,
       "source": "qml/nihil/dashboard/NihilDashboard.qml"
     },
     {
       "destination": "qml/nihil/dashboard/NihilDashboardTabs.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "5007ea8d3745d757c2a2889c346474852915badde461c5e5f57174a66d4e8922",
-      "size": 3333,
+      "sha256": "1c52ece7471c8c89183d187230fd233f2ca898f1e81df7686006deefb97f2714",
+      "size": 3337,
       "source": "qml/nihil/dashboard/NihilDashboardTabs.qml"
     },
     {
@@ -2686,24 +2686,24 @@
       "destination": "qml/nihil/dock/DockPreview.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "48bb9ef279f584200c395b0cf88d75c58f0128f1239a95ee8378296ed67dea43",
-      "size": 8084,
+      "sha256": "517f07354f0cd7005806d79cedf760bbd8ac8123fa11b8b4bc3f91da625cf5ac",
+      "size": 8090,
       "source": "qml/nihil/dock/DockPreview.qml"
     },
     {
       "destination": "qml/nihil/dock/DockStrip.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "5e35ea43cb72a3989a60930cc227cbb2f7c92f134f359d99dee9bc349a04e383",
-      "size": 22861,
+      "sha256": "1e73c08423b2318b1a1b16510179d9703069f8269999417f2231742c6a416d11",
+      "size": 22865,
       "source": "qml/nihil/dock/DockStrip.qml"
     },
     {
       "destination": "qml/nihil/dock/NihilDock.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "a4de56aa76575e762ce8528a77264a7e09f06e3c710e8b449df8db753d3e99c1",
-      "size": 15578,
+      "sha256": "20a6eb00ff6add8e5c9bd9d7be9f049de0630ee78a1fd36cad773190c15a7cd7",
+      "size": 15584,
       "source": "qml/nihil/dock/NihilDock.qml"
     },
     {
@@ -2718,72 +2718,72 @@
       "destination": "qml/nihil/edit/NihilChips.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "4e5e27a7dbccc6200f155331d2c63a2b0be1801f8ab82ff8facfe8e95713c668",
-      "size": 2155,
+      "sha256": "c5023a37dce11e4949d6fb58681d40cf77f643d4973963a239a11780273d22b1",
+      "size": 2157,
       "source": "qml/nihil/edit/NihilChips.qml"
     },
     {
       "destination": "qml/nihil/edit/NihilEdgeSheet.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "8814e316d3dfc4a74dbc86d17066207653da4757987840cfff850addd7935e7e",
-      "size": 17148,
+      "sha256": "40bc7f2039a5ed3de59ddf8bb904da44443b392200b9c1a0ea2c9633a57c19d1",
+      "size": 17150,
       "source": "qml/nihil/edit/NihilEdgeSheet.qml"
     },
     {
       "destination": "qml/nihil/edit/NihilEditDesk.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "b1c5e11a86d467163984459fd0803a57cdc6920495b2bf5544cf0adc1b065a60",
-      "size": 46352,
+      "sha256": "415af8247f962323918447d2f1b58ea129ad091d1b91a4abcb4d3e7f59d3a7f4",
+      "size": 46354,
       "source": "qml/nihil/edit/NihilEditDesk.qml"
     },
     {
       "destination": "qml/nihil/edit/NihilEditLook.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "5533e15afc2b6f46ef7f3e7b2cbf4f8a1537f713cb94d54219cde5c5bc09f8fd",
-      "size": 683,
+      "sha256": "fd54ac8a61f3d036a60c4cae28f806664a0092bbcb8947ea42ba14b0b293b100",
+      "size": 685,
       "source": "qml/nihil/edit/NihilEditLook.qml"
     },
     {
       "destination": "qml/nihil/edit/NihilEditStage.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "8360f6251b193cf5f63e48a32af52063d96e077eaa6077ab93982bf71d725550",
-      "size": 7178,
+      "sha256": "4f181633c15b8405b79d8180555c3cadc825ab6ec93bedc8ebc2855e085e359e",
+      "size": 7180,
       "source": "qml/nihil/edit/NihilEditStage.qml"
     },
     {
       "destination": "qml/nihil/edit/NihilShelfFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "1d6c68f813b454b2cb86f239572b3a93aef8b7c4e59dc902ebfd8f803baa9302",
-      "size": 5099,
+      "sha256": "3e4b076f88df8fe5f41026ea7df95738853807b4c21213c6988d8dcf600c01c5",
+      "size": 5101,
       "source": "qml/nihil/edit/NihilShelfFace.qml"
     },
     {
       "destination": "qml/nihil/edit/NihilWidgetOutfit.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "17391cf8dd1498706e31da49ea166a243fa9c6cd51dcb1e59d4236358d06e0cd",
-      "size": 20580,
+      "sha256": "1c7cb3b6c1987ebbd1b8f2d80dd78a9645fab191a74efa1d9a12b892a4593fc3",
+      "size": 20582,
       "source": "qml/nihil/edit/NihilWidgetOutfit.qml"
     },
     {
       "destination": "qml/nihil/edit/NihilWidgetSheet.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "b14df8c4f60dc6567aaf5dc11a5341dfe13d3d26bb635dd13467282ea28764ad",
-      "size": 1119,
+      "sha256": "22a653dea94765b508c6dd476a277dca21678dcbdf5df655a96d61dc54efbdfb",
+      "size": 1121,
       "source": "qml/nihil/edit/NihilWidgetSheet.qml"
     },
     {
       "destination": "qml/nihil/edit/NihilWidgetStyle.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "73955f1541f14505b0905b51eef8b2a6cab27cb8c2aeda3a9e4819e8d149be77",
-      "size": 14609,
+      "sha256": "1a970be2191741d3ec76db3b466e7736d48f25df4bf0c1f5a5c0cadcde0c1056",
+      "size": 14611,
       "source": "qml/nihil/edit/NihilWidgetStyle.qml"
     },
     {
@@ -2798,8 +2798,8 @@
       "destination": "qml/nihil/focus/NihilFocus.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "47d988c5f8dc1f0b5ffe117bee5a24bff2a0b50628bed8220ed26f8b97b3698e",
-      "size": 25891,
+      "sha256": "f38f9adf477ef8f0fe697357c8b8baf6cc906344f389d9f2a06381db441ed676",
+      "size": 25893,
       "source": "qml/nihil/focus/NihilFocus.qml"
     },
     {
@@ -2814,8 +2814,8 @@
       "destination": "qml/nihil/lock/NihilLockSurface.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "c387b06b1fda9420a040faf3928ea715142df932fdc63a7efb916c189c420fe2",
-      "size": 11969,
+      "sha256": "484456b35615e10e4d87beb13cc5ab7c3e95acb8e919082c5f7a93c571ba1503",
+      "size": 11971,
       "source": "qml/nihil/lock/NihilLockSurface.qml"
     },
     {
@@ -2830,8 +2830,8 @@
       "destination": "qml/nihil/media/NihilMedia.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "bbb65039df86fffb498e3e9f0c3013115edd99c74899c5ef0d28ff3a92ef74fd",
-      "size": 13841,
+      "sha256": "ddd7a3648a0548936983422026ba8f76437ca0e182cb397d7e81458525057dcd",
+      "size": 13843,
       "source": "qml/nihil/media/NihilMedia.qml"
     },
     {
@@ -2846,16 +2846,16 @@
       "destination": "qml/nihil/notifications/NihilNotificationPopup.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "ebeeffbee5dd3af1109db0dda2c47a3d55e1d19221a825a4705568aebd084b43",
-      "size": 2327,
+      "sha256": "99002440a0b4bd0ce63b2b5b02cb945ddc236706b7bf06ca510ef18e0d1a9170",
+      "size": 2329,
       "source": "qml/nihil/notifications/NihilNotificationPopup.qml"
     },
     {
       "destination": "qml/nihil/notifications/NotificationCard.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "6783fd30c9f65b7d0b86f66cf231989278578fa664713f6ca8285edbed58ec59",
-      "size": 3978,
+      "sha256": "686d24aaab06c416c4573ff1157a2563ee5c4eb373fe5d6429b2d48ee051d8ea",
+      "size": 3980,
       "source": "qml/nihil/notifications/NotificationCard.qml"
     },
     {
@@ -2870,8 +2870,8 @@
       "destination": "qml/nihil/osd/NihilOsd.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "03b960e2b91c7bbeda0b76e8c4215150ed40e4d810169d6ed90eb7e0af9c47d0",
-      "size": 3767,
+      "sha256": "ee33f5a2506fb63d744e3adb45cc41658b1ab0d5eeffd3fa035073e18257bece",
+      "size": 3769,
       "source": "qml/nihil/osd/NihilOsd.qml"
     },
     {
@@ -2886,64 +2886,64 @@
       "destination": "qml/nihil/overview/Dash.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "94c659f029a70dcc8317002f37562db46d411dfa2fec240764028c594fbaf3cf",
-      "size": 9163,
+      "sha256": "80e34a8edac6f2a757852eb88230611d475632226679dbb1785ad6905ba4dc2f",
+      "size": 9167,
       "source": "qml/nihil/overview/Dash.qml"
     },
     {
       "destination": "qml/nihil/overview/DashMenu.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "039b125117eb94d553271ebefbdd4d920d2d5b150717a87d9798cd02eb8d59f7",
-      "size": 5342,
+      "sha256": "88935b97e212603fe87ee116082ae8e0673ed9ec378e1a512493387a0d996d67",
+      "size": 5346,
       "source": "qml/nihil/overview/DashMenu.qml"
     },
     {
       "destination": "qml/nihil/overview/NihilOverview.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "b6c2919084c847d0ab4116281bb81599aaa7874c5ad5eea87c6c515e1e565560",
-      "size": 9339,
+      "sha256": "dadce55afd9c01383a814b43d674a2ee4cd23540a394233c6ca05703c910e2ed",
+      "size": 9343,
       "source": "qml/nihil/overview/NihilOverview.qml"
     },
     {
       "destination": "qml/nihil/overview/OverviewBackdrop.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "229bd8424377d04f9011c051ec425037dd6f8954d47e34255cab6e6fe65905c2",
-      "size": 3242,
+      "sha256": "fbee3a0853a0cc36afcb4444b255cc8ed7eeef0f1f06000695646f469d4b9763",
+      "size": 3246,
       "source": "qml/nihil/overview/OverviewBackdrop.qml"
     },
     {
       "destination": "qml/nihil/overview/StageChrome.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "94cf859f25a88514bb53277166c1e599f9822552b298e34a64f0eaaccbe1d7c0",
-      "size": 9944,
+      "sha256": "17ab677561d481b11d53742ad126664f4237f64e145a3178d510e342188aaa15",
+      "size": 9948,
       "source": "qml/nihil/overview/StageChrome.qml"
     },
     {
       "destination": "qml/nihil/overview/WindowPip.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "7426061ad7c6d39bb25c2940dac77e8390f4229015bf6060c119a111effe30b5",
-      "size": 9545,
+      "sha256": "a60864224529446dac56344b6da9cbbd9bc626b247e95cd6d3e8ba16fdb298fa",
+      "size": 9549,
       "source": "qml/nihil/overview/WindowPip.qml"
     },
     {
       "destination": "qml/nihil/overview/WindowShot.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "88cf028972975a263b2766200c655e7882626ddaec6b60c7398b9f788782a78b",
-      "size": 1439,
+      "sha256": "5863374c27ffab6a87e4dbf28b8eb04d424e8de248412d6c3e24c6acce23d245",
+      "size": 1441,
       "source": "qml/nihil/overview/WindowShot.qml"
     },
     {
       "destination": "qml/nihil/overview/WorkspaceIndex.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "f31121e45c0ed7040f21f614b8e5940aa34172ca08ef4a675cb46f215e37e653",
-      "size": 5219,
+      "sha256": "35897ead0fd8c279ab6b8370bc1a8f341656000fb3bcb6ea5e21a8c65513dbdb",
+      "size": 5223,
       "source": "qml/nihil/overview/WorkspaceIndex.qml"
     },
     {
@@ -2958,16 +2958,16 @@
       "destination": "qml/nihil/polkit/NihilPolkit.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "9bf3fe2567df62a160cb1744d8f8c5f1757519a5b0e8f0ab6afdce3348c4ca02",
-      "size": 1242,
+      "sha256": "e009aa010dd9df7bcfc7c7ce91e694bcc440bb035bf061251adda058466b348d",
+      "size": 1244,
       "source": "qml/nihil/polkit/NihilPolkit.qml"
     },
     {
       "destination": "qml/nihil/polkit/NihilPolkitCard.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "dfbbcceb0367dbaf023fbbc14e7a93957c9f36a917e616219eb61b9af48ca9c2",
-      "size": 3903,
+      "sha256": "7bba9be6e2f9117e8f828a93f24db1dd89da4a017d3d39ab936f145567c775a9",
+      "size": 3905,
       "source": "qml/nihil/polkit/NihilPolkitCard.qml"
     },
     {
@@ -2982,8 +2982,8 @@
       "destination": "qml/nihil/power/NihilPower.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "098d63df81573ffa0360a10f3420226a8e3b0d45da297eb04b8bf035440134f9",
-      "size": 5975,
+      "sha256": "2ee003ca718945887bf37f1d52c83a9b2d9693819f165202b6157562d5d7595b",
+      "size": 5977,
       "source": "qml/nihil/power/NihilPower.qml"
     },
     {
@@ -3006,64 +3006,64 @@
       "destination": "qml/nihil/settings/AboutView.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "b04d344812aa2e1a0de8de5f152ba5cb803434543e3e9e74e5e8d69cde322b44",
-      "size": 7417,
+      "sha256": "3b221513bdb17c65aebe40f5172930cf9a2ebe75407b533e3af31684f86d2c53",
+      "size": 7419,
       "source": "qml/nihil/settings/AboutView.qml"
     },
     {
       "destination": "qml/nihil/settings/AccentSwatches.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "3d428d32c2108985a362c0b6db3761abd3604796cf565079f27a0b7695df63a3",
-      "size": 4125,
+      "sha256": "e3c9c9fc37899ddefc044ac845eb91f4e524985be9f52afa1795ec212566eab3",
+      "size": 4127,
       "source": "qml/nihil/settings/AccentSwatches.qml"
     },
     {
       "destination": "qml/nihil/settings/BarArrangement.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "5636289ec3446340462cf454271bdef9ee1e89160ecd0c9cb61183da078c0ef2",
-      "size": 18402,
+      "sha256": "300055f8c0e2792323e4177179f00b5a033ab57f9e6d25ad75a3d3f6cf5fcb3e",
+      "size": 18404,
       "source": "qml/nihil/settings/BarArrangement.qml"
     },
     {
       "destination": "qml/nihil/settings/ChoiceMenu.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "c3a14f3e4077a70f97ee73fc771c21e1b4974c5f09704ba0a2d9f8febeebda2d",
-      "size": 5905,
+      "sha256": "42eba6051cf3db245f724b43560c7e4af903e1ffd705749dec0aad05858cb53c",
+      "size": 5907,
       "source": "qml/nihil/settings/ChoiceMenu.qml"
     },
     {
       "destination": "qml/nihil/settings/DrawnChoices.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "cbfbae583a6554253aed00ff20881ec23d3b8f4a7bf71309b3ee93698bdf59bf",
-      "size": 9536,
+      "sha256": "d96803cdd6bc72bbecc5cac214b302567eea4dff17cf2f4c77eb51ace7f3a713",
+      "size": 9538,
       "source": "qml/nihil/settings/DrawnChoices.qml"
     },
     {
       "destination": "qml/nihil/settings/HomeView.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "ca8bca248ec2e2178e133238cd3bb89b1943339eb3ee93dda6a19f1718ddade3",
-      "size": 16367,
+      "sha256": "730c44cdaac4bf54aa114fa35e3716fb1fbd03eb4d21a84afd59933733b9f280",
+      "size": 16369,
       "source": "qml/nihil/settings/HomeView.qml"
     },
     {
       "destination": "qml/nihil/settings/HubItemView.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "06740c95ae24f9a17f043cdf7702201b3a98a9e99921a3e51f0dfd866f20653a",
-      "size": 20828,
+      "sha256": "20e9a3c7a0d68ba73762beaf5d6dba4765a0582d0ad4c562a2e09d030751599c",
+      "size": 20830,
       "source": "qml/nihil/settings/HubItemView.qml"
     },
     {
       "destination": "qml/nihil/settings/HubView.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "2a38f7ea2701629be65cf0a87a75be2d543fe60cfe92e0254bf6c92726226b23",
-      "size": 17621,
+      "sha256": "a41b7f727286f5739c61aa42422c730815c0a0bd35e8d6003f7c45e9602f9501",
+      "size": 17623,
       "source": "qml/nihil/settings/HubView.qml"
     },
     {
@@ -3078,80 +3078,80 @@
       "destination": "qml/nihil/settings/NihilSettingsApp.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "72449dfb0a1afd0f726f9e3b6c781f827ba75a70e958f3485efb969bec21597b",
-      "size": 1475,
+      "sha256": "08b0ac77285b90e86ea4ca22cc5f3f7ee174f59fb697a064e862f72f7beeb2a7",
+      "size": 1477,
       "source": "qml/nihil/settings/NihilSettingsApp.qml"
     },
     {
       "destination": "qml/nihil/settings/NihilSettingsHost.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "1ec9a9c3dad446c6aef5e0781db46d32c8c1dc6daea5c4f2213c0dddff82af0c",
-      "size": 4127,
+      "sha256": "893f9ca5570810e31a6941fdab06fc1b012016038349e3ecd01a22b9de17f9de",
+      "size": 4129,
       "source": "qml/nihil/settings/NihilSettingsHost.qml"
     },
     {
       "destination": "qml/nihil/settings/NihilSettingsView.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "7b432a3263615e8f7ed89f5c1e17f7b56010c8db67e4162517f86effae898be1",
-      "size": 30920,
+      "sha256": "101900281396475d66aed47d7d220d211ce9bb5eaeaa49850044149e3fc2e9db",
+      "size": 30922,
       "source": "qml/nihil/settings/NihilSettingsView.qml"
     },
     {
       "destination": "qml/nihil/settings/OptionsPage.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "43e5e415593938914c73a519e96f585b1902b1f2b9da062c59f34db40965d7a0",
-      "size": 5197,
+      "sha256": "b6c3c8ef3cf480473a90c0a5b4b19331dc96dcaf4444b14ab8a49dcf5ecda93c",
+      "size": 5199,
       "source": "qml/nihil/settings/OptionsPage.qml"
     },
     {
       "destination": "qml/nihil/settings/PageBanner.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "d1dc73413c3cd235b059ecf6fba9df27c12acfedfe944a2628886c6dc54c4d0b",
-      "size": 3848,
+      "sha256": "151abbcca8c46f76a6464ef4bba23fd9cd719b66e21267959f6e87874ec7f69b",
+      "size": 3850,
       "source": "qml/nihil/settings/PageBanner.qml"
     },
     {
       "destination": "qml/nihil/settings/ProfilesView.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "a85bb66bb880629f32019ddb2058351c59c30445ba7eed00b46cf8ec2db58cf4",
-      "size": 12619,
+      "sha256": "02fa832d97440297b905c2a74a5c795582da265dab23bf5cd997345b33e1a97d",
+      "size": 12623,
       "source": "qml/nihil/settings/ProfilesView.qml"
     },
     {
       "destination": "qml/nihil/settings/RowSheet.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "a8a5044e9e4a6b63ca1d8d6b8ddd5e4966318881c19e942401b7b211799978b3",
-      "size": 1674,
+      "sha256": "0d34bfd62c8dc7a16dcffaa3699f5d505fdc80814582b31f944d8c3b7116a433",
+      "size": 1676,
       "source": "qml/nihil/settings/RowSheet.qml"
     },
     {
       "destination": "qml/nihil/settings/SettingRow.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "824f31cf6ac1a7ee8e3465741f3f01626fa511d425b3c8575c648925769cc4bd",
-      "size": 20237,
+      "sha256": "a8568ec06a16719e5173fe677c7bc6ef691fe952bbb0e8dc86458079abf5438d",
+      "size": 20239,
       "source": "qml/nihil/settings/SettingRow.qml"
     },
     {
       "destination": "qml/nihil/settings/WidgetPoster.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "de35f0b21519df423a4069ab6b112705c1f34ddbb8e5d6f6219b4dd147929ec8",
-      "size": 4060,
+      "sha256": "f151018b1eb21e4cfee988f8a3cda50a278cbcb4439d159a10459eb45b8e7a3e",
+      "size": 4062,
       "source": "qml/nihil/settings/WidgetPoster.qml"
     },
     {
       "destination": "qml/nihil/settings/WidgetsView.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "6bcc42a07a2b3ef1f6b02bd84641dc39aefbb3e5314ee274dce3dbe48bb7bd6a",
-      "size": 5630,
+      "sha256": "3e80e8db79719b69e718a9c0e01196e8e45d77473ef4263a4f33fb1f5fcef5db",
+      "size": 5634,
       "source": "qml/nihil/settings/WidgetsView.qml"
     },
     {
@@ -3182,8 +3182,8 @@
       "destination": "qml/nihil/stage/StageScreen.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "aaf9ff1a31226bd780499fda0aa499e142b0d84e4b6186140965109aa8277b6e",
-      "size": 25163,
+      "sha256": "c7afda26ca2d5ed1573c966e3356cde7cea9e327e38832becc109ea2f2350f58",
+      "size": 25175,
       "source": "qml/nihil/stage/StageScreen.qml"
     },
     {
@@ -3302,8 +3302,8 @@
       "destination": "qml/nihil/style/NHead.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "6b2e63e84199eca51ecfb787ee95eb65f488fdafd7d2009a0b1a7dd31b5febcc",
-      "size": 1114,
+      "sha256": "dcbfa8bbb559448ba0f032418e7dbea824e0cd618ddd04f1e32e8853b2a214c5",
+      "size": 1116,
       "source": "qml/nihil/style/NHead.qml"
     },
     {
@@ -3326,8 +3326,8 @@
       "destination": "qml/nihil/style/NKey.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "c24260cb7b909af27bc2e079dce92d81ec22adae1fc3232aa69634104e652d89",
-      "size": 1847,
+      "sha256": "ad2c8b5ff8c07bd54abd9e12c4238e41bc773be034307fe8241bef7ac16dce4a",
+      "size": 1849,
       "source": "qml/nihil/style/NKey.qml"
     },
     {
@@ -3342,8 +3342,8 @@
       "destination": "qml/nihil/style/NLevel.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "0bee06712d51a5b57e18ac8a5fc845d9187a4dbf72f9364961f9d1431366ba3c",
-      "size": 2177,
+      "sha256": "0161c6b3697a906ede8c19d913384d1b6365732ee92baa45ce8afe5a9cd625ae",
+      "size": 2179,
       "source": "qml/nihil/style/NLevel.qml"
     },
     {
@@ -3358,8 +3358,8 @@
       "destination": "qml/nihil/style/NLine.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "c25d834dadbe6f3f70650c89718c950fba7b6ebe87b59887b4d9aa4a554e0087",
-      "size": 2932,
+      "sha256": "e80a4211f0ea6ab664f142edfdd48bad97b36b49cc8b3ddb64ab9fd18b47a0fd",
+      "size": 2934,
       "source": "qml/nihil/style/NLine.qml"
     },
     {
@@ -3422,8 +3422,8 @@
       "destination": "qml/nihil/style/NRuler.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "6c23fd41d50bb6c89bbfb67c3651c33aba7ea331552c768c554252506140a767",
-      "size": 4388,
+      "sha256": "5023c78f589d1052689886aa7a7314a4e4aaa9d296ccd9ab0e036e45be8d5985",
+      "size": 4390,
       "source": "qml/nihil/style/NRuler.qml"
     },
     {
@@ -3478,8 +3478,8 @@
       "destination": "qml/nihil/style/NTile.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "404d3d1f0a96309f55a29f49454e8660ada551cc125bd10913bc9cb972567628",
-      "size": 3380,
+      "sha256": "4b0b14d0afb7c84a80ce9c2151ca0faec6d01ad47fe520ad3d40574a60d97f0a",
+      "size": 3382,
       "source": "qml/nihil/style/NTile.qml"
     },
     {
@@ -3574,24 +3574,24 @@
       "destination": "qml/nihil/today/NihilToday.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "967c66156a155f94e367da7ab15c8a8c708ad6ba917e0df2fb25cf96896922fb",
-      "size": 4757,
+      "sha256": "b96003f67e4a711e794baebf55daa0244e14efc3e89df7b277ff702ac16c4106",
+      "size": 4761,
       "source": "qml/nihil/today/NihilToday.qml"
     },
     {
       "destination": "qml/nihil/today/TodayCalendar.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "2ecbef637d39a0eb320daf8e72cbe07654e4047ac05a89e93726cddebc47313a",
-      "size": 10801,
+      "sha256": "93168e5af4d67eff9219ef4b73e68f325fe7ec11347f72bdcdd736b3f307950c",
+      "size": 10803,
       "source": "qml/nihil/today/TodayCalendar.qml"
     },
     {
       "destination": "qml/nihil/today/TodayNotice.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "69acbd4a1409617162e7ad55bc100c677dedc51c4fe7ca5cd625d1cf0f77c8de",
-      "size": 4186,
+      "sha256": "5e3ef195213fed5173b3feb74888239ef57ff96545759feaa03e3ecb00dde691",
+      "size": 4188,
       "source": "qml/nihil/today/TodayNotice.qml"
     },
     {
@@ -3750,32 +3750,32 @@
       "destination": "qml/nihil/wallpapers/NihilWallpapers.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "0b6ae3bfde33ab8910959eb929249562b993c6ad503c0d5c5003d5d013d2d331",
-      "size": 26232,
+      "sha256": "ff269dc6dcb8a104e00a0a51a27e16381e4e8f9be51f593e924988a963e93a5f",
+      "size": 26236,
       "source": "qml/nihil/wallpapers/NihilWallpapers.qml"
     },
     {
       "destination": "qml/nihil/wallpapers/WallpaperHero.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "90ce8ab3310b6d100840ffa53e3045942d222fe9094eab029b61fb238d1bb415",
-      "size": 5443,
+      "sha256": "66d03a6f3b289c4681ff32af5d0f8887203eddcac9bd4378ab3659ecb93f1afa",
+      "size": 5445,
       "source": "qml/nihil/wallpapers/WallpaperHero.qml"
     },
     {
       "destination": "qml/nihil/wallpapers/WallpaperThumb.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "c03d617549477f9c30c5983773d9e7cab2e3d7325d715cc74133e1316ddc3837",
-      "size": 7294,
+      "sha256": "2011c978ef477fd2c65532e5681fa5ea34f8b5c6cc98c39fc815f547049c25ea",
+      "size": 7298,
       "source": "qml/nihil/wallpapers/WallpaperThumb.qml"
     },
     {
       "destination": "qml/nihil/wallpapers/WallpaperWeb.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "91d46f11757207b9917725d61780b9197aabdc832c0e3a60215ac4c646c772c8",
-      "size": 17071,
+      "sha256": "ca28a5f6a39831d071888f5af7ac0478b23caf4f12cfb3bde7b31f138218dcf0",
+      "size": 17075,
       "source": "qml/nihil/wallpapers/WallpaperWeb.qml"
     },
     {
@@ -3790,32 +3790,32 @@
       "destination": "qml/nihil/welcome/NihilDesktop.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "351f94b44a208342f15b00e2d8b97c33d6dd008949feb9ea7a6ff88dacc4f8e6",
-      "size": 2842,
+      "sha256": "c509dd86ec767454774e10454b0d6a7f34c29953f5c2bc2d3e5e9c35830ab677",
+      "size": 2844,
       "source": "qml/nihil/welcome/NihilDesktop.qml"
     },
     {
       "destination": "qml/nihil/welcome/NihilWelcome.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "5182cb5443c68215853019b906930074f605213b9d5c23b7e48cadba2a6565d3",
-      "size": 10172,
+      "sha256": "2c145470f29614de3e3f52db912460acc5d62dd30d2b205694f58c50810d7919",
+      "size": 10174,
       "source": "qml/nihil/welcome/NihilWelcome.qml"
     },
     {
       "destination": "qml/nihil/welcome/NihilWelcomeShell.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "a14a6577c556f95e1ad31367a438c8593ff49efee1ff0132012023312cab0c94",
-      "size": 4782,
+      "sha256": "f0a6f376cb1eea28950cfe67f34b6b7796b4dcde53f51d92358317d94ffa1cb3",
+      "size": 4784,
       "source": "qml/nihil/welcome/NihilWelcomeShell.qml"
     },
     {
       "destination": "qml/nihil/welcome/NihilWizard.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "f48d09b3c1e2de477d4bb11ac0f2e3402dc04c9ada72f995ac71e2d6e3af7cac",
-      "size": 5369,
+      "sha256": "b7ee4a1a812528c6cae838195ad1b7d5bf0d48c54f98505ff314189dafafd1ee",
+      "size": 5371,
       "source": "qml/nihil/welcome/NihilWizard.qml"
     },
     {
@@ -3830,248 +3830,248 @@
       "destination": "qml/nihil/widgets/FaceBar.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "ff8676745845829b838c9dc1b043af647762bdc337daa379e3eb1de7ee1fb39c",
-      "size": 3842,
+      "sha256": "151f9de5d3761d22d38fe47871609343160c18bd744b137943cd2505cc28a616",
+      "size": 3844,
       "source": "qml/nihil/widgets/FaceBar.qml"
     },
     {
       "destination": "qml/nihil/widgets/FaceBlank.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "ab7225376a2109ec9de6e7f6b88d409ad2d9e231b8cc4cfb0b9aeb0fcfbf0525",
-      "size": 1360,
+      "sha256": "e7c3970b52ce520c5a4ecc743ef5055d04826b5aa4a6c303726a7ae482f9bff0",
+      "size": 1362,
       "source": "qml/nihil/widgets/FaceBlank.qml"
     },
     {
       "destination": "qml/nihil/widgets/FaceHead.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "865cd55beee44689455e5adecd3eb3a0c53788b8cd9d2dc6181109da56ff90c2",
-      "size": 1834,
+      "sha256": "efaddb755009b25f1c610b00cb954ca3b2bf409972156d19460b498261d4263a",
+      "size": 1836,
       "source": "qml/nihil/widgets/FaceHead.qml"
     },
     {
       "destination": "qml/nihil/widgets/FaceKey.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "1a4dc431ace2468a487483e6d642a385e3f4b98580820182224d2a456e8c24e3",
-      "size": 2445,
+      "sha256": "90325642fde4add517b0048577186e01b393f1f1a0f8419f2ff398028777fa66",
+      "size": 2447,
       "source": "qml/nihil/widgets/FaceKey.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilAgendaFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "d2d673fa595c53591eff78762b7c4bf4914e9da6ee791ce4f64aac95602c3311",
-      "size": 6673,
+      "sha256": "c299a3b81af12163c1adfc31fb9c480a1ee933cc7cb3b06d9d63a814ed76f845",
+      "size": 6675,
       "source": "qml/nihil/widgets/NihilAgendaFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilBatteryFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "16ade8d0f706d89bcd2dfc403fd82c74f16f0ea5af3b3d11146652ec6f9aabb7",
-      "size": 2644,
+      "sha256": "b15e97c0be576a8bc8cb0f23ce812265103fdd1d8f5c3434ad0a46f8627700cb",
+      "size": 2646,
       "source": "qml/nihil/widgets/NihilBatteryFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilCalendarFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "d94d49ab21d3bc90895bd8eaff3a67afa22b2b5cc0f8f55bf73f7ae33fa26614",
-      "size": 6643,
+      "sha256": "d4f3b68610c51cc1ff528d9427bdfd5d63a4aac2bc458010f9d32ef413b73395",
+      "size": 6645,
       "source": "qml/nihil/widgets/NihilCalendarFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilClockFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "08d793221b2cf9b1bbaa47ba87043730985a42b706391e11c5ef4257e7b4f84b",
-      "size": 2622,
+      "sha256": "25fa647a11df6b5c75d5e4747ef02e2e659ccb78d4c9bbc68976a4eb324da0b5",
+      "size": 2624,
       "source": "qml/nihil/widgets/NihilClockFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilControlsFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "77a4916974503d6ebf996653c0d63150847b1ddc492bf1f2406648bb4415a805",
-      "size": 6495,
+      "sha256": "089474cc8eaafe5216ffab30365898c79ec869fc01e552b481bfd9b464a8e07c",
+      "size": 6497,
       "source": "qml/nihil/widgets/NihilControlsFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilDateFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "94cebce6e3c4b5ab9048a452307302161fefcbb6642128b86d10d3a974f352f2",
-      "size": 2667,
+      "sha256": "6f2f31aeb1ec5bf0a1cded36def1cf7c010f0a2cac4e39bbf2b52c91bcaea473",
+      "size": 2669,
       "source": "qml/nihil/widgets/NihilDateFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilDayFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "1560ee16defd14dac9cd6db277bf0f3b2bc09330a02a48ab9318b4ebab8743cb",
-      "size": 3654,
+      "sha256": "979b206ade970899f380b68c2daf64693c438c5e38d851dcee23be469ac828fa",
+      "size": 3656,
       "source": "qml/nihil/widgets/NihilDayFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilEditorialFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "7dfc08454b13260da1a37a932ad4e334189830e86202761a83ad9a8612889c62",
-      "size": 3991,
+      "sha256": "e8aadab6f804a233d0685c967a21673967913500c185d16d7ead9662097ab9ba",
+      "size": 3993,
       "source": "qml/nihil/widgets/NihilEditorialFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilImageConverterFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "0a9111700888cc315063c7a2848b51d62ff544f74d5893e269cd15c7ab2f2154",
-      "size": 5350,
+      "sha256": "9f785d7d2ed2ede66ad52ee27b452eeb53452c5d6deb73b85f0f7138b4e60e5b",
+      "size": 5352,
       "source": "qml/nihil/widgets/NihilImageConverterFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilLyricsFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "85e98fcc250d30a5ece59a2dc20b7194f7750bd381866ee841f2a9acb9be4a90",
-      "size": 6354,
+      "sha256": "bf08033f59093f2982406893fee7fe5fe6800466f3301bd8ac1cd61c337d7a1f",
+      "size": 6356,
       "source": "qml/nihil/widgets/NihilLyricsFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilNewsFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "c17a898df34beda3c0caaa4c3b39f654d3eb72d29ae5f270f333ae574318f255",
-      "size": 6417,
+      "sha256": "4a576cb992962e103f4225a5ca773509f9903b49705a51afa282ee4d986659fb",
+      "size": 6419,
       "source": "qml/nihil/widgets/NihilNewsFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilNotesFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "28d53e6284d3e98f829d347573db45455f19815d050a0650006e2c88e3adcc03",
-      "size": 4172,
+      "sha256": "fbe3bf9257282b3a97f7c8c557bb92d1fb210cc1651362e23f95aef20cd126f4",
+      "size": 4174,
       "source": "qml/nihil/widgets/NihilNotesFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilNowPlayingFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "8830172db4f2970d2e25a0e7de55a180c54a0d7b49735e5047eb293acc25bb7a",
-      "size": 17500,
+      "sha256": "198acf56ad279ca20a471a20113cf7a6cc97b749b4fdf9947e7ed9c64c421fee",
+      "size": 17502,
       "source": "qml/nihil/widgets/NihilNowPlayingFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilPaletteFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "77d2f68f2fab91a84c406e11deba44bfa0f8c4f88264e3169e9385f0b1f85004",
-      "size": 6856,
+      "sha256": "cc17eecc2ccd7a684c0077b635b02c4f07efe5c096e89322d3f37387c1bdcdc8",
+      "size": 6858,
       "source": "qml/nihil/widgets/NihilPaletteFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilPhotoFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "e43fc7181bc4d6a037b7ba921432bedf17f564eebaea101117b6257a7116adcb",
-      "size": 2008,
+      "sha256": "c94279289189664c64fb764768480e1fb704795fa62c803582fd9dc80a60a926",
+      "size": 2010,
       "source": "qml/nihil/widgets/NihilPhotoFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilProfileFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "79876eab154406d81a3db3f6f9954b3046ac83a81205cc7b53b45ac6de7e2be7",
-      "size": 7566,
+      "sha256": "3ccc90d172df1a99feb12d84f6617abfb2227a7086fbc3106be87afaf9e1228f",
+      "size": 7568,
       "source": "qml/nihil/widgets/NihilProfileFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilScreenTimeFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "5af503fa3e8e82626c41d571f5c3e109d79c967e08e24f5246850001cff1f68b",
-      "size": 8903,
+      "sha256": "ca76c276631b80cbdb709fe73f39e16d6ab700de3d55a35404f1f54e5f1a0332",
+      "size": 8905,
       "source": "qml/nihil/widgets/NihilScreenTimeFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilShapeFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "879cb6c2ef39025d1856e64777c6b3e0860dd9d07b9ae158daee7311f3b1b56d",
-      "size": 2452,
+      "sha256": "452bd296a9cc11851308b1affd3e40a198abf3d538528f838b63e1dc3c742d32",
+      "size": 2454,
       "source": "qml/nihil/widgets/NihilShapeFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilTimerFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "5dccd3e990966744e34dfe519bbde0ff372d7b5e309016ada1fb4f7d42c99fd7",
-      "size": 8612,
+      "sha256": "5a874b0412e0bd9f7d078e2305a3d24a268e89849c39d3e60dec01c7b67713f1",
+      "size": 8614,
       "source": "qml/nihil/widgets/NihilTimerFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilTodoFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "d2dd8c78f7e8bdc7b2eaf178279e04e33bc042f6e5b9a75d0717c8633e7443a9",
-      "size": 6854,
+      "sha256": "1a08be9f7dd3dbda734f2064330c1796caedc6e328f589480b55a1296b06a429",
+      "size": 6856,
       "source": "qml/nihil/widgets/NihilTodoFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilUptimeFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "793f5b284338afa0e5795963903ffdb6e9505e0494074a4eaa2953cf0f1851e0",
-      "size": 6969,
+      "sha256": "34f2fb7d60bb01970e9b62b02a6dc4c57d9d2fa95f0c0909a8dae489501cbe0b",
+      "size": 6971,
       "source": "qml/nihil/widgets/NihilUptimeFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilVisualizerFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "e00bed78f95ac8a6afa22ca29ff4e69de87de920412e1c4a70717f4b03dca09a",
-      "size": 2129,
+      "sha256": "21e92f34aa66c50119b46bd9bfb9bf732596fb4e0a38e8892595cfe35915e30e",
+      "size": 2131,
       "source": "qml/nihil/widgets/NihilVisualizerFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilVitalsFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "f621eeb50d142ef25ea37b58f53fd10909af9823dc111676b41b9337b0ea845b",
-      "size": 6396,
+      "sha256": "afcb83785e0e0ad88fcb80c061cb0ad0e05daabdd85541332c446c4817470d89",
+      "size": 6398,
       "source": "qml/nihil/widgets/NihilVitalsFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilWeatherFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "ca1e91f22928dcae21db33beab8e92adf34cbb6d8dd984d65e2bedf5d3d71221",
-      "size": 7226,
+      "sha256": "29568c3c43df0e562e47209c879a0e99dd9e263a3017a5209818b232da63f6a3",
+      "size": 7228,
       "source": "qml/nihil/widgets/NihilWeatherFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilWidgetFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "4a06f48032aa192d3c3e4cc278c6d0d5d9f831c42daeaf8abe1d5d164a5d88eb",
-      "size": 13246,
+      "sha256": "1479e7f90ff3c913b8eeeaffd91faa2893ad4ddae49c5c53a8becae588a9996a",
+      "size": 13248,
       "source": "qml/nihil/widgets/NihilWidgetFace.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilWidgetLook.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "d8612e0da97501585d9c0a54f7c7366ee63186e717a3b3ee97bc3a0336ed9d45",
-      "size": 7561,
+      "sha256": "92c401ea20f3ff1eb4f4eb94d4dc524b3397e1088af6867142487d0ffa7c05ec",
+      "size": 7563,
       "source": "qml/nihil/widgets/NihilWidgetLook.qml"
     },
     {
       "destination": "qml/nihil/widgets/NihilWorldClockFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "9bf890b8b44b56dc83d2fa046ab7aa1a755bcdded8a8b0d44a8470c33b99307d",
-      "size": 7514,
+      "sha256": "49e2768d67dfc6fd4b873d9ce4692cf30546bcc8bcf5233a91c641d0f1995caf",
+      "size": 7516,
       "source": "qml/nihil/widgets/NihilWorldClockFace.qml"
     },
     {
@@ -7526,7 +7526,7 @@
   "id": "nihil",
   "parts": {
     "bar": {
-      "bytes": 4733977,
+      "bytes": 4827363,
       "files": [
         "qml/common/Appearance.qml",
         "qml/common/Config.qml",
@@ -7683,9 +7683,21 @@
         "qml/common/widgets/shapes/shapes/rounded-polygon.js",
         "qml/common/widgets/shapes/shapes/utils.js",
         "qml/nihil/GlobalStates.qml",
+        "qml/nihil/NihilConfigSchema.qml",
         "qml/nihil/bar/BarParts.js",
         "qml/nihil/bar/NihilBar.qml",
         "qml/nihil/bar/NihilTrayMenu.qml",
+        "qml/nihil/state/NihilProfiles.js",
+        "qml/nihil/state/NihilState.qml",
+        "qml/nihil/style/Glyphs.js",
+        "qml/nihil/style/NAppIcon.qml",
+        "qml/nihil/style/NFold.qml",
+        "qml/nihil/style/NGlass.qml",
+        "qml/nihil/style/NIcon.qml",
+        "qml/nihil/style/NLogo.qml",
+        "qml/nihil/style/NPopup.qml",
+        "qml/nihil/style/NText.qml",
+        "qml/nihil/style/NihilStyle.qml",
         "qml/plugin.json",
         "qml/services/AppLauncher.qml",
         "qml/services/AppSearch.qml",
@@ -8047,7 +8059,7 @@
       ]
     },
     "desktop": {
-      "bytes": 9018590,
+      "bytes": 9018886,
       "files": [
         "data/presets/nihil-default.json",
         "preview.webp",
@@ -8906,5 +8918,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.1.1"
+  "version": "0.2.0"
 }
