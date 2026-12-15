@@ -5,6 +5,7 @@ import QtQuick
 import Quickshell
 import "."
 import "../common"
+import "../nihil"
 import "../common/functions/ArrangeMath.js" as AM
 
 // Arranging the desktop: the state every widget and each output's guides share. Widgets report where they are, in and

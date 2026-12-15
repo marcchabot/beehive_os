@@ -46,7 +46,7 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "8cd0885f86642e04e35eef6121a930c0e378c4ecc3463cae48f0bf213da39b0a",
+      "sha256": "a943fce06c31d598edc04aaef33233ef21deb35e42c0f79d08d83ea5b799e0fa",
       "size": 2242,
       "source": "item.toml"
     },
@@ -4734,8 +4734,8 @@
       "destination": "qml/services/DesktopArrange.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "ec67b00e2045416297bc4e323ed74d619615696db2dc63a1fa57425deea3ca2e",
-      "size": 9478,
+      "sha256": "a9488d34e5246b72dce5b7b02aaff65761a0e80e608eb82011fb951f644fa074",
+      "size": 9496,
       "source": "qml/services/DesktopArrange.qml"
     },
     {
@@ -8462,7 +8462,7 @@
   "id": "nihil",
   "parts": {
     "bar": {
-      "bytes": 6510380,
+      "bytes": 6510398,
       "files": [
         "qml/GlobalStates.qml",
         "qml/common/AiProviderPresets.qml",
@@ -9137,7 +9137,7 @@
       ]
     },
     "desktop": {
-      "bytes": 10404126,
+      "bytes": 10404144,
       "files": [
         "data/presets/nihil-default.json",
         "preview.webp",
@@ -10108,5 +10108,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.5.17"
+  "version": "0.5.18"
 }
