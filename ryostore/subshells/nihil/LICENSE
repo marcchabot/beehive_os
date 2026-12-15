@@ -1,0 +1,9 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+niHIL subshell for Ryoku — adapté de la famille NiHiL de iNiR.
+Copyright (C) 2026 snowarch (iNiR), end-4 (illogical-impulse), Marc Chabot.
+
+Ce programme est un port/oeuvre dérivée sous GPL-3.0. Référence texte complet:
+https://www.gnu.org/licenses/gpl-3.0.txt  (la copie complète sera embarquée
+au packaging, depuis le repo officiel GPL-3.0 de iNiR.)

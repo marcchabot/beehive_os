@@ -1,0 +1,2 @@
+module shared.background.widgets.imageConverter
+ImageConverterWidget 1.0 ImageConverterWidget.qml

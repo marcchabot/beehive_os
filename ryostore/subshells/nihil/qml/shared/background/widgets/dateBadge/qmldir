@@ -1,0 +1,2 @@
+module shared.background.widgets.dateBadge
+DateBadgeWidget 1.0 DateBadgeWidget.qml

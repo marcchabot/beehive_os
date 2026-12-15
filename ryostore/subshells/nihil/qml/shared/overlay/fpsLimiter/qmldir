@@ -1,0 +1,2 @@
+module shared.overlay.fpsLimiter
+FpsLimiter 1.0 FpsLimiter.qml

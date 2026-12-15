@@ -1,0 +1,2 @@
+module shared.recordingOsd
+RecordingOsd 1.0 RecordingOsd.qml

@@ -1,0 +1,3 @@
+module nihil.polkit
+NihilPolkit 1.0 NihilPolkit.qml
+NihilPolkitCard 1.0 NihilPolkitCard.qml

@@ -1,0 +1,2 @@
+module shared.background.widgets.notes
+NotesWidget 1.0 NotesWidget.qml

@@ -1,0 +1,73 @@
+#:schema ../../schema/item.schema.json
+id = "nihil"
+name = "niHIL"
+version = "0.1.0"
+summary = "niHIL: glass panes subshell — port de la famille NiHiL de iNiR"
+description = """Port adapté pour Ryoku de la famille NiHiL du shell iNiR (snowarch).
+Barre flottante en verre sur n'importe quel bord, dashboard à pages, lock screen
+propre, OSD, notifications, dock et widgets desktop — le look « panes of glass
+in front of your wallpaper »."""
+license = "GPL-3.0"
+authors = ["snowarch (iNiR)", "end-4 (illogical-impulse)", "Marc Chabot", "Ryoku Team"]
+tags = ["subshell", "glass", "bar", "dashboard", "widgets", "lock"]
+upstream = "https://github.com/snowarch/iNiR"
+origin = "upstream"
+accent = "#c8c2ff"
+surface = "#101018"
+preview = "preview.webp"
+official = false
+screenshots = []
+
+[requires]
+qmlModules = ["org.kde.kirigami", "org.kde.layershell"]
+
+[shell]
+barInclude = ["qml/common/functions", "qml/shared/lock", "qml/shared/background", "qml/plugin.json"]
+entry = "qml/nihil/ShellNihilPanelsImpl.qml"
+barEntry = "qml/nihil/bar/NihilBar.qml"
+standaloneBar = true
+frameHost = "primary"
+owns = ["notifications", "osd"]
+modules = ["nihil", "common", "services", "shared"]
+shared = []
+
+[shell.settings]
+ipc = "nihil-settings"
+call = "open"
+args = []
+
+# NOTE: provides.* à compléter pas à pas (L2+) — les chemins entry suivent la
+# cartographie crossmap-lots.md; chaque bloc n'est activé que si le QML porté
+# existe sous qml/ à ce chemin.
+
+#[[provides.sidebar]]
+#id = "nihil-dashboard"
+#name = "niHIL Dashboard"
+#entry = "qml/dashboard/NihilDashboardMain.qml"
+
+#[[provides.lockscreen]]
+#id = "nihil-lock"
+#name = "niHIL Lock Screen"
+#entry = "qml/lock/NihilLockSurface.qml"
+
+#[[provides.osd]]
+#id = "nihil-osd"
+#name = "niHIL OSD"
+#entry = "qml/osd/Main.qml"
+
+#[[provides.desktopWidgets]]
+#id = "nihil-widgets"
+#name = "niHIL Widgets"
+#roster = "qml/widgets/roster.json"
+#widget = "qml/widgets/NihilWidget.qml"
+
+#[[provides.clipboard]]
+#id = "nihil-clipboard"
+#name = "niHIL Clipboard"
+#entry = "qml/clipboard/Main.qml"
+
+#[[provides.preset]]
+#id = "nihil-default"
+#name = "niHIL complet"
+#description = "La barre et le dashboard niHIL ensemble."
+#file = "data/presets/nihil-default.json"

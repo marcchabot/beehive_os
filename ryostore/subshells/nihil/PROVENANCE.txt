@@ -1,0 +1,15 @@
+PROVENANCE — niHIL subshell for Ryoku
+=====================================
+Source          : famille NiHiL v1.4.4 du shell iNiR (snowarch/iNiR)
+URL             : https://github.com/snowarch/iNiR
+Licence source  : GPL-3.0
+Références      :
+  - end-4 / illogical-impulse (Hyprland dots, point de départ d'iNiR)
+  - Quickshell par outfoxxed (framework)
+  - Port précédent de référence: Shima (itsKontra), merge 2026-10-11
+Nature du port  : adaptatation QML vers le contrat subshell de Ryoku 2.0
+                  (item.toml + provides.*) — substitutions:
+                  Config -> shim sur shell.json/theme.json Ryoku,
+                  Wallpapers -> service Ryogami, Weather -> service Ryoku.
+Changements     : voir git log + shim-spec.md
+Auteur du port  : Marc Chabot (marcchabot), assisté de Maya (Hermes)

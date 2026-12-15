@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "name": "Beehive store",
+  "description": "Store utilisateur Beehive OS : subshell niHIL (port iNiR).",
+  "homepage": "https://github.com/marcchabot/beehive_os",
+  "categories": ["subshells"]
+}

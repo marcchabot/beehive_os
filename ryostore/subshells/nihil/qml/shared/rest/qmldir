@@ -1,0 +1,2 @@
+module shared.rest
+RestWindow 1.0 RestWindow.qml

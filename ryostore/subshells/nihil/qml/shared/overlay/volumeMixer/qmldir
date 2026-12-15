@@ -1,0 +1,2 @@
+module shared.overlay.volumeMixer
+VolumeMixer 1.0 VolumeMixer.qml

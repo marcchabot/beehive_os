@@ -1,0 +1,4 @@
+module common
+singleton Config 1.0 Config.qml
+singleton NihilConfigSchema 1.0 NihilConfigSchema.qml
+singleton Icons 1.0 Icons.qml
