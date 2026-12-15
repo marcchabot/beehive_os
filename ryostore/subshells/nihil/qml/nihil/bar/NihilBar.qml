@@ -20,8 +20,10 @@ import "BarParts.js" as Parts
 Item {
     id: bar
 
-    required property string output
-    required property var screen
+    // Ryoku's bar host hands the screen in as `modelData`; iNiR passed `output`/`screen`.
+    required property var modelData
+    readonly property var screen: modelData
+    readonly property string output: String(modelData?.name ?? "")
 
     readonly property var panel: Config.options?.nihil?.panel
     readonly property bool vertical: NihilStyle.barVertical
