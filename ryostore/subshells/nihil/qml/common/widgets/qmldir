@@ -175,4 +175,3 @@ ZzzPanelBackdrop 1.0 ZzzPanelBackdrop.qml
 ZzzPlate 1.0 ZzzPlate.qml
 ZzzSurfaceAccent 1.0 ZzzSurfaceAccent.qml
 ZzzTechFrame 1.0 ZzzTechFrame.qml
-shapes 1.0 shapes/qmldir

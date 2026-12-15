@@ -2,5 +2,3 @@ module shared.mediaControls
 BarMediaPopup 1.0 BarMediaPopup.qml
 MediaControls 1.0 MediaControls.qml
 PlayerControl 1.0 PlayerControl.qml
-components 1.0 components/qmldir
-presets 1.0 presets/qmldir

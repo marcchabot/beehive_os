@@ -42,5 +42,3 @@ Wallpapers 1.0 Wallpapers.qml
 Weather 1.0 Weather.qml
 WebWallpaper 1.0 WebWallpaper.qml
 YtMusic 1.0 YtMusic.qml
-deferred 1.0 deferred/qmldir
-network 1.0 network/qmldir

@@ -1,6 +1,2 @@
 module .tmp.nihil-fix.ryostore-revamped.subshells.nihil.qml
 GlobalStates 1.0 GlobalStates.qml
-common 1.0 common/qmldir
-nihil 1.0 nihil/qmldir
-services 1.0 services/qmldir
-shared 1.0 shared/qmldir

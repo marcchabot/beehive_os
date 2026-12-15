@@ -9,7 +9,3 @@ LiquidStyle 1.0 LiquidStyle.qml
 NihilConfigSchema 1.0 NihilConfigSchema.qml
 Persistent 1.0 Persistent.qml
 ThemePresets 1.0 ThemePresets.qml
-functions 1.0 functions/qmldir
-glyph 1.0 glyph/qmldir
-models 1.0 models/qmldir
-widgets 1.0 widgets/qmldir

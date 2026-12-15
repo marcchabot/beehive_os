@@ -9,5 +9,3 @@ MinuteHand 1.0 MinuteHand.qml
 PixelClock 1.0 PixelClock.qml
 SecondHand 1.0 SecondHand.qml
 TimeColumn 1.0 TimeColumn.qml
-dateIndicator 1.0 dateIndicator/qmldir
-minuteMarks 1.0 minuteMarks/qmldir
