@@ -46,7 +46,7 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "4af326dbd23d508225073bf3adb14021e110e33835fa2fa9caa9551b9d2117a2",
+      "sha256": "aa7bfe98ab079295dafc6d8d57a0a1a8dc209db35e25e9ffc0d7c3d7bfb40fb6",
       "size": 2237,
       "source": "item.toml"
     },
@@ -5254,8 +5254,8 @@
       "destination": "qml/services/Wallpapers.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "ac8756650ce41493f0d98834885419c3d776b5a26ca009231d3c71a1c15dc413",
-      "size": 3257,
+      "sha256": "8d272f92e976b14aa1ea1c5520b4eb17dfd6be0c699d9d5e9eb3b33eb154112e",
+      "size": 3511,
       "source": "qml/services/Wallpapers.qml"
     },
     {
@@ -8454,7 +8454,7 @@
   "id": "nihil",
   "parts": {
     "bar": {
-      "bytes": 6147873,
+      "bytes": 6148127,
       "files": [
         "qml/GlobalStates.qml",
         "qml/common/AiProviderPresets.qml",
@@ -9072,7 +9072,7 @@
       ]
     },
     "desktop": {
-      "bytes": 10402466,
+      "bytes": 10402720,
       "files": [
         "data/presets/nihil-default.json",
         "preview.webp",
@@ -10042,5 +10042,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.5.10"
+  "version": "0.5.11"
 }
