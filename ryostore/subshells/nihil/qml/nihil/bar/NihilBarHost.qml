@@ -20,13 +20,18 @@ PanelWindow {
     screen: modelData
     color: "transparent"
 
+    // Full extent along the chosen edge, barSpace thick across it.
+    readonly property bool vertical: edge === "left" || edge === "right"
+
     anchors {
-        left: edge === "left"
-        right: edge === "right"
-        top: edge === "top"
-        bottom: edge === "bottom"
+        left: vertical
+        right: !vertical
+        top: true
+        bottom: true
     }
-    exclusiveZone: NihilStyle.barSpace
+    // Only the dimension the anchors do not set may be given: the bar's thickness.
+    width: vertical ? NihilStyle.barSpace : 0
+    height: vertical ? 0 : NihilStyle.barSpace
     WlrLayershell.layer: WlrLayer.Top
     WlrLayershell.namespace: "nihil:bar"
     WlrLayershell.keyboardFocus: WlrKeyboardFocus.None
