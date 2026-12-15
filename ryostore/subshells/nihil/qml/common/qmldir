@@ -1,7 +1,14 @@
 module common
-singleton Config 1.0 Config.qml
-singleton NihilConfigSchema 1.0 NihilConfigSchema.qml
-singleton Icons 1.0 Icons.qml
+Appearance 1.0 Appearance.qml
+Config 1.0 Config.qml
+Directories 1.0 Directories.qml
+FamilyStyle 1.0 FamilyStyle.qml
+FamilyTransitionOverlay 1.0 FamilyTransitionOverlay.qml
+Icons 1.0 Icons.qml
+LiquidStyle 1.0 LiquidStyle.qml
+NihilConfigSchema 1.0 NihilConfigSchema.qml
+Persistent 1.0 Persistent.qml
+ThemePresets 1.0 ThemePresets.qml
 functions 1.0 functions/qmldir
 glyph 1.0 glyph/qmldir
 models 1.0 models/qmldir

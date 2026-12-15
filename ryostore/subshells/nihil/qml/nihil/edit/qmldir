@@ -1,10 +1,10 @@
 module nihil.edit
-NihilEditDesk 1.0 NihilEditDesk.qml
+NihilChips 1.0 NihilChips.qml
 NihilEdgeSheet 1.0 NihilEdgeSheet.qml
+NihilEditDesk 1.0 NihilEditDesk.qml
+NihilEditLook 1.0 NihilEditLook.qml
 NihilEditStage 1.0 NihilEditStage.qml
 NihilShelfFace 1.0 NihilShelfFace.qml
-NihilChips 1.0 NihilChips.qml
-NihilEditLook 1.0 NihilEditLook.qml
-NihilWidgetStyle 1.0 NihilWidgetStyle.qml
 NihilWidgetOutfit 1.0 NihilWidgetOutfit.qml
 NihilWidgetSheet 1.0 NihilWidgetSheet.qml
+NihilWidgetStyle 1.0 NihilWidgetStyle.qml

@@ -1,5 +1,4 @@
 module shared.wallpaperLauncher
-
 WallpaperLauncher 1.0 WallpaperLauncher.qml
 WallpaperLauncherContent 1.0 WallpaperLauncherContent.qml
 WallpaperLauncherItem 1.0 WallpaperLauncherItem.qml

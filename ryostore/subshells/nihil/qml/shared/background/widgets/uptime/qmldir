@@ -1,3 +1,3 @@
 module shared.background.widgets.uptime
-UptimeWidget 1.0 UptimeWidget.qml
 UptimeDay 1.0 UptimeDay.qml
+UptimeWidget 1.0 UptimeWidget.qml

@@ -1,5 +1,4 @@
 module common.models.quickToggles
-QuickToggleModel 1.0 QuickToggleModel.qml
 AntiFlashbangToggle 1.0 AntiFlashbangToggle.qml
 AudioToggle 1.0 AudioToggle.qml
 BluetoothToggle 1.0 BluetoothToggle.qml
@@ -17,5 +16,6 @@ NightLightToggle 1.0 NightLightToggle.qml
 NotificationToggle 1.0 NotificationToggle.qml
 OnScreenKeyboardToggle 1.0 OnScreenKeyboardToggle.qml
 PowerProfilesToggle 1.0 PowerProfilesToggle.qml
+QuickToggleModel 1.0 QuickToggleModel.qml
 ScreenSnipToggle 1.0 ScreenSnipToggle.qml
 VpnToggle 1.0 VpnToggle.qml

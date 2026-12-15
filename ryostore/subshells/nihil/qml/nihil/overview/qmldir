@@ -1,9 +1,9 @@
 module nihil.overview
-NihilOverview 1.0 NihilOverview.qml
 Dash 1.0 Dash.qml
 DashMenu 1.0 DashMenu.qml
-WindowPip 1.0 WindowPip.qml
-WindowShot 1.0 WindowShot.qml
+NihilOverview 1.0 NihilOverview.qml
 OverviewBackdrop 1.0 OverviewBackdrop.qml
 StageChrome 1.0 StageChrome.qml
+WindowPip 1.0 WindowPip.qml
+WindowShot 1.0 WindowShot.qml
 WorkspaceIndex 1.0 WorkspaceIndex.qml

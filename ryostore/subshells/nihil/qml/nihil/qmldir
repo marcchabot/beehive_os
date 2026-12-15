@@ -1,5 +1,10 @@
 module nihil
-singleton GlobalStates 1.0 GlobalStates.qml
+GlobalStates 1.0 GlobalStates.qml
+NihilConfigSchema 1.0 NihilConfigSchema.qml
+NihilFamilyStyle 1.0 NihilFamilyStyle.qml
+NihilFamilyTransition 1.0 NihilFamilyTransition.qml
+NihilLayout 1.0 NihilLayout.qml
+ShellNihilPanelsImpl 1.0 ShellNihilPanelsImpl.qml
 apps 1.0 apps/qmldir
 background 1.0 background/qmldir
 bar 1.0 bar/qmldir

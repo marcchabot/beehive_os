@@ -1,0 +1,3 @@
+module shared.altSwitcher
+AltSwitcher 1.0 AltSwitcher.qml
+AltSwitcherNoVisual 1.0 AltSwitcherNoVisual.qml

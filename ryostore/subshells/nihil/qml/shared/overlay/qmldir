@@ -1,17 +1,17 @@
 module shared.overlay
-OverlayContent 1.0 OverlayContent.qml
-singleton OverlayContext 1.0 OverlayContext.qml
 Overlay 1.0 Overlay.qml
+OverlayButton 1.0 OverlayButton.qml
+OverlayCaptureTile 1.0 OverlayCaptureTile.qml
+OverlayContent 1.0 OverlayContent.qml
+OverlayContext 1.0 OverlayContext.qml
+OverlayLook 1.0 OverlayLook.qml
+OverlayPlate 1.0 OverlayPlate.qml
+OverlaySegments 1.0 OverlaySegments.qml
+OverlaySlider 1.0 OverlaySlider.qml
+OverlaySwitch 1.0 OverlaySwitch.qml
 OverlayTaskbar 1.0 OverlayTaskbar.qml
 OverlayWidgetDelegateChooser 1.0 OverlayWidgetDelegateChooser.qml
 StyledOverlayWidget 1.0 StyledOverlayWidget.qml
-singleton OverlayLook 1.0 OverlayLook.qml
-OverlaySegments 1.0 OverlaySegments.qml
-OverlayPlate 1.0 OverlayPlate.qml
-OverlayButton 1.0 OverlayButton.qml
-OverlaySlider 1.0 OverlaySlider.qml
-OverlayCaptureTile 1.0 OverlayCaptureTile.qml
-OverlaySwitch 1.0 OverlaySwitch.qml
 clock 1.0 clock/qmldir
 crosshair 1.0 crosshair/qmldir
 discord 1.0 discord/qmldir
