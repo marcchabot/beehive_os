@@ -23,6 +23,23 @@ Item {
     required property var modelData
     readonly property var screen: modelData
 
+    // Family parts the ENGINE's shell.qml mounts on yang (iNiR): settingsHost, style,
+    // config, layout, familyTransition. The ryoku store engine does not, so the bundle
+    // must load them itself or Settings/Dark/theme stay dead.
+    component FamilyPartLoader: LazyLoader {
+        required property string part
+        property bool when: true
+        readonly property string url: part.length > 0 ? Plugins.part(Plugins.settingsFamily, part) : ""
+        readonly property bool wanted: when && url.length > 0 && !url.startsWith("null")
+        source: wanted ? url : ""
+        active: wanted
+    }
+    FamilyPartLoader { part: "style"; when: Config.ready }
+    FamilyPartLoader { part: "config"; when: Config.ready }
+    FamilyPartLoader { part: "layout"; when: Config.ready }
+    FamilyPartLoader { part: "familyTransition"; when: Config.ready }
+    FamilyPartLoader { part: "settingsHost"; when: Config.ready }
+
     component DeferredPanelLoader: LazyLoader {
         required property string identifier
         property bool extraCondition: true

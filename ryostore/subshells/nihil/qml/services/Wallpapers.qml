@@ -31,6 +31,11 @@ Singleton {
         return String(path || root.desktopWallpaperPath(String(monitorName ?? "")))
     }
 
+    // ThemeService asks for the theming wallpaper; the shim hands back the live one.
+    function currentThemingWallpaperPath(monitorName = ""): string {
+        return root.desktopWallpaperPath(String(monitorName ?? ""))
+    }
+
     function stillUrlFor(path: string): string {
         // Identity for images; videos have no still frame in the shim.
         const clean = String(path ?? "").replace(/^file:\/\//, "")

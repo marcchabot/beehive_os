@@ -46,7 +46,7 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "ee9e2951aac2b27bfec91a6c28aee7ec6e1c3cd139c2c4be5738473643d3cc6d",
+      "sha256": "e0efe150185037e531fdeda0e7bc5cc77b30287890f905e78bb9c6b7ccca6ee3",
       "size": 2257,
       "source": "item.toml"
     },
@@ -2862,8 +2862,8 @@
       "destination": "qml/nihil/ShellNihilPanelsImpl.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "04aa327998bc27b58dff9253c48cd76164b8c93ad3e0750a263ca0a60dcfc2bb",
-      "size": 3978,
+      "sha256": "675fce3007d077937ad3fdd342bd444aa557bfcf5515191a7d7e1bbfce387524",
+      "size": 4904,
       "source": "qml/nihil/ShellNihilPanelsImpl.qml"
     },
     {
@@ -5262,8 +5262,8 @@
       "destination": "qml/services/Wallpapers.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "8d272f92e976b14aa1ea1c5520b4eb17dfd6be0c699d9d5e9eb3b33eb154112e",
-      "size": 3511,
+      "sha256": "3e80547f820b2236db07ef40e8d9634c874b0965c0f3ac1c856e9e183bdc6275",
+      "size": 3741,
       "source": "qml/services/Wallpapers.qml"
     },
     {
@@ -8462,7 +8462,7 @@
   "id": "nihil",
   "parts": {
     "bar": {
-      "bytes": 8745567,
+      "bytes": 8745797,
       "files": [
         "qml/common/functions/ConfigMigrations.js",
         "qml/common/functions/md5.js",
@@ -8541,7 +8541,7 @@
       ]
     },
     "core": {
-      "bytes": 8208057,
+      "bytes": 8208287,
       "files": [
         "LICENSE",
         "NOTICE",
@@ -9297,7 +9297,7 @@
       ]
     },
     "desktop": {
-      "bytes": 10407942,
+      "bytes": 10409098,
       "files": [
         "data/presets/nihil-default.json",
         "preview.webp",
@@ -9638,5 +9638,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.5.27"
+  "version": "0.5.28"
 }
