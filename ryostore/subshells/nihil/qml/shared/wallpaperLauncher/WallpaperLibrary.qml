@@ -1,7 +1,7 @@
 pragma ComponentBehavior: Bound
 
 import common
-import common.functions
+import "../../common/functions"
 import QtQuick
 import Quickshell
 import Quickshell.Io

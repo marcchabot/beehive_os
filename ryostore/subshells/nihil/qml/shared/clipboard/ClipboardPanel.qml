@@ -1,10 +1,10 @@
 import nihil
 import services
-import services.deferred
+import "../../services/deferred"
 import common
-import common.functions
-import common.widgets
-import shared.overview as OverviewModule
+import "../../common/functions"
+import "../../common/widgets"
+import "../overview" as OverviewModule
 import QtQuick
 import QtQuick.Layouts
 import Qt5Compat.GraphicalEffects as GE

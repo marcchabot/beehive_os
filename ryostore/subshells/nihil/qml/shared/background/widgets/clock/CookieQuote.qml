@@ -1,5 +1,5 @@
 import common
-import common.widgets
+import "../../../../common/widgets"
 import QtQuick
 import Qt5Compat.GraphicalEffects
 

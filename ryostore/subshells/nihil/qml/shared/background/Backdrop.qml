@@ -3,9 +3,9 @@ pragma ComponentBehavior: Bound
 import nihil
 import services
 import common
-import common.widgets
-import common.functions as CF
-import common.models
+import "../../common/widgets"
+import "../../common/functions" as CF
+import "../../common/models"
 import QtQuick
 import QtQuick.Effects
 import QtMultimedia

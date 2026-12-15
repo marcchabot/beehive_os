@@ -10,8 +10,8 @@ import Quickshell.Widgets
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
+import "../functions"
+import "."
 
 // The chooser FilePickerDialog shows: places on the left, the folder as pictures, the choice at the bottom.
 // Keys: arrows move, Enter opens, Backspace goes up, Alt+Left goes back, Ctrl+L types a path, Ctrl+H shows hidden

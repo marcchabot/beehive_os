@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import common.widgets
+import "../../../../common/widgets"
 
 Item {
     id: root

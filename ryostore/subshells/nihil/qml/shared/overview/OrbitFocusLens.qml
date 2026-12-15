@@ -5,8 +5,8 @@ import QtQuick.Layouts
 import nihil
 import common
 import services
-import common.widgets
-import common.functions
+import "../../common/widgets"
+import "../../common/functions"
 
 FocusScope {
     id: root

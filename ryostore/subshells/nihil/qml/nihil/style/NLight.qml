@@ -1,6 +1,6 @@
 import QtQuick
-import common.functions
-import common.glyph
+import "../../common/functions"
+import "../../common/glyph"
 
 // A glyph as a body of light on the glass, in NiHiL's one accent: it stands for what has no picture of its own.
 LitGlyph {

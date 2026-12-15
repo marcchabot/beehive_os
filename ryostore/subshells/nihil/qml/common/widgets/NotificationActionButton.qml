@@ -1,7 +1,7 @@
 pragma ComponentBehavior: Bound
 
 import common
-import common.functions
+import "../functions"
 import services
 import QtQuick
 import Quickshell.Services.Notifications

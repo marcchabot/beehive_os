@@ -4,8 +4,8 @@ import QtQuick
 import Quickshell.Widgets
 import services
 import common
-import common.functions
-import common.widgets
+import "../../common/functions"
+import "../../common/widgets"
 
 // Floating drag ghost for moving a window between workspaces.
 //

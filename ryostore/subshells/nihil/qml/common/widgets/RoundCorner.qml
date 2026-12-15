@@ -1,6 +1,6 @@
 import QtQuick
 import QtQuick.Shapes
-import common.widgets
+import "."
 
 Item {
     id: root

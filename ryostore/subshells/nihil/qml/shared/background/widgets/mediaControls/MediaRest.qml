@@ -6,8 +6,8 @@ import Qt5Compat.GraphicalEffects as GE
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
+import "../../../../common/functions"
+import "../../../../common/widgets"
 
 // Material's Now Playing at rest: the song that played last (state dir, `Persistent.states.lastPlayed`), its cover
 // leading. Small stacks the cover over the title; Medium sets the words beside it; Large gives the cover the top.

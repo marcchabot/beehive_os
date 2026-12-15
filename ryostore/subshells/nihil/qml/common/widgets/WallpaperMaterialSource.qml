@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell
 import services
-import common.widgets
+import "."
 
 Item {
     id: root

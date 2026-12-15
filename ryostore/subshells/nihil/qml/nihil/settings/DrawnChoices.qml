@@ -4,7 +4,7 @@ import QtQuick
 import QtQuick.Effects
 import Quickshell.Widgets
 import services
-import common.glyph
+import "../../common/glyph"
 import "../style"
 
 // A choice of looks, each drawn as what it gives instead of named in a list: `art` "glass" lays a pane of every material

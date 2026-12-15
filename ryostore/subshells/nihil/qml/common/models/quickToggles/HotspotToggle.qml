@@ -4,7 +4,7 @@ import nihil
 import QtQuick
 import services
 import common
-import common.widgets
+import "../../widgets"
 import Quickshell
 import Quickshell.Io
 

@@ -4,10 +4,10 @@ import QtQuick
 import QtQuick.Layouts
 import nihil
 import common
-import common.functions
-import common.widgets
+import "../../common/functions"
+import "../../common/widgets"
 import services
-import nihil.style
+import "../../nihil/style"
 
 FocusScope {
     id: root

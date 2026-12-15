@@ -1,5 +1,5 @@
 import common
-import common.widgets
+import "."
 import QtQuick
 import QtQuick.Controls as QQC
 import QtQuick.Controls.Material

@@ -6,11 +6,11 @@ import Quickshell
 import Quickshell.Widgets
 import Qt5Compat.GraphicalEffects as GE
 import services
-import services.deferred
+import "../../services/deferred"
 import common
-import common.functions
-import common.widgets
-import nihil.style
+import "../../common/functions"
+import "../../common/widgets"
+import "../../nihil/style"
 
 // Detached "now playing"-style flyout shown to the side of the selected card.
 // Carries the selected workspace's identity and a live, interactive list of its

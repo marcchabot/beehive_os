@@ -2,7 +2,7 @@ import QtQuick
 import Quickshell
 import services
 import common
-import common.widgets
+import "../../common/widgets"
 
 // A pane of NiHiL glass. `region` is its shape for the compositor's blur; with `followPointer` the light follows the pointer.
 // `activeGlow` raises the glow from its bottom edge (what is active); `material` overrides the material for one pane.

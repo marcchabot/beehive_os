@@ -1,6 +1,6 @@
 import QtQuick
 import services
-import common.functions
+import "../../common/functions"
 
 // NiHiL's tokens under the names shared surfaces read (the base's FamilyStyle), so a surface no family draws for itself,
 // and a widget without a face of its own, still wears the sheet: black glass, one light, no bounce.

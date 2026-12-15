@@ -2,8 +2,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import common.widgets
-import shared.background.widgets
+import "../../../../common/widgets"
+import ".."
 
 AbstractBackgroundWidget {
     id: root

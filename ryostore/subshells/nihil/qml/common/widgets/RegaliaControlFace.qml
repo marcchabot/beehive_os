@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import common.functions
+import "../functions"
 
 Item {
     id: root

@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import common.widgets
+import "../../../../common/widgets"
 
 // The Instrument eyebrow and field caption: monospace capitals on a whole-pixel tracking.
 StyledText {

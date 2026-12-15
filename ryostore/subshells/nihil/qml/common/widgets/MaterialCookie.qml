@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Shapes
 import Quickshell
 import common
-import common.widgets.shapes
+import "./shapes"
 import "shapes/geometry/offset.js" as Offset
 import "shapes/shapes/corner-rounding.js" as CornerRounding
 import "shapes/shapes/rounded-polygon.js" as RoundedPolygon

@@ -5,7 +5,7 @@ import Quickshell
 import nihil
 import services
 import common
-import common.widgets
+import "."
 
 Item {
     id: root

@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import Quickshell
-import common.functions
+import "./functions"
 import services
 
 // The look shared surfaces wear: the active family's when it hands one over (its plugin.json part `style`, an object

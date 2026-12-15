@@ -5,10 +5,10 @@ import Quickshell
 import Qt5Compat.GraphicalEffects
 import nihil
 import common
-import common.functions
-import nihil.style
-import common.widgets
-import shared.overlay
+import "../../../common/functions"
+import "../../../nihil/style"
+import "../../../common/widgets"
+import ".."
 import services
 
 // A picture kept over the game: a map, a build, a reference. A new one opens small enough to leave the game in view and

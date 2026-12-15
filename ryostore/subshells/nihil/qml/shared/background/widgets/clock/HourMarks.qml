@@ -2,8 +2,8 @@ pragma ComponentBehavior: Bound
 
 import services
 import common
-import common.widgets
-import common.functions
+import "../../../../common/widgets"
+import "../../../../common/functions"
 import QtQuick
 
 Item {

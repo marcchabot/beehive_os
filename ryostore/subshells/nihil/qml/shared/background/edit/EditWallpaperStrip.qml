@@ -7,10 +7,10 @@ import Quickshell.Widgets
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
-import common.glyph
-import shared.background.edit
+import "../../../common/functions"
+import "../../../common/widgets"
+import "../../../common/glyph"
+import "."
 
 // The wallpapers of the folder, in a row above the shrunk desktop. A tap previews one on the desktop at once; Done
 // applies it, Escape puts back the one that was there (DesktopEditHistory's draft). The row opens on the wallpaper on

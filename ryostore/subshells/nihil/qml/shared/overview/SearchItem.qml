@@ -1,10 +1,10 @@
 pragma NativeMethodBehavior: AcceptThisObject
 import nihil
 import services
-import services.deferred
+import "../../services/deferred"
 import common
-import common.widgets
-import common.functions
+import "../../common/widgets"
+import "../../common/functions"
 import QtQuick
 import QtQuick.Layouts
 import Quickshell

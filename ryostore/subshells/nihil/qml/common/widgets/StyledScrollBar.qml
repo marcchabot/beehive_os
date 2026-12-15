@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Controls
 import common
-import common.functions
+import "../functions"
 import services
 
 ScrollBar {

@@ -1,7 +1,7 @@
 import "periodic_table.js" as PTable
 import common
-import common.functions
-import common.widgets
+import "../../common/functions"
+import "../../common/widgets"
 import QtQuick
 import QtQuick.Layouts
 

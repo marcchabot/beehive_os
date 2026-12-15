@@ -4,9 +4,9 @@ import QtQuick
 import QtQuick.Layouts
 import services
 import common
-import common.widgets
-import common.functions
-import shared.background.widgets.instrument
+import "../../../../common/widgets"
+import "../../../../common/functions"
+import "../instrument"
 
 // Screen Time as an Instrument log: the day's total, a 24-hour histogram of real minutes and the
 // leading apps as ruled rows. Hours are magnitudes, so bars, never a ring.

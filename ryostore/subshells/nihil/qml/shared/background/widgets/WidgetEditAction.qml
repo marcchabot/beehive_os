@@ -4,8 +4,8 @@ import QtQuick
 import QtQuick.Layouts
 import nihil
 import common
-import common.functions
-import common.widgets
+import "../../../common/functions"
+import "../../../common/widgets"
 IconToolbarButton {
     id: root
     property string iconName: ""

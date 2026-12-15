@@ -4,7 +4,7 @@ import QtQuick
 import QtQuick.Layouts
 import nihil
 import common
-import common.widgets
+import "../../../common/widgets"
 // A value in a widget's quick controls: its name and figure on one line, the slider under it.
 // `moved` fires while dragging (preview), `committed` once on release.
 ColumnLayout {

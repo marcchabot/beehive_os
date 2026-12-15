@@ -2,10 +2,10 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import common.functions
-import common.widgets
+import "../../../common/functions"
+import "../../../common/widgets"
 import services
-import services.deferred
+import "../../../services/deferred"
 
 // The player boundary plays the same role as the artwork boundary in the
 // standalone Organic Visualizer. The shared Organic field starts at that radius;

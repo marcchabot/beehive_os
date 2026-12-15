@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Layouts
 import Quickshell
 import common
-import common.widgets
+import "."
 
 /**
  * Material 3 expressive style toolbar.

@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import common.widgets
+import "."
 
 // Beside a settings control whose value left the factory one: puts it back.
 Item {

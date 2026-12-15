@@ -7,9 +7,9 @@ import Quickshell.Bluetooth
 import nihil
 import services
 import common
-import common.widgets
-import common.functions
-import shared.background.widgets.instrument
+import "../../../../common/widgets"
+import "../../../../common/functions"
+import "../instrument"
 
 // Controls as an Instrument patch panel: numbered channels with a lamp and their state in words,
 // and volume and brightness as scales you click to set. Size decides how many channels show.

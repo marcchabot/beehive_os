@@ -1,7 +1,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-import shared.background.widgets
+import ".."
 AbstractBackgroundWidget {
     id: root
 

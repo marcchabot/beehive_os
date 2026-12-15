@@ -1,6 +1,6 @@
 import QtQuick
 import services
-import common.functions
+import "../../common/functions"
 import "../style"
 
 Item {

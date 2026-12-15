@@ -1,7 +1,7 @@
 import QtQuick
 import common
 import services
-import common.widgets
+import "."
 
 Item {
     id: root

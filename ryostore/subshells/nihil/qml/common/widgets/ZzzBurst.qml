@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Shapes
 import common
-import common.functions
+import "../functions"
 
 // ZZZ signature: a burst of forward-skewed parallelogram bars — the angular
 // "speed / hazard chevron" motif that sits behind or beside signature content.

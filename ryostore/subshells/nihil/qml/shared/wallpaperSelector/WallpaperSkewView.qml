@@ -3,10 +3,10 @@ pragma ComponentBehavior: Bound
 import nihil
 import services
 import common
-import common.models
-import common.widgets
-import common.functions
-import common.glyph
+import "../../common/models"
+import "../../common/widgets"
+import "../../common/functions"
+import "../../common/glyph"
 import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts

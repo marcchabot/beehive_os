@@ -2,17 +2,17 @@ pragma ComponentBehavior: Bound
 
 import services
 import common
-import common.widgets
-import common.functions
+import "../../../../common/widgets"
+import "../../../../common/functions"
 import QtQuick
 import QtQuick.Layouts
 import Qt5Compat.GraphicalEffects
 import Quickshell
 import Quickshell.Io
 
-import shared.background.widgets.clock.dateIndicator
-import shared.background.widgets.clock.minuteMarks
-import shared.background.widgets
+import "./dateIndicator"
+import "./minuteMarks"
+import ".."
 
 Item {
     id: root

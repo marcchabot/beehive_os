@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Effects
 import common
-import common.functions
+import "../functions"
 import services
 
 // Shared panel-level ZZZ statement. Use this behind content on major ii

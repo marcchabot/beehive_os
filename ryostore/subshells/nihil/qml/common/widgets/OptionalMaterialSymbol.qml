@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import common
-import common.widgets
+import "."
 
 /**
  * Zero-size icon slot when no symbol is configured.

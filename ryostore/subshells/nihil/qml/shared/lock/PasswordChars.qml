@@ -3,8 +3,8 @@ import QtQuick
 import nihil
 import services
 import common
-import common.widgets
-import common.functions
+import "../../common/widgets"
+import "../../common/functions"
 import Quickshell
 
 StyledFlickable {

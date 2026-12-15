@@ -2,7 +2,7 @@ pragma Singleton
 pragma ComponentBehavior: Bound
 import QtQml
 import services
-import common.widgets
+import "../../../common/widgets"
 
 QtObject {
     readonly property var choices: [

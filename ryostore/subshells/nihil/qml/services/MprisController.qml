@@ -9,7 +9,7 @@ import Quickshell.Services.Mpris
 import Quickshell.Services.Pipewire
 import nihil
 import common
-import common.functions
+import "../common/functions"
 
 Singleton {
 	id: root;

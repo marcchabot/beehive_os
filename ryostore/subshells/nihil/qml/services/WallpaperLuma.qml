@@ -5,7 +5,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import common
-import common.functions
+import "../common/functions"
 
 // What the wallpaper looks like under any rect of a screen: its brightness, how uneven it is and its
 // mean colour. One analysis per wallpaper and screen size (a grid of 24 px cells); every desktop widget

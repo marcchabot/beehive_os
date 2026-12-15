@@ -4,9 +4,9 @@ import QtQuick
 import Quickshell.Widgets
 import services
 import common
-import common.functions
-import common.widgets
-import common.glyph
+import "../../common/functions"
+import "../../common/widgets"
+import "../../common/glyph"
 import "../style"
 
 // The marked wallpaper, large and moving as it moves on the desktop, or the marked folder as the first picture it holds,

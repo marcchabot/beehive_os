@@ -4,7 +4,7 @@ import QtQuick
 import QtQuick.Layouts
 import nihil
 import common
-import common.widgets
+import "../../../common/widgets"
 // A titled group inside a widget's quick controls: one quiet caption, then its controls.
 ColumnLayout {
     id: root

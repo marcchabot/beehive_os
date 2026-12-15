@@ -1,5 +1,5 @@
 import common
-import common.functions
+import "../functions"
 import Qt5Compat.GraphicalEffects
 import QtQuick
 import Quickshell

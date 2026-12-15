@@ -6,7 +6,7 @@ import Quickshell.Widgets
 import Quickshell.Wayland
 import services
 import common
-import common.widgets
+import "."
 
 Item {
     id: root

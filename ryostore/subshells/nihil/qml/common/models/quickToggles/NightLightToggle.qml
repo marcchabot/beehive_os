@@ -3,8 +3,8 @@ import Quickshell
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
+import "../../functions"
+import "../../widgets"
 
 QuickToggleModel {
     property bool auto: Config.options?.light?.night?.automatic ?? false

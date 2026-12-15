@@ -6,8 +6,8 @@ import Quickshell.Widgets
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
+import "../functions"
+import "."
 
 // The chooser ColorPickerDialog shows: a saturation and brightness field over a hue strip, the colour before and
 // now, its hex, the theme's colours and a small palette, and a dropper that takes one from the screen.

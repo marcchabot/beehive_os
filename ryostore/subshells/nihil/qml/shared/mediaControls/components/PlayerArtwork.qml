@@ -1,8 +1,8 @@
 pragma ComponentBehavior: Bound
 import QtQuick
 import common
-import common.widgets
-import common.functions
+import "../../../common/widgets"
+import "../../../common/functions"
 
 /**
  * PlayerArtwork - Reusable cover art component with blur transitions

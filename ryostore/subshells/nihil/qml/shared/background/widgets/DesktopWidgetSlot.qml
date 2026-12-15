@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import nihil
 import services
-import common.widgets
+import "../../../common/widgets"
 
 // One widget on one screen: built-in, an extra mascot or someone's own. Its file is made only while it is shown, and
 // told at construction which desktop it sits on, so its first read of config is already the right screen's.

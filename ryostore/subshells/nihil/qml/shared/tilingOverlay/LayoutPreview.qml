@@ -1,7 +1,7 @@
 import QtQuick
 import common
-import common.widgets
-import common.functions
+import "../../common/widgets"
+import "../../common/functions"
 
 Item {
     id: root

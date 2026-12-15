@@ -6,8 +6,8 @@ import Qt5Compat.GraphicalEffects
 import nihil
 import services
 import common
-import common.widgets
-import shared.overlay
+import "../../../common/widgets"
+import ".."
 
 // The machine at a glance: the chosen meter large with its trace, all four beneath to pick from.
 StyledOverlayWidget {

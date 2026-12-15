@@ -4,7 +4,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell
 import common
-import common.functions
+import "./functions"
 
 // Liquid: the lens every liquid surface is cut from (`appearance.liquid`), whatever the family: the Liquid global style
 // (Appearance.liquidEverywhere, drawn by GlassBackground and LiquidGlass) and iRiS's Liquid glass (its field). The

@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import common
-import common.widgets
+import "."
 
 /**
  * Visual pose picker for the mascot: a collapsed row showing the current

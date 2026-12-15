@@ -1,7 +1,7 @@
 pragma Singleton
 pragma ComponentBehavior: Bound
 
-import common.functions
+import "./functions"
 import services
 import QtCore
 import QtQuick

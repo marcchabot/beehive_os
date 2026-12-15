@@ -6,10 +6,10 @@ import Qt5Compat.GraphicalEffects as GE
 import Quickshell.Services.Mpris
 import services
 import common
-import common.widgets
-import common.functions
-import shared.mediaControls.components
-import shared.background.widgets.instrument
+import "../../../../common/widgets"
+import "../../../../common/functions"
+import "../../../mediaControls/components"
+import "../instrument"
 
 // The player as an Instrument transport: framed cover, title in the display face, a position scale
 // and two readings, drawn in the widget's wallpaper-sampled ink with no plate of its own.

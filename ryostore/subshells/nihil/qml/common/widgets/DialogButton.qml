@@ -1,6 +1,6 @@
 import common
-import common.functions
-import common.widgets
+import "../functions"
+import "."
 import QtQuick
 
 /**

@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import Quickshell
-import common.widgets
+import "."
 
 // A list of actual painted plates. Reuse Region objects as delegates come and go.
 Region {

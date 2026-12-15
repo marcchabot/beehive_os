@@ -6,9 +6,9 @@ import QtQuick.Layouts
 import Quickshell
 import services
 import common
-import common.functions
-import common.widgets
-import shared.background.widgets
+import "../../../../common/functions"
+import "../../../../common/widgets"
+import ".."
 /**
  * Desktop mascot widget: a pose from the catalog living on the wallpaper
  * layer, pose picked visually in Settings › Widgets › Mascot. Tapping her

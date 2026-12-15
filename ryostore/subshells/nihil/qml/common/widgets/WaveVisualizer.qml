@@ -1,6 +1,6 @@
 import services
 import common
-import common.widgets
+import "."
 import QtQuick
 import QtQuick.Effects
 

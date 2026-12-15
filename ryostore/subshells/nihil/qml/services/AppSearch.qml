@@ -2,7 +2,7 @@ pragma Singleton
 
 import QtQuick
 import common
-import common.functions
+import "../common/functions"
 import Quickshell
 
 /**

@@ -6,10 +6,10 @@ import Quickshell
 import Quickshell.Io
 import services
 import common
-import common.widgets as Shared
+import "../../common/widgets" as Shared
 import nihil
 import "../style"
-import shared.background.widgets
+import "../../shared/background/widgets"
 import nihil
 import "NihilOptions.js" as Options
 import "../state/NihilProfiles.js" as Profiles

@@ -7,12 +7,12 @@ import Quickshell.Services.UPower
 import Quickshell.Services.Mpris
 import nihil
 import services
-import services.deferred
+import "../../services/deferred"
 import common
-import common.widgets
-import common.functions
-import common.glyph
-import shared.background.widgets.clock as BackgroundClock
+import "../../common/widgets"
+import "../../common/functions"
+import "../../common/glyph"
+import "../background/widgets/clock" as BackgroundClock
 import Quickshell
 import Quickshell.Services.SystemTray
 

@@ -5,8 +5,8 @@ import Quickshell
 import Quickshell.Io
 import Quickshell.Wayland
 import common
-import common.functions
-import common.widgets
+import "../../common/functions"
+import "../../common/widgets"
 import "../.."
 import "../../services"
 

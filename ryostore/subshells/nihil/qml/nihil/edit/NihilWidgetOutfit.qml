@@ -4,7 +4,7 @@ import QtQuick
 import nihil
 import services
 import common
-import shared.background.widgets
+import "../../shared/background/widgets"
 import "../style"
 
 // What a desktop widget wears while the desktop is arranged under NiHiL (the family's part `widgetOutfit`): under the

@@ -4,7 +4,7 @@ import QtQuick
 import QtQuick.Layouts
 import nihil
 import common
-import common.widgets
+import "../../../common/widgets"
 
 // The pages of a widget's quick controls under Material: one row of connected buttons on a tonal track (M3
 // Expressive), the chosen one filled and rounded out, sliding between them.

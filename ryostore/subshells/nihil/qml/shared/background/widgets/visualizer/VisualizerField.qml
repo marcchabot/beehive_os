@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell.Widgets
 import common
-import common.functions
-import common.widgets
+import "../../../../common/functions"
+import "../../../../common/widgets"
 
 // The visualizer's spectrum as its options set it: bars, a wave, or organic with the cover in its middle. The widget
 // draws it on its own card; a family's face draws it on its plate, in its own colours. A LiveLayer's content.

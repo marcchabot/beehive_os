@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 import common
-import common.widgets
+import "../../common/widgets"
 
 // One way to capture, as a tile: the glyph in the record colour, what it does, and how it does it.
 RippleButton {

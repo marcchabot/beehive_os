@@ -4,7 +4,7 @@ import QtQuick
 import QtQuick.Layouts
 import nihil
 import common
-import common.widgets
+import "../../../common/widgets"
 import services
 
 // The quick-controls sheet of a widget drawn by the ii family (or a Material-design widget under

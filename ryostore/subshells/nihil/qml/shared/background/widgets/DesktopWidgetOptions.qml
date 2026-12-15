@@ -5,7 +5,7 @@ import QtQuick
 import Quickshell
 import nihil
 import common
-import common.widgets
+import "../../../common/widgets"
 import services
 import "japaneseTypography/JapaneseTypographyPresets.js" as JapanesePresets
 import "../../common/glyph/GlyphArt.js" as Glyphs

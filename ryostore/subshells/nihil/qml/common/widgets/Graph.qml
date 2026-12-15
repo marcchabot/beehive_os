@@ -1,6 +1,6 @@
 import QtQuick
 import common
-import common.functions
+import "../functions"
 
 /*
  * Simple one value line graph

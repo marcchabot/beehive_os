@@ -5,7 +5,7 @@ import Quickshell
 import Quickshell.Widgets
 import nihil
 import common
-import common.functions
+import "../../common/functions"
 import services
 import "../style"
 import "../state"

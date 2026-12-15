@@ -7,11 +7,11 @@ import Qt.labs.folderlistmodel
 import Qt5Compat.GraphicalEffects as GE
 import nihil
 import services
-import shared.background.widgets
+import ".."
 import common
-import common.widgets
-import common.functions
-import common.glyph
+import "../../../../common/widgets"
+import "../../../../common/functions"
+import "../../../../common/glyph"
 
 AbstractBackgroundWidget {
     id: root

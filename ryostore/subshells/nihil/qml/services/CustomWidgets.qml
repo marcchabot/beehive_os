@@ -5,7 +5,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import common
-import common.functions
+import "../common/functions"
 
 Singleton {
     id: root
@@ -319,9 +319,9 @@ import Quickshell.Io
 import nihil
 import services              // Audio, Battery, DateTime, Network, Weather, ResourceUsage, MprisController, Notifications
 import common        // Config, Appearance, Directories, GlobalStates
-import common.functions // ColorUtils, StringUtils, DateUtils, FileUtils
-import common.widgets   // 130+ components (StyledText, MaterialSymbol, RippleButton, CircularProgress, Graph, CavaVisualizer...)
-import shared.background.widgets // AbstractBackgroundWidget base class
+import "../common/functions" // ColorUtils, StringUtils, DateUtils, FileUtils
+import "../common/widgets"   // 130+ components (StyledText, MaterialSymbol, RippleButton, CircularProgress, Graph, CavaVisualizer...)
+import "../shared/background/widgets" // AbstractBackgroundWidget base class
 
 AbstractBackgroundWidget {
     id: root

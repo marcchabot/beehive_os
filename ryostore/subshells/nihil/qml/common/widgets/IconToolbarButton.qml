@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import common
-import common.functions
+import "../functions"
 
 ToolbarButton {
     id: iconBtn

@@ -1,7 +1,7 @@
 pragma ComponentBehavior: Bound
 
 import common
-import common.functions
+import "../functions"
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls

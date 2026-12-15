@@ -7,8 +7,8 @@ import Quickshell.Widgets
 import nihil
 import services
 import common
-import common.functions
-import common.models.quickToggles
+import "../../common/functions"
+import "../../common/models/quickToggles"
 import "../style"
 import "../state"
 

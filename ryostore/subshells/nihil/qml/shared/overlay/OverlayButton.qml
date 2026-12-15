@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import common.functions
-import common.widgets
+import "../../common/functions"
+import "../../common/widgets"
 
 // The bench's one button: a bare glyph, or a glyph with its label. `toggled` tints it (an open tool, a pinned one),
 // `strong` fills it with its tint (the one action of a group: Record).

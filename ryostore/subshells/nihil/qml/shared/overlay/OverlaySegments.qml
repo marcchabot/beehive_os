@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import common.functions
-import common.widgets
+import "../../common/functions"
+import "../../common/widgets"
 
 // One choice of a few, side by side: the family's own segmented control when it has one, a pill track otherwise.
 // `options`: [{ value, label, glyph }], labels untranslated.

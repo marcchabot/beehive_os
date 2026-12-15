@@ -1,7 +1,7 @@
 import QtQuick
 import Quickshell
 import common
-import common.widgets
+import "."
 import services
 
 // Liquid glass: the wallpaper behind the surface, softened and bent through a lens the way Rin's liquid bends it, in one

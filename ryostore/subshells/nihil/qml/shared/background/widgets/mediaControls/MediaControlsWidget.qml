@@ -1,14 +1,14 @@
 pragma ComponentBehavior: Bound
 import common
-import common.widgets
-import common.models
+import "../../../../common/widgets"
+import "../../../../common/models"
 import services
 import nihil
-import common.functions
-import shared.background.widgets
-import shared.background.widgets.instrument
-import shared.mediaControls.presets
-import shared.mediaControls.components
+import "../../../../common/functions"
+import ".."
+import "../instrument"
+import "../../../mediaControls/presets"
+import "../../../mediaControls/components"
 import QtQuick
 import QtQuick.Layouts
 import Quickshell

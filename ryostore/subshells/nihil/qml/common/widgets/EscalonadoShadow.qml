@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Effects
 import Qt5Compat.GraphicalEffects as GE
 import common
-import common.functions
+import "../functions"
 import services
 import Quickshell
 

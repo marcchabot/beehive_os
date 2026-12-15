@@ -2,9 +2,9 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import common.widgets
+import "../../../common/widgets"
 import services
-import services.deferred
+import "../../../services/deferred"
 
 // Media-specific host for the shared audio renderers. Wave/Bars are edge
 // surfaces; Organic is an ambient layer. They intentionally do not share

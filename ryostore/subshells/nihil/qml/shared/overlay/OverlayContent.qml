@@ -3,7 +3,7 @@ import Quickshell
 import nihil
 import services
 import common
-import common.functions
+import "../../common/functions"
 
 // The bench: the scrim, the strip, the open tools and the guides a drag snaps to. A click on the empty desk or Esc
 // closes it; pinned tools stay as they are.

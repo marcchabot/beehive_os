@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Shapes
 import common
-import common.functions
-import common.widgets
+import "../../../../common/functions"
+import "../../../../common/widgets"
 
 /**
  * Shared instrument-ring primitive for desktop widgets.

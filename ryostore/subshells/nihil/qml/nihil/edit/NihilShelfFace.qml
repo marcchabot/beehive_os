@@ -4,7 +4,7 @@ import QtQuick
 import nihil
 import services
 import common
-import shared.background.widgets
+import "../../shared/background/widgets"
 import "../style"
 
 QtObject {

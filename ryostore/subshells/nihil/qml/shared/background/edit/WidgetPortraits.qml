@@ -7,7 +7,7 @@ import Quickshell.Io
 import nihil
 import services
 import common
-import shared.background.widgets
+import "../widgets"
 
 // The picture of every widget a shelf offers, for any family. A widget on the desktop takes its own (WidgetShelfMotion)
 // and leaves it on disk; one never put out has none, and its card shows a glyph. Here each widget with no picture for

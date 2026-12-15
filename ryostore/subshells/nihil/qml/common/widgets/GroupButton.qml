@@ -1,8 +1,8 @@
 pragma ComponentBehavior: Bound
 
 import common
-import common.widgets
-import common.functions
+import "."
+import "../functions"
 import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts

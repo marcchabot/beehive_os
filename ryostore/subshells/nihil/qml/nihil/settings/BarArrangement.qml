@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import common.widgets
+import "../../common/widgets"
 import "../style"
 import "../bar/BarParts.js" as Parts
 

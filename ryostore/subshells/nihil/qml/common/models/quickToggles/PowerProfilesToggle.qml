@@ -4,8 +4,8 @@ import Quickshell.Services.UPower
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
+import "../../functions"
+import "../../widgets"
 
 QuickToggleModel {
     id: root

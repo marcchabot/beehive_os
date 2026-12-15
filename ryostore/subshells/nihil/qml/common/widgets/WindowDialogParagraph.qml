@@ -1,8 +1,8 @@
 import QtQuick
 import Quickshell
 import common
-import common.functions
-import common.widgets
+import "../functions"
+import "."
 
 StyledText {
     text: "Some body content"

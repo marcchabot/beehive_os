@@ -7,7 +7,7 @@ import Quickshell.Wayland
 import Quickshell.Widgets
 import nihil
 import common
-import common.widgets
+import "../../common/widgets"
 import services
 
 // Framing a live snip: pick a window (the focused one comes first); the whole of it is taken unless a drag over its own

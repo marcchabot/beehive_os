@@ -1,7 +1,7 @@
 import services
 import common
-import common.functions
-import common.widgets
+import "../functions"
+import "."
 import QtQuick
 import QtQuick.Effects
 import QtQuick.Layouts

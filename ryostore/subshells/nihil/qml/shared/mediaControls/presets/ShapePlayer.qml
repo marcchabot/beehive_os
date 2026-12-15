@@ -6,11 +6,11 @@ import Qt5Compat.GraphicalEffects as GE
 import Quickshell
 import Quickshell.Services.Mpris
 import common
-import common.widgets
-import common.functions
-import common.models
+import "../../../common/widgets"
+import "../../../common/functions"
+import "../../../common/models"
 import services
-import shared.mediaControls.components
+import "../components"
 
 /**
  * ShapePlayer - Cover cut to a track-hashed MaterialShape silhouette that morphs on every track change,

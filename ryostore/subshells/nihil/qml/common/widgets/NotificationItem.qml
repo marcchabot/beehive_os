@@ -1,7 +1,7 @@
 import nihil
 import common
 import services
-import common.functions
+import "../functions"
 import QtQuick
 import QtQuick.Layouts
 import Qt5Compat.GraphicalEffects

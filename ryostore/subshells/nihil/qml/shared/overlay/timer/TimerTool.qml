@@ -4,8 +4,8 @@ import QtQuick.Layouts
 import nihil
 import services
 import common
-import common.widgets
-import shared.overlay
+import "../../../common/widgets"
+import ".."
 
 // A timer, a stopwatch and focus sessions over the game, one at a time: the time left empties a ring around its
 // figure, the stopwatch's ring sweeps each minute. The shell's own timers (TimerService), so the bar and sidebars

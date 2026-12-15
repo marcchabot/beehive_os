@@ -4,7 +4,7 @@ import QtQuick
 import Qt5Compat.GraphicalEffects as GE
 import Quickshell
 import common
-import common.functions
+import "../functions"
 
 // PanelSurface — the shared "panel skin" (el molde de fondo único).
 //

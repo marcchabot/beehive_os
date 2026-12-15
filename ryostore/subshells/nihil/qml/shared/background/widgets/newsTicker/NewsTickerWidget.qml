@@ -4,11 +4,11 @@ import QtQuick
 import QtQuick.Layouts
 import nihil
 import services
-import services.deferred
+import "../../../../services/deferred"
 import common
-import common.functions
-import common.widgets
-import shared.background.widgets
+import "../../../../common/functions"
+import "../../../../common/widgets"
+import ".."
 // Compact desktop headline surface backed by the shared NewsService. Articles
 // only open from an explicit action, never from an incidental card click.
 AbstractBackgroundWidget {

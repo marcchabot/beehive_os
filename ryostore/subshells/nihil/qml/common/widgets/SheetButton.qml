@@ -1,7 +1,7 @@
 import QtQuick
 import common
-import common.functions
-import common.widgets
+import "../functions"
+import "."
 
 // A sheet's button in the family's colours: a pill with a label (`strong` fills it with the accent), or a glyph.
 MouseArea {

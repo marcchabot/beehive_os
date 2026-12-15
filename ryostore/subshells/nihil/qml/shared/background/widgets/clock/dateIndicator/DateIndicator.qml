@@ -1,10 +1,10 @@
 pragma ComponentBehavior: Bound
 
 import common
-import common.widgets
-import common.functions
+import "../../../../../common/widgets"
+import "../../../../../common/functions"
 import QtQuick
-import shared.background.widgets
+import "../.."
 
 Item {
     id: root

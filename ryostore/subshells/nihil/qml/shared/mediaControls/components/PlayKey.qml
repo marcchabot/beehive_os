@@ -1,7 +1,7 @@
 import QtQuick
 import common
-import common.widgets
-import common.functions
+import "../../../common/widgets"
+import "../../../common/functions"
 
 /**
  * PlayKey - One play/pause key: a circle when paused, a square when playing.

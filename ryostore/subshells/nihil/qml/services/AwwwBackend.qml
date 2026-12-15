@@ -6,7 +6,7 @@ import Quickshell
 import Quickshell.Io
 
 import common
-import common.functions
+import "../common/functions"
 import services
 import "../modules/common/functions/WallpaperTransitions.js" as TransitionPolicy
 

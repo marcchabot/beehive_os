@@ -1,8 +1,8 @@
 pragma Singleton
 
 import common
-import common.models
-import common.functions
+import "../../common/models"
+import "../../common/functions"
 import QtQuick
 import Quickshell
 import Quickshell.Io

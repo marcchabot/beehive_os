@@ -5,7 +5,7 @@ pragma ComponentBehavior: Bound
 // License: GPLv3
 
 import common
-import common.functions
+import "../common/functions"
 import services
 import Quickshell
 import Quickshell.Io

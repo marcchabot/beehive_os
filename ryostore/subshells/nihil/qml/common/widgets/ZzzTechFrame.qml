@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import common
-import common.functions
+import "../functions"
 
 // ZZZ technical overlay: corner registration marks, faint engineering grid,
 // manual labels and scan ticks. It builds nothing when ZZZ is inactive.

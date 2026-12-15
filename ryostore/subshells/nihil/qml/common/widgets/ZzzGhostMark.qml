@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import common.functions
+import "../functions"
 
 // Giant faint ZZZ wordmark watermark for panel backdrops. Drop it into a clipped
 // surface (behind content, low z). Shared so every major panel carries the same

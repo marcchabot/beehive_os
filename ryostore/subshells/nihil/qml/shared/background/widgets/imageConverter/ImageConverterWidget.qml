@@ -3,10 +3,10 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import Quickshell.Io
-import shared.background.widgets
+import ".."
 import common
-import common.functions
-import common.widgets
+import "../../../../common/functions"
+import "../../../../common/widgets"
 import services
 
 AbstractBackgroundWidget {

@@ -4,7 +4,7 @@ import QtQuick
 import Quickshell
 import nihil
 import common
-import common.functions
+import "../../common/functions"
 import services
 
 Singleton {

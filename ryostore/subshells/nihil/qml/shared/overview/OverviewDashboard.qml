@@ -2,9 +2,9 @@ pragma ComponentBehavior: Bound
 import nihil
 import services
 import common
-import common.widgets
-import common.functions
-import common.models
+import "../../common/widgets"
+import "../../common/functions"
+import "../../common/models"
 import Qt5Compat.GraphicalEffects as GE
 import QtQuick
 import QtQuick.Controls

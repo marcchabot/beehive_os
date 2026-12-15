@@ -2,8 +2,8 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import common.functions
-import common.widgets
+import "../../../common/functions"
+import "../../../common/widgets"
 SelectionGroupButton {
     id: root
     // iRiS: quiet translucent choices on black, the accent marks the selected one

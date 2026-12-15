@@ -6,8 +6,8 @@ import Qt5Compat.GraphicalEffects as GE
 import Quickshell
 import services
 import common
-import common.functions
-import common.widgets
+import "../../common/functions"
+import "../../common/widgets"
 
 Item {
     id: root

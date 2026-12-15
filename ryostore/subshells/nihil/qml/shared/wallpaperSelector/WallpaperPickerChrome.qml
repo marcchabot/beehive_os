@@ -2,8 +2,8 @@ pragma ComponentBehavior: Bound
 
 import services
 import common
-import common.widgets
-import common.functions
+import "../../common/widgets"
+import "../../common/functions"
 import QtQuick
 
 // The coverflow pickers' one row of controls: where you are (crumbs), where you can

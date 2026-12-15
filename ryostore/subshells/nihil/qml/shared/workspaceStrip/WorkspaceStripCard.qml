@@ -4,11 +4,11 @@ import QtQuick
 import Quickshell.Widgets
 import Qt5Compat.GraphicalEffects as GE
 import services
-import services.deferred
+import "../../services/deferred"
 import common
-import common.functions
-import common.widgets
-import nihil.style
+import "../../common/functions"
+import "../../common/widgets"
+import "../../nihil/style"
 
 // One workspace thumbnail in the rail.
 //

@@ -7,12 +7,12 @@ import Quickshell
 import Quickshell.Io
 import Quickshell.Services.Mpris
 import common
-import common.widgets
-import common.functions
-import common.models
-import shared.mediaControls.components
+import "../../common/widgets"
+import "../../common/functions"
+import "../../common/models"
+import "./components"
 import services
-import services.deferred
+import "../../services/deferred"
 import "../.."
 
 Item {

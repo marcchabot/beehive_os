@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import common
-import common.widgets
+import "../../common/widgets"
 import services
 
 // Commands shared by the lock inspector and the other family sheets.

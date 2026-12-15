@@ -1,7 +1,7 @@
 pragma ComponentBehavior: Bound
 
 import common
-import common.widgets
+import "../../../../common/widgets"
 import QtQuick
 
 Item {

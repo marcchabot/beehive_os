@@ -4,8 +4,8 @@ import QtQuick
 import QtQuick.Layouts
 import services
 import common
-import common.widgets
-import shared.background.widgets
+import "../../../../common/widgets"
+import ".."
 
 ColumnLayout {
     id: root

@@ -7,7 +7,7 @@ import Quickshell
 import Quickshell.Wayland
 import nihil
 import common
-import common.widgets
+import "../../common/widgets"
 import services
 
 Scope {

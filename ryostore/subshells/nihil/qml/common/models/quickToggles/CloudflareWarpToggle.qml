@@ -2,8 +2,8 @@ import nihil
 import QtQuick
 import services
 import common
-import common.functions
-import common.widgets
+import "../../functions"
+import "../../widgets"
 import Quickshell
 import Quickshell.Io
 

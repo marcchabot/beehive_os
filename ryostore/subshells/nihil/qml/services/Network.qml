@@ -7,9 +7,9 @@ import Quickshell
 import Quickshell.Io
 import Quickshell.Networking as NativeNetwork
 import QtQuick
-import common.functions
+import "../common/functions"
 import services
-import services.network
+import "./network"
 
 /**
  * Native NetworkManager link state; nmcli remains the compatibility path and

@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 
 import nihil
 import common
-import common.functions
+import "../../common/functions"
 import Quickshell;
 import Quickshell.Io;
 import QtQuick;

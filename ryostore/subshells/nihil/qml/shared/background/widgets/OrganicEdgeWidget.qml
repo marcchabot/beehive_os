@@ -6,9 +6,9 @@ import Quickshell.Services.Mpris
 import nihil
 import services
 import common
-import common.functions
-import common.models
-import common.widgets
+import "../../../common/functions"
+import "../../../common/models"
+import "../../../common/widgets"
 import "OrganicEdgeConfig.js" as EdgeConfig
 
 Item {

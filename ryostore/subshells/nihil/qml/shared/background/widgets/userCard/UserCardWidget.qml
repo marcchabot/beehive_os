@@ -7,10 +7,10 @@ import Quickshell
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
-import shared.background.widgets
-import shared.background.widgets.instrument
+import "../../../../common/functions"
+import "../../../../common/widgets"
+import ".."
+import "../instrument"
 AbstractBackgroundWidget {
     id: root
 

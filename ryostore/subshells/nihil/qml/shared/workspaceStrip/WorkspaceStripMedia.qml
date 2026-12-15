@@ -6,9 +6,9 @@ import Quickshell
 import Quickshell.Services.Mpris
 import services
 import common
-import common.functions
-import common.widgets
-import nihil.style
+import "../../common/functions"
+import "../../common/widgets"
+import "../../nihil/style"
 
 // "Now playing" media flyout — the music-player analog of the reference.
 // Shown when the media thumbnail is selected; reuses MprisController so it

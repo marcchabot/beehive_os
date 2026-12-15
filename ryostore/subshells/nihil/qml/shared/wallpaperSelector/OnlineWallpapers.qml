@@ -6,13 +6,13 @@ import Quickshell
 import Quickshell.Wayland
 import Quickshell.Widgets
 import nihil
-import common.widgets
-import common.glyph
+import "../../common/widgets"
+import "../../common/glyph"
 import QtQuick.Layouts
 import QtQuick.Controls.Basic as C
 import services
 import common
-import shared.background.edit as Edit
+import "../background/edit" as Edit
 
 // The wider gallery behind every family's picker: all online sources, a larger grid and a preview, in the active
 // family's face (FamilyStyle). The pickers list only the sources chosen in Settings; this one lists them all.

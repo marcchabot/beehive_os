@@ -3,8 +3,8 @@ import QtQuick
 import QtQuick.Layouts
 import services
 import common
-import common.widgets
-import shared.overlay
+import "../../common/widgets"
+import "../overlay"
 
 // The shell's own segmented control, switch and scrubber resolve through the
 // active family's kit, just like the other editable overlays.

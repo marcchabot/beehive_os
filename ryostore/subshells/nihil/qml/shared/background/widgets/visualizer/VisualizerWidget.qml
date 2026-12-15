@@ -7,9 +7,9 @@ import Quickshell.Services.Mpris
 import nihil
 import services
 import common
-import common.models
-import common.widgets
-import shared.background.widgets
+import "../../../../common/models"
+import "../../../../common/widgets"
+import ".."
 
 AbstractBackgroundWidget {
     id: root

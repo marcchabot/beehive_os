@@ -5,8 +5,8 @@ import QtQuick.Layouts
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
+import "../../../../common/functions"
+import "../../../../common/widgets"
 
 // Material's Medium and Large weather: what it is now in the widget's shape, the next hours under it, and on Large the
 // days with their range drawn on one shared scale.

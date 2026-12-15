@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import common.functions
+import "../../../common/functions"
 
 // How desktop widgets read in a family: their colours, type and shapes. One object for every widget, asked about the
 // widget it is handed. A family says what it does differently through its part `widgetLook`, a WidgetLook; these are the

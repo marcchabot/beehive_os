@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import services.deferred
+import "../../services/deferred"
 import "../style"
 
 // The story on now: its title as large as the room holds, where it comes from and when, keys to the one before and

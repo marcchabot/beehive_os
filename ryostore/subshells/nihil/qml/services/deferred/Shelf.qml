@@ -7,7 +7,7 @@ import Quickshell
 import Quickshell.Io
 import nihil
 import common
-import common.functions
+import "../../common/functions"
 
 // The Shelf: what you copied, the screenshots you took and the files you dropped, newest first. Clips stay in
 // cliphist and shots stay where they were saved; only dropped files and pinned clips are copied into the shelf's

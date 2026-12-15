@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import nihil
 import common
-import common.widgets
+import "../../../common/widgets"
 // A widget's mark at the head of its quick controls. iRiS: the category-tint squircle with a white
 // glyph (its identity grammar); the ii family: the Global Style's tonal container.
 Rectangle {

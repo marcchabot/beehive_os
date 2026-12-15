@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Window
 import QtQuick.Shapes
 import Quickshell
-import common.widgets
+import "../../common/widgets"
 import "Glyphs.js" as Glyphs
 
 Item {

@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import common.functions
+import "../functions"
 
 // Compact ZZZ glyph carrier: square technical badge with corner cut cue.
 Rectangle {

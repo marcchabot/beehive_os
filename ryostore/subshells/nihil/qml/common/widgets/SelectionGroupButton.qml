@@ -5,8 +5,8 @@ import Quickshell
 import Quickshell.Io
 import services
 import common
-import common.widgets
-import common.functions
+import "."
+import "../functions"
 
 GroupButton {
     id: root

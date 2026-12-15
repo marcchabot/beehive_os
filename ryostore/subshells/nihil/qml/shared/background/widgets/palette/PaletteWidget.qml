@@ -6,9 +6,9 @@ import Quickshell
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
-import shared.background.widgets
+import "../../../../common/functions"
+import "../../../../common/widgets"
+import ".."
 
 // Material draws three expressive views of the active Material 3 scheme ("swatches", "ramp", "scheme"); it
 // never reads the wallpaper. iRiS and Prism draw their own faces: five colours read from the wallpaper, the

@@ -1,6 +1,6 @@
 import QtQuick
 import common
-import common.widgets
+import "."
 
 // A modal card over a dimmed screen, on the family's own surface (Material's panel skin in each global style).
 // What it holds goes inside the card; a click outside is `dismissed`.

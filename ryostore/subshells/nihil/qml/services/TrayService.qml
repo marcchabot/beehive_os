@@ -1,9 +1,9 @@
 pragma Singleton
 
 import common
-import common.functions
+import "../common/functions"
 import services
-import services.deferred
+import "./deferred"
 import QtQuick
 import Quickshell
 import Quickshell.Io

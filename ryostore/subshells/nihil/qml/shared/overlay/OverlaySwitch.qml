@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import common.widgets
+import "../../common/widgets"
 
 // On or off: the family's own switch when it has one, Material's otherwise. `toggled` asks for the change; `checked`
 // follows the value it was given.

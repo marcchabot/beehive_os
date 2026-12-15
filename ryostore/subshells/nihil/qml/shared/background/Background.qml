@@ -3,9 +3,9 @@ pragma ComponentBehavior: Bound
 import nihil
 import services
 import common
-import common.widgets
-import common.widgets.shapes
-import common.functions as CF
+import "../../common/widgets"
+import "../../common/widgets/shapes"
+import "../../common/functions" as CF
 import QtQuick
 import QtQuick.Layouts
 import Qt5Compat.GraphicalEffects
@@ -14,9 +14,9 @@ import Quickshell
 import Quickshell.Io
 import Quickshell.Wayland
 
-import shared.livePins
-import shared.background.widgets
-import shared.background.desktopItems
+import "../livePins"
+import "./widgets"
+import "./desktopItems"
 import "../../common/functions/parallax.js" as ParallaxMath
 import "widgets/OrganicEdgeConfig.js" as OrganicEdgeConfig
 import "../../common/functions/ArrangeMath.js" as ArrangeMath

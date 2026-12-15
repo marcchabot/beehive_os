@@ -6,7 +6,7 @@ import Quickshell
 import nihil
 import services
 import common
-import common.widgets
+import "../../../common/widgets"
 
 // Every option a widget has (DesktopWidgetOptions, what Settings lists) as Material's quick controls: switches,
 // choices, sliders and words. Reads and writes the same values Settings does.

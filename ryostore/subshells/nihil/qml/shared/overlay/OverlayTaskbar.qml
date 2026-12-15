@@ -5,8 +5,8 @@ import Quickshell
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
+import "../../common/functions"
+import "../../common/widgets"
 
 // The bench's strip: the time, every tool in its group (open ones tinted, pinned ones marked), the two captures with
 // a live recording, and Arrange.

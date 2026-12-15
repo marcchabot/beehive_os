@@ -5,9 +5,9 @@ import QtQuick.Effects
 import Quickshell
 import Quickshell.Services.Mpris
 import common
-import common.widgets
-import common.functions
-import common.models
+import "../../common/widgets"
+import "../../common/functions"
+import "../../common/models"
 import services
 import "../.."
 

@@ -1,6 +1,6 @@
 import common
-import common.functions
-import common.widgets
+import "../../common/functions"
+import "../../common/widgets"
 import services
 import QtQuick
 import QtQuick.Controls

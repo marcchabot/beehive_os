@@ -6,11 +6,11 @@ import Qt5Compat.GraphicalEffects as GE
 import Quickshell
 import Quickshell.Services.Mpris
 import common
-import common.widgets
-import common.functions
-import common.models
+import "../../../common/widgets"
+import "../../../common/functions"
+import "../../../common/models"
 import services
-import shared.mediaControls.components
+import "../components"
 
 /**
  * CompactPlayer - Compact design with smaller artwork

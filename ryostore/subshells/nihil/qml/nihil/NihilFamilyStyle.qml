@@ -2,7 +2,7 @@ import QtQuick
 import Quickshell
 import nihil
 import common
-import nihil.style
+import "./style"
 
 // What NiHiL hands the base as its part `style`: its tokens for shared surfaces, and the room its bar takes.
 QtObject {

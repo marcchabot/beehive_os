@@ -1,7 +1,7 @@
 import QtQuick
 
 import common
-import common.widgets
+import "."
 
 Loader {
     id: root

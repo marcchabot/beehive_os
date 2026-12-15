@@ -7,8 +7,8 @@ import Qt5Compat.GraphicalEffects
 import nihil
 import services
 import common
-import common.widgets
-import shared.overlay
+import "../../../common/widgets"
+import ".."
 
 // The connection as a game feels it: the latency large over its trace (a lost reply spikes to the top), how steady
 // it is beneath, then what flows down and up. Latency is the time to open a TCP connection (no ping tools needed);

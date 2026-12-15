@@ -5,8 +5,8 @@ import QtQuick.Layouts
 import Quickshell
 import Quickshell.Io
 import common
-import common.widgets
-import common.functions
+import "../../common/widgets"
+import "../../common/functions"
 import services
 
 // On-screen keyboard for lock screen password entry.

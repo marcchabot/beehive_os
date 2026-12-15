@@ -1,8 +1,8 @@
 import services
 import common
-import common.widgets
-import common.functions
-import common.glyph
+import "../../common/widgets"
+import "../../common/functions"
+import "../../common/glyph"
 import QtQuick
 import QtQuick.Layouts
 import Qt5Compat.GraphicalEffects as GE

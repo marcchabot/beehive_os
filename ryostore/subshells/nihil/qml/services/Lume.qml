@@ -5,7 +5,7 @@ import QtQuick
 import Quickshell
 import nihil
 import common
-import common.functions
+import "../common/functions"
 
 // Lume: how iNiR keeps content readable over whatever is behind it. Three steps, each usable alone:
 //

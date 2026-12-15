@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import common
-import common.functions
-import common.widgets
+import "../../../common/functions"
+import "../../../common/widgets"
 
 // One empty / offline / error block for Material widgets: a tonal mark, what is true now, and the one thing to do.
 // Small keeps the mark and the title; the detail and the action come back when there is room.

@@ -3,7 +3,7 @@ pragma Singleton
 import QtQuick
 import Quickshell
 import common
-import common.functions
+import "../../common/functions"
 import services
 
 // Every colour, measure and material of NiHiL, all of it driven by `nihil.look`: neutral smoked glass over the blurred

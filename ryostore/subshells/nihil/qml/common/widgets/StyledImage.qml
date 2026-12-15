@@ -1,8 +1,8 @@
 import QtQuick
 import services
 import common
-import common.widgets
-import common.functions
+import "."
+import "../functions"
 
 Image {
     id: root

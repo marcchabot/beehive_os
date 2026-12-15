@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import nihil
 import common
-import common.functions
-import common.widgets
+import "../../../common/functions"
+import "../../../common/widgets"
 // An on/off option in a widget's quick controls: a row with its glyph, its name and a switch. The
 // whole row toggles. A choice between values is WidgetQuickChoices, never a lit capsule.
 Rectangle {

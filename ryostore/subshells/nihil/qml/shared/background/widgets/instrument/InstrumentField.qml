@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import common
-import common.widgets
+import "../../../../common/widgets"
 
 // A labelled reading: the caption above, the value in the numbers face below.
 ColumnLayout {

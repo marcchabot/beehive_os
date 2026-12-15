@@ -1,7 +1,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-import common.functions
+import "../functions"
 
 // One edge drop zone of the shell layout editor. Input serves the keyboard and
 // click placement flow; during a pointer drag the origin window owns the grab.

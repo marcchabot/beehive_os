@@ -1,8 +1,8 @@
 pragma ComponentBehavior: Bound
 
 import common
-import common.functions
-import shared.wallpaperSelector
+import "../../common/functions"
+import "../wallpaperSelector"
 import QtQuick
 
 Item {

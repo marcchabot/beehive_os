@@ -1,6 +1,6 @@
 import common
-import common.widgets
-import common.functions
+import "."
+import "../functions"
 import Qt5Compat.GraphicalEffects
 import QtQuick
 import QtQuick.Controls

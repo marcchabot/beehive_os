@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import Quickshell.Widgets
-import common.widgets
+import "../../common/widgets"
 import services
 import "../style"
 

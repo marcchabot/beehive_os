@@ -4,7 +4,7 @@ import QtQuick.Layouts
 import Quickshell
 import Quickshell.Io
 import common
-import common.functions
+import "../functions"
 Item {
     id: root
 

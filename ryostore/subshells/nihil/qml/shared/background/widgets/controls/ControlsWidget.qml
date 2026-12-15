@@ -6,9 +6,9 @@ import Quickshell
 import Quickshell.Bluetooth
 import services
 import common
-import common.functions
-import common.widgets
-import shared.background.widgets
+import "../../../../common/functions"
+import "../../../../common/widgets"
+import ".."
 
 // Controls on the desktop:
 //   - iRiS and Prism draw their own faces

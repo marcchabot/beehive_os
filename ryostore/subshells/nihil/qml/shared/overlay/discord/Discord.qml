@@ -6,9 +6,9 @@ import Quickshell.Services.Pipewire
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
-import shared.overlay
+import "../../../common/functions"
+import "../../../common/widgets"
+import ".."
 
 // A call beside the game: mic and sound at a click, and the call's own volume against the game's while Discord
 // (or a client of it) is talking.

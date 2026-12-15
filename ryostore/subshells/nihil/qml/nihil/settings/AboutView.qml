@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell.Io
 import services
-import common.functions
+import "../../common/functions"
 import "../style"
 import "NihilOptions.js" as Options
 

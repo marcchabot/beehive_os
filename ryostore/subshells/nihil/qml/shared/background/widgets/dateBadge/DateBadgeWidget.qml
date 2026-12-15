@@ -3,9 +3,9 @@ import QtQuick
 import QtQuick.Layouts
 import services
 import common
-import common.functions
-import common.widgets
-import shared.background.widgets
+import "../../../../common/functions"
+import "../../../../common/widgets"
+import ".."
 AbstractBackgroundWidget {
     id: root
     configEntryName: "dateBadge"

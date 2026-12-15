@@ -3,8 +3,8 @@ import Quickshell
 import Quickshell.Bluetooth
 import services
 import common
-import common.functions
-import common.widgets
+import "../../functions"
+import "../../widgets"
 
 QuickToggleModel {
     name: Translation.tr("Bluetooth")

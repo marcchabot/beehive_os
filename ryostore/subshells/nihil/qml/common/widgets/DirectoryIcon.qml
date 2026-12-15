@@ -2,7 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import common
-import common.functions
+import "../functions"
 
 // From https://github.com/caelestia-dots/shell with modifications.
 // License: GPLv3

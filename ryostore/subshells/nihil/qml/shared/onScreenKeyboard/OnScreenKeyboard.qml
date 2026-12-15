@@ -6,9 +6,9 @@ import Quickshell.Io
 import Quickshell.Wayland
 import nihil
 import common
-import common.widgets
+import "../../common/widgets"
 import services
-import services.deferred
+import "../../services/deferred"
 
 Scope { // Scope
     id: root

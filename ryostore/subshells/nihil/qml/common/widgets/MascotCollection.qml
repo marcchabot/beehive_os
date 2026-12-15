@@ -4,7 +4,7 @@ import QtQuick
 import QtQuick.Layouts
 import services
 import common
-import common.widgets
+import "."
 
 /**
  * Searchable home for every shipped Kira asset. This is intentionally a

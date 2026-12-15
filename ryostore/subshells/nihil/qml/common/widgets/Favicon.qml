@@ -1,7 +1,7 @@
 import common
-import common.widgets
+import "."
 import services
-import common.functions
+import "../functions"
 import Qt5Compat.GraphicalEffects
 import QtQuick
 import Quickshell.Io

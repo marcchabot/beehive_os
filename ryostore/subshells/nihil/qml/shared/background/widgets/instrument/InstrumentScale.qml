@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import common.functions
+import "../../../../common/functions"
 
 // Linear measurement scale. The caller supplies a bounded value and semantic
 // ink; open-ended counters must not manufacture a fraction to use this scale.

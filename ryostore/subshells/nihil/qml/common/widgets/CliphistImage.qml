@@ -1,8 +1,8 @@
 import common
-import common.widgets
+import "."
 import services
-import services.deferred
-import common.functions
+import "../../services/deferred"
+import "../functions"
 import Qt5Compat.GraphicalEffects
 import QtQuick
 import Quickshell

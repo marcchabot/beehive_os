@@ -1,5 +1,5 @@
 import QtQuick
-import common.glyph
+import "../../common/glyph"
 
 // The wallpaper at the head of a page. It has no frame: it comes apart toward the words, which stand on the sheet itself.
 Item {

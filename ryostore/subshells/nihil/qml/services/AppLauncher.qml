@@ -5,7 +5,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell
 import common
-import common.functions
+import "../common/functions"
 import services
 
 Singleton {

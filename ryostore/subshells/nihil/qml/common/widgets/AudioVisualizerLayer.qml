@@ -4,7 +4,7 @@ import QtQuick
 import Qt5Compat.GraphicalEffects as GE
 import common
 import services
-import services.deferred
+import "../../services/deferred"
 
 // Shared presentation layer for iNiR's internal Cava consumers.
 // CavaService owns audio acquisition; this item owns only rendering/response.

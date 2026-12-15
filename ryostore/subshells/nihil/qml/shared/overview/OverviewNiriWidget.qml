@@ -2,10 +2,10 @@ pragma ComponentBehavior: Bound
 import nihil
 import services
 import common
-import common.widgets
-import common.functions
-import shared.workspaceStrip
-import nihil.style
+import "../../common/widgets"
+import "../../common/functions"
+import "../workspaceStrip"
+import "../../nihil/style"
 import Qt5Compat.GraphicalEffects
 import QtQuick
 import QtQuick.Layouts

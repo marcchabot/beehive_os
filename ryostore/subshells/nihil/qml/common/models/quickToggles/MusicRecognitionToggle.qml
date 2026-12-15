@@ -2,10 +2,10 @@ import QtQuick
 import Quickshell
 import nihil
 import services
-import services.deferred
+import "../../../services/deferred"
 import common
-import common.functions
-import common.widgets
+import "../../functions"
+import "../../widgets"
 
 QuickToggleModel {
     toggled: SongRec.running

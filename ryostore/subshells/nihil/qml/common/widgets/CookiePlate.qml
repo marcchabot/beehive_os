@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import common.widgets.shapes
+import "./shapes"
 import "shapes/shapes/corner-rounding.js" as CornerRounding
 import "shapes/material-shapes.js" as MaterialShapes
 import "shapes/shapes/point.js" as Point

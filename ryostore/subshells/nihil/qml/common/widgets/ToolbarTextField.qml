@@ -5,7 +5,7 @@ import QtQuick.Controls as QQC
 import QtQuick.Layouts
 import QtQuick.Controls
 import common
-import common.widgets
+import "."
 
 TextField {
     cursorDelegate: TextCursor {}

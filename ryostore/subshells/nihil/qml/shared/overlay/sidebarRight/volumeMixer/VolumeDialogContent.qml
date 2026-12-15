@@ -1,7 +1,7 @@
 import nihil
 import services
 import common
-import common.widgets
+import "../../../../common/widgets"
 import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts

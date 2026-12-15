@@ -5,8 +5,8 @@ import QtQuick.Effects
 import Quickshell.Services.Mpris
 import nihil
 import common
-import common.glyph
-import common.widgets
+import "../../common/glyph"
+import "../../common/widgets"
 import services
 import "../style"
 

@@ -1,10 +1,10 @@
 pragma ComponentBehavior: Bound
 import nihil
 import services
-import services.deferred
+import "../../services/deferred"
 import common
-import common.functions
-import shared.lock
+import "../../common/functions"
+import "."
 import QtQuick
 import Quickshell
 import Quickshell.Io

@@ -4,9 +4,9 @@ import QtQuick
 import Qt5Compat.GraphicalEffects as GE
 import services
 import common
-import common.functions
-import common.widgets
-import nihil.style
+import "../../common/functions"
+import "../../common/widgets"
+import "../../nihil/style"
 
 // Compact landscape album-art entry at the head of the rail. The full square
 // artwork belongs to the flyout; the rail keeps one stable rhythm throughout.

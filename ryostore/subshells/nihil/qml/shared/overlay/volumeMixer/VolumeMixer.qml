@@ -6,9 +6,9 @@ import Quickshell.Services.Mpris
 import Quickshell.Services.Pipewire
 import services
 import common
-import common.widgets
-import common.functions
-import shared.overlay
+import "../../../common/widgets"
+import "../../../common/functions"
+import ".."
 
 // Sound without leaving the game: the device and its level, every app beneath with its own; the microphone the same
 // way; what plays now.

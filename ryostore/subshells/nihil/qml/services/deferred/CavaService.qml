@@ -7,7 +7,7 @@ import Quickshell
 import Quickshell.Io
 import Quickshell.Services.Pipewire
 import common
-import common.functions
+import "../../common/functions"
 import services
 
 // Single cava process shared across all visualizers (waveform/spectrum widgets,

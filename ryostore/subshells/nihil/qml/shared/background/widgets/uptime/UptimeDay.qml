@@ -5,8 +5,8 @@ import QtQuick.Layouts
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
+import "../../../../common/functions"
+import "../../../../common/widgets"
 
 // Material's Medium and Large uptime: the time on as the figure and the session laid on the day under it, from when
 // the machine woke to now. Large adds when it started, how much of today it has been on and which day of it this is.

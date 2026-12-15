@@ -1,7 +1,7 @@
 import QtQuick
 import Quickshell.Widgets
 import services
-import common.widgets
+import "../../common/widgets"
 import "../style"
 
 MouseArea {

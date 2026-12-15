@@ -6,9 +6,9 @@ import Quickshell
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
-import common.widgets.shapes
+import "../../../common/functions"
+import "../../../common/widgets"
+import "../../../common/widgets/shapes"
 AbstractWidget {
     id: root
 

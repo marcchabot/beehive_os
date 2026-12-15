@@ -5,8 +5,8 @@ import Quickshell
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
+import "../../common/functions"
+import "../../common/widgets"
 
 // One tool on the bench. A tool hands its face as `contentItem` (anchored to fill its holder); this gives it the rest:
 // the header (glyph, title, one live fact, its own action, pin, close), the pinned footer (background, clickable), the

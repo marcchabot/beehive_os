@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell
 import services
-import common.widgets
-import common.glyph
+import "../../common/widgets"
+import "../../common/glyph"
 
 // The picture a settings preview actually represents. Glyph previews borrow the window's
 // effective wallpaper texture, and crop it to their own frame without a separate renderer.

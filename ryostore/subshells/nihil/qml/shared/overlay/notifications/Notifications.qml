@@ -5,9 +5,9 @@ import Quickshell
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
-import shared.overlay
+import "../../../common/functions"
+import "../../../common/widgets"
+import ".."
 
 // What arrived while playing, newest first, each with its actions; quiet mode, read, and clear with a moment to undo.
 StyledOverlayWidget {

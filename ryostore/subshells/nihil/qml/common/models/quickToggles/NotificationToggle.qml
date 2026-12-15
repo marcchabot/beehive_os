@@ -3,8 +3,8 @@ import Quickshell
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
+import "../../functions"
+import "../../widgets"
 
 QuickToggleModel {
     name: Translation.tr("Notifications")

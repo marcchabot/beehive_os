@@ -8,7 +8,7 @@ import "GlyphArt.js" as Glyphs
 import Quickshell
 import services
 import common
-import common.functions
+import "../functions"
 
 Singleton {
     id: root

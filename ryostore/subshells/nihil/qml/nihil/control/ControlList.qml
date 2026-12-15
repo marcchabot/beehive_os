@@ -5,7 +5,7 @@ import Quickshell
 import Quickshell.Bluetooth
 import services
 import common
-import common.models.quickToggles
+import "../../common/models/quickToggles"
 import "../style"
 
 // What a control leads to: the Wi-Fi networks, the Bluetooth devices, the sound outputs and inputs, the cable or the

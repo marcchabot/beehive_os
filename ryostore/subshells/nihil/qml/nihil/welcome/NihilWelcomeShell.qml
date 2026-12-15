@@ -3,8 +3,8 @@ import QtQuick
 import QtQuick.Layouts
 import services
 import common
-import common.glyph
-import nihil.welcome
+import "../../common/glyph"
+import "."
 import "../style"
 
 // The wizard in NiHiL: a pane of its glass, the bar standing at the left with a place for each step, light words, and the

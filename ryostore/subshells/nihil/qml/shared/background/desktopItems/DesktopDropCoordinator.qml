@@ -6,7 +6,7 @@ import Quickshell.Io
 import nihil
 import services
 import common
-import common.functions
+import "../../../common/functions"
 
 Item {
     id: root

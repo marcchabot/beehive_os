@@ -5,7 +5,7 @@ import Quickshell
 import Quickshell.Widgets
 import nihil
 import common
-import common.widgets
+import "../../common/widgets"
 import services
 
 // One live snip: the window's rectangle streamed, its controls over the top edge while the pointer is on it. Drag moves

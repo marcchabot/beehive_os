@@ -7,8 +7,8 @@ import Quickshell.Widgets
 import org.kde.kirigami as Kirigami
 import services
 import common
-import common.functions
-import common.widgets
+import "../../common/functions"
+import "../../common/widgets"
 
 Item {
     id: root

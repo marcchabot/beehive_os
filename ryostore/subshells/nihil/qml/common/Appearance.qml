@@ -4,8 +4,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell
 import Quickshell.Io
-import common.functions
-import common.models
+import "./functions"
+import "./models"
 import services
 import "glyph/GlyphArt.js" as Glyphs
 

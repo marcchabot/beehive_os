@@ -1,9 +1,9 @@
 import QtQuick
 import services
 import common
-import common.functions
-import common.widgets
-import shared.overlay
+import "../../../common/functions"
+import "../../../common/widgets"
+import ".."
 
 // The crosshair on a pad while the bench is open, its code beneath; pinned, only the crosshair stays, at the middle
 // of the screen and at its own opacity.

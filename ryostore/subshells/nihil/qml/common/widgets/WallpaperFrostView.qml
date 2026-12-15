@@ -1,7 +1,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-import common.widgets
+import "."
 
 // A window-sized frost texture positioned behind a plate. The plate still owns its tint and clipping.
 Item {

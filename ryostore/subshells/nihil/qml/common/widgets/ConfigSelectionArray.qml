@@ -4,8 +4,8 @@ import QtQuick
 import QtQuick.Layouts
 import services
 import common
-import common.widgets
-import common.functions
+import "."
+import "../functions"
 
 Flow {
     id: root

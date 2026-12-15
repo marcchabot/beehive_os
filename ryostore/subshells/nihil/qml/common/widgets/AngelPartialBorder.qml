@@ -1,6 +1,6 @@
 import QtQuick
 import common
-import common.functions
+import "../functions"
 
 // Angel partial border — elegant half-borders with gradient fade to transparent.
 // Creates an asymmetric frame: top-left corner flowing right + down.

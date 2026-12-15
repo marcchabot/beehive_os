@@ -6,7 +6,7 @@ import Quickshell
 import Quickshell.Io
 import nihil
 import common
-import common.functions
+import "../common/functions"
 import services
 
 /**

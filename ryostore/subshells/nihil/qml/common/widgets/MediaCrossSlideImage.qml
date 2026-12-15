@@ -3,9 +3,9 @@ import QtQuick
 import QtQuick.Effects
 import Qt5Compat.GraphicalEffects as GE
 import common
-import common.widgets
-import common.functions
-import common.glyph
+import "."
+import "../functions"
+import "../glyph"
 
 Rectangle {
     id: root

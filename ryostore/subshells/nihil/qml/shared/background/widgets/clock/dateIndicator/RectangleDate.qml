@@ -1,7 +1,7 @@
 
 import services
 import common
-import common.widgets
+import "../../../../../common/widgets"
 import QtQuick
 
 Rectangle {

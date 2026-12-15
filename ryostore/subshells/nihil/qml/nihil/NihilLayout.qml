@@ -1,7 +1,7 @@
 import QtQuick
 import Quickshell
 import common
-import nihil.style
+import "./style"
 import services
 
 // NiHiL's persistent surface for ShellLayoutController: the bar, on any edge.

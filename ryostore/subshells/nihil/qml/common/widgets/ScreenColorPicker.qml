@@ -7,7 +7,7 @@ import Quickshell.Widgets
 import nihil
 import services
 import common
-import common.functions
+import "../functions"
 
 // One colour taken from the screen. Every screen is captured (grim) and shown still, a loupe follows the pointer and
 // a click reads that pixel straight from the capture. Ours because hyprpicker needs ext-image-copy-capture, which

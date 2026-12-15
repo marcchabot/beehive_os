@@ -5,9 +5,9 @@ import Quickshell
 import Quickshell.Io
 import nihil
 import common
-import common.widgets
-import common.functions
-import shared.overlay
+import "../../../common/widgets"
+import "../../../common/functions"
+import ".."
 import services
 
 // Capture: the two recordings lead (a region, the whole screen), or the running one with its time and Stop; then the

@@ -2,8 +2,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Window
 import common
-import common.functions
-import common.widgets
+import "../functions"
+import "."
 
 Rectangle {
     id: root

@@ -7,9 +7,9 @@ import Quickshell.Widgets
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
-import shared.workspaceStrip
+import "../../common/functions"
+import "../../common/widgets"
+import "../workspaceStrip"
 
 Item {
     id: root

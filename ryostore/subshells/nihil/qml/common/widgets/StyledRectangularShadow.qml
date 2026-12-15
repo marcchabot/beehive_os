@@ -4,7 +4,7 @@ import QtQuick
 import QtQuick.Effects
 import Qt5Compat.GraphicalEffects as GE
 import common
-import common.functions
+import "../functions"
 
 // Dual-mode shadow: material blur shadow OR angel escalonado (offset golden platform).
 // When angel is active, renders as a warm golden offset rectangle behind the target,

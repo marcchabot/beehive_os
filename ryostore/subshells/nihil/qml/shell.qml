@@ -7,13 +7,13 @@
 //@ pragma Env QSG_RENDER_LOOP=threaded
 
 import common
-import common.widgets
+import "./common/widgets"
 
 import QtQuick
 import Quickshell
 import Quickshell.Io
 import services
-import services.deferred
+import "./services/deferred"
 
 ShellRoot {
     id: root

@@ -6,8 +6,8 @@ import Quickshell.Widgets
 import nihil
 import services
 import common
-import common.widgets
-import shared.background.widgets
+import "../../../common/widgets"
+import "../widgets"
 
 // The gallery a family arranges the desktop with: each widget as its own picture on a card, as many to a row as fit, by
 // aisle, found by name. Pulled onto the card a widget is pulled onto the desktop's lines (DesktopArrange) and lands

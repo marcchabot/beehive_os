@@ -5,9 +5,9 @@ import QtQuick.Layouts
 import QtQuick.Effects
 import services
 import common
-import common.functions
-import common.widgets
-import shared.background.widgets
+import "../../../../common/functions"
+import "../../../../common/widgets"
+import ".."
 import "JapaneseTypographyPresets.js" as JapanesePresets
 
 AbstractBackgroundWidget {

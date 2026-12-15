@@ -1,9 +1,9 @@
 pragma ComponentBehavior: Bound
 import common
-import common.widgets
+import "../../common/widgets"
 import services
 import nihil
-import common.functions
+import "../../common/functions"
 import QtQuick
 import QtQuick.Layouts
 import Quickshell

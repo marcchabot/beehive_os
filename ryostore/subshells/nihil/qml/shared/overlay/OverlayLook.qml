@@ -4,7 +4,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell
 import common
-import common.functions
+import "../../common/functions"
 
 // The bench's tokens: the active family's own when it hands a style over (FamilyStyle.p), Material's layers otherwise.
 Singleton {

@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell.Io
 import services
-import services.deferred
+import "../../services/deferred"
 import common
 import "../style"
 

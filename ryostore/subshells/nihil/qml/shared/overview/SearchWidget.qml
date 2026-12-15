@@ -1,10 +1,10 @@
 import nihil
 import services
-import services.deferred
+import "../../services/deferred"
 import common
-import common.widgets
-import common.functions
-import nihil.style
+import "../../common/widgets"
+import "../../common/functions"
+import "../../nihil/style"
 import Qt5Compat.GraphicalEffects
 import QtQuick
 import QtQuick.Controls

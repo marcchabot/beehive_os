@@ -3,13 +3,13 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Effects
 import QtMultimedia
-import common.widgets
+import "../../common/widgets"
 import nihil
 import services
 import common
-import common.functions
-import common.glyph
-import shared.lock
+import "../../common/functions"
+import "../../common/glyph"
+import "../../shared/lock"
 import "../style"
 
 // The lock: the time at the heart of a ring of sixty ticks. At rest the ring tells the minute; each key typed lights more

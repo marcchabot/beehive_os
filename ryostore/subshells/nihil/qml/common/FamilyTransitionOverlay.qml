@@ -4,8 +4,8 @@ import Quickshell
 import Quickshell.Wayland
 import nihil
 import common
-import common.functions
-import common.widgets
+import "./functions"
+import "./widgets"
 import services
 // Elegant family transition overlay
 //

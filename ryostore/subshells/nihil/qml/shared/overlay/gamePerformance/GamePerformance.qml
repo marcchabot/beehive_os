@@ -6,8 +6,8 @@ import Qt5Compat.GraphicalEffects
 import nihil
 import services
 import common
-import common.widgets
-import shared.overlay
+import "../../../common/widgets"
+import ".."
 
 // The game as it runs: frames per second over the shape of its frame times (a stutter is a spike you can see), the
 // four loads beneath; opened up, every sensor, each core and the session MangoHud reports.

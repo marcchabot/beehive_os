@@ -1,7 +1,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-import common.functions
+import "../functions"
 
 // Live dimension readout shown while a shell-edit resize gesture is active.
 // Washi chip with a lit filament and tabular numbers, fed by family tokens.

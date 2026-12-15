@@ -4,8 +4,8 @@ import Quickshell
 import nihil
 import services
 import common
-import common.widgets
-import shared.overlay
+import "../../../common/widgets"
+import ".."
 
 // The time over a fullscreen game, read in a glance. Digital: the hours large, AM/PM and the seconds stacked at their
 // side, the date beneath; analog: a quiet dial whose seconds hand ticks in the accent. Resized in shape from any edge

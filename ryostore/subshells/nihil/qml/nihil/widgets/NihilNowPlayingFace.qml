@@ -6,9 +6,9 @@ import Quickshell.Services.Mpris
 import Quickshell.Widgets
 import services
 import common
-import common.glyph
+import "../../common/glyph"
 import "../style"
-import shared.mediaControls.components
+import "../../shared/mediaControls/components"
 
 // What plays, as NiHiL's Media page shows it: the cover on a glow of its own colours, the title, a timeline the hand
 // sets, the keys, and on Large shuffle, repeat and every player there is. With nothing playing it shows the song that

@@ -1,7 +1,7 @@
 pragma ComponentBehavior: Bound
 import QtQuick
 import common
-import common.functions
+import "../functions"
 
 /**
  * A glyph drawn as an eclipse is lit: a burning rim, pale, the family's accent, then dark; its far side comes apart in points.

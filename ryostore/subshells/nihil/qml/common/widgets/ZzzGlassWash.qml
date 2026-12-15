@@ -5,7 +5,7 @@ import QtQuick.Effects
 import Qt5Compat.GraphicalEffects as GE
 import Quickshell
 import common
-import common.functions
+import "../functions"
 import services
 
 // Shared ZZZ wallpaper-glass wash. It carries only the blurred wallpaper hue

@@ -4,7 +4,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import common
-import common.functions
+import "../functions"
 
 // Material Settings' design: Android 16 Settings (M3 Expressive) made ours. A page is sections; a section is a
 // sub-header in the accent over a segmented list where every setting is its own tile, 2 px apart, and only a run's

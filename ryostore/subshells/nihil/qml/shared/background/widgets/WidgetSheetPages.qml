@@ -5,7 +5,7 @@ import QtQuick.Layouts
 import nihil
 import services
 import common
-import common.widgets
+import "../../../common/widgets"
 
 // A widget's sheet of controls, for the family's edit desk to hold: its own controls, Settings' options for it, its
 // look, and where it sits.

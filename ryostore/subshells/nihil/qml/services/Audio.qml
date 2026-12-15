@@ -6,7 +6,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import Quickshell.Services.Pipewire
-import services.deferred
+import "./deferred"
 
 /**
  * A nice wrapper for default Pipewire audio sink and source.

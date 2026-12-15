@@ -7,11 +7,11 @@ import Quickshell.Io
 import Quickshell.Wayland
 import nihil
 import services
-import services.deferred
+import "../../services/deferred"
 import common
-import common.functions
-import common.widgets
-import nihil.style
+import "../../common/functions"
+import "../../common/widgets"
+import "../../nihil/style"
 
 // Edge-hover workspace navigator with window thumbnails and a now-playing
 // media flyout.

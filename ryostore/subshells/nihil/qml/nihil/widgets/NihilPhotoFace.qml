@@ -1,7 +1,7 @@
 import QtQuick
 import Quickshell.Widgets
 import services
-import common.functions
+import "../../common/functions"
 import "../style"
 
 // A picture of your own, the whole face. The widget keeps its media and draws it in this clip; the face adds the key to the

@@ -1,18 +1,18 @@
 pragma ComponentBehavior: Bound
 
-import shared.lock
-import shared.mascot
-import shared.regionSelector
-import shared.overlay
+import "../shared/lock"
+import "../shared/mascot"
+import "../shared/regionSelector"
+import "../shared/overlay"
 
 import QtQuick
 import Quickshell
 import nihil
 import common
 import services
-import services.deferred
-import nihil.polkit
-import nihil.dock
+import "../services/deferred"
+import "./polkit"
+import "./dock"
 
 // What NiHiL loads after the first frame: the dock, Polkit, the lock and the shared tools it wears as they are. The bar and
 // its pages live on the sheet (stage/).

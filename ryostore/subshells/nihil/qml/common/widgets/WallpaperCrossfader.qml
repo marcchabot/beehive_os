@@ -4,7 +4,7 @@ import QtQuick
 import QtQuick.Effects
 
 import common
-import common.functions
+import "../functions"
 import services
 import "../functions/WallpaperTransitions.js" as TransitionPolicy
 

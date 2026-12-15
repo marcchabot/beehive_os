@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Effects
 import common
-import common.functions
-import common.widgets
+import "../../common/functions"
+import "../../common/widgets"
 
 // What a tool and the strip stand on: Material's panel skin in each global style, the family's body surface otherwise.
 // `fillOpacity` is how much of it shows (a pinned tool's background), its shadow fading with it. A glass style

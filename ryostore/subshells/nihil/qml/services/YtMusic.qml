@@ -8,8 +8,8 @@ import Quickshell.Io
 import Quickshell.Services.Mpris
 import nihil
 import common
-import common.functions
-import services.deferred
+import "../common/functions"
+import "./deferred"
 
 Singleton {
     id: root

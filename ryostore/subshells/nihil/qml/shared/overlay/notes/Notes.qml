@@ -1,7 +1,7 @@
 import QtQuick
 import services
 import common
-import shared.overlay
+import ".."
 
 StyledOverlayWidget {
     id: root

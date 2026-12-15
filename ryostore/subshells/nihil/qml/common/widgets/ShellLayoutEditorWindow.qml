@@ -6,7 +6,7 @@ import Quickshell.Wayland
 import nihil
 import services
 import common
-import common.functions
+import "../functions"
 
 // Persistent shell editing owns a dedicated layer-shell surface. Do not embed
 // this HUD in Background.qml or bind it to widgetEditMode: widgets and edge

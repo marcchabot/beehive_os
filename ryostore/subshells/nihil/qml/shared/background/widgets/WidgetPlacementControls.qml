@@ -5,7 +5,7 @@ import QtQuick.Layouts
 import nihil
 import services
 import common
-import common.widgets
+import "../../../common/widgets"
 // Where a widget sits and what can be done to it: anchor, free or automatic placement, scale and
 // opacity, then lock, front, reset and remove. The same page answers "More actions" and a right click,
 // so nothing here opens a popup window over the desktop layer.

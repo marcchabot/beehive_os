@@ -5,8 +5,8 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import common
-import common.functions
-import services.deferred
+import "../common/functions"
+import "./deferred"
 
 // The community hub (github.com/snowarch/inir-hub) as every family's Hub page sees it.
 // `inir hub` (inir-cli) owns the catalogue, downloads, checksums and installs; this service runs it,

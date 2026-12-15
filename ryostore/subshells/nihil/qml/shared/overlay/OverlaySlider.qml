@@ -4,7 +4,7 @@ import QtQuick
 import QtQuick.Layouts
 import nihil
 import common
-import common.widgets
+import "../../common/widgets"
 
 // A value from 0 to 1 in the family's own slider (its scrubber part), Material's otherwise.
 // `moved` fires while dragging, `committed` once on release.

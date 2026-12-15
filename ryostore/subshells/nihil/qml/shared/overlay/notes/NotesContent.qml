@@ -6,8 +6,8 @@ import Quickshell.Io
 import nihil
 import services
 import common
-import common.widgets
-import shared.overlay
+import "../../../common/widgets"
+import ".."
 
 // A scratch note kept on disk. A line that starts with "- " gets a copy button: a shopping list for a build, codes,
 // whatever has to be pasted into the game one by one.

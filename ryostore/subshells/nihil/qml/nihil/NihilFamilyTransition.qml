@@ -1,5 +1,5 @@
 import QtQuick
-import nihil.style
+import "./style"
 
 // NiHiL's part `familyTransition`: what the family switch overlay (FamilyTransitionOverlay.qml) shows on the way in.
 // A pane of glass rises over the veiled wallpaper; its mark lights, the name and the line under it follow in turn, and

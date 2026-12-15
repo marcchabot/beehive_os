@@ -6,9 +6,9 @@ import Quickshell.Io
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
-import shared.overlay
+import "../../../common/functions"
+import "../../../common/widgets"
+import ".."
 
 // MangoHud's frame cap, read from and written to its own config: the cap in large (type it, step it, scroll it),
 // the usual caps and the display's own rate one click away. MangoHud picks the file up by itself.

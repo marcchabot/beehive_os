@@ -6,9 +6,9 @@ import Quickshell.Widgets
 import nihil
 import services
 import common
-import common.functions
-import common.widgets
-import nihil.style
+import "../../common/functions"
+import "../../common/widgets"
+import "../../nihil/style"
 
 Item {
     id: root
