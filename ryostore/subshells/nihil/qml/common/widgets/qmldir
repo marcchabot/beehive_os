@@ -59,7 +59,7 @@ MaterialShape 1.0 MaterialShape.qml
 MaterialShapeWrappedMaterialSymbol 1.0 MaterialShapeWrappedMaterialSymbol.qml
 MaterialSymbol 1.0 MaterialSymbol.qml
 MaterialTextField 1.0 MaterialTextField.qml
-MediaArtwork 1.0 MediaArtwork.qml
+singleton MediaArtwork 1.0 MediaArtwork.qml
 MediaArtworkResolver 1.0 MediaArtworkResolver.qml
 MediaCrossSlideImage 1.0 MediaCrossSlideImage.qml
 MenuButton 1.0 MenuButton.qml
@@ -77,7 +77,7 @@ NotificationStatusButton 1.0 NotificationStatusButton.qml
 OptionalMaterialSymbol 1.0 OptionalMaterialSymbol.qml
 OrganicAudioBlob 1.0 OrganicAudioBlob.qml
 OrganicAudioMotion 1.0 OrganicAudioMotion.qml
-OrganicIdleClock 1.0 OrganicIdleClock.qml
+singleton OrganicIdleClock 1.0 OrganicIdleClock.qml
 OrganicScreenEdge 1.0 OrganicScreenEdge.qml
 PagePlaceholder 1.0 PagePlaceholder.qml
 PaletteFade 1.0 PaletteFade.qml
@@ -101,9 +101,9 @@ SecondaryTabButton 1.0 SecondaryTabButton.qml
 SelectionGroupButton 1.0 SelectionGroupButton.qml
 SettingDefault 1.0 SettingDefault.qml
 SettingResetMark 1.0 SettingResetMark.qml
-SettingsMaterialPreset 1.0 SettingsMaterialPreset.qml
+singleton SettingsMaterialPreset 1.0 SettingsMaterialPreset.qml
 SettingsNativeDialogGuard 1.0 SettingsNativeDialogGuard.qml
-SettingsSearchRegistry 1.0 SettingsSearchRegistry.qml
+singleton SettingsSearchRegistry 1.0 SettingsSearchRegistry.qml
 SheetButton 1.0 SheetButton.qml
 SheetField 1.0 SheetField.qml
 ShellDesaturationEffect 1.0 ShellDesaturationEffect.qml
@@ -140,7 +140,7 @@ TextCursor 1.0 TextCursor.qml
 TextInputContextMenu 1.0 TextInputContextMenu.qml
 ThumbnailImage 1.0 ThumbnailImage.qml
 ToastNotification 1.0 ToastNotification.qml
-ToolTipWarmth 1.0 ToolTipWarmth.qml
+singleton ToolTipWarmth 1.0 ToolTipWarmth.qml
 Toolbar 1.0 Toolbar.qml
 ToolbarButton 1.0 ToolbarButton.qml
 ToolbarTabBar 1.0 ToolbarTabBar.qml
@@ -152,7 +152,7 @@ WallpaperContourMaterial 1.0 WallpaperContourMaterial.qml
 WallpaperCrossfader 1.0 WallpaperCrossfader.qml
 WallpaperFrostSource 1.0 WallpaperFrostSource.qml
 WallpaperFrostView 1.0 WallpaperFrostView.qml
-WallpaperMaterialPool 1.0 WallpaperMaterialPool.qml
+singleton WallpaperMaterialPool 1.0 WallpaperMaterialPool.qml
 WallpaperMaterialSource 1.0 WallpaperMaterialSource.qml
 WallpaperMediaHandoff 1.0 WallpaperMediaHandoff.qml
 WallpaperVideoReplica 1.0 WallpaperVideoReplica.qml

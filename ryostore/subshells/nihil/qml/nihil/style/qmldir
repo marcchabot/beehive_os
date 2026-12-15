@@ -34,4 +34,4 @@ NTile 1.0 NTile.qml
 NWallpaperPreview 1.0 NWallpaperPreview.qml
 NWash 1.0 NWash.qml
 NihilShared 1.0 NihilShared.qml
-NihilStyle 1.0 NihilStyle.qml
+singleton NihilStyle 1.0 NihilStyle.qml

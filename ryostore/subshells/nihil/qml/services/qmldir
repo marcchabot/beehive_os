@@ -1,44 +1,44 @@
 module services
-AppLauncher 1.0 AppLauncher.qml
-AppSearch 1.0 AppSearch.qml
-Audio 1.0 Audio.qml
-AwwwBackend 1.0 AwwwBackend.qml
-Battery 1.0 Battery.qml
-BluetoothStatus 1.0 BluetoothStatus.qml
-Brightness 1.0 Brightness.qml
-CalendarSync 1.0 CalendarSync.qml
-CompositorConfig 1.0 CompositorConfig.qml
+singleton AppLauncher 1.0 AppLauncher.qml
+singleton AppSearch 1.0 AppSearch.qml
+singleton Audio 1.0 Audio.qml
+singleton AwwwBackend 1.0 AwwwBackend.qml
+singleton Battery 1.0 Battery.qml
+singleton BluetoothStatus 1.0 BluetoothStatus.qml
+singleton Brightness 1.0 Brightness.qml
+singleton CalendarSync 1.0 CalendarSync.qml
+singleton CompositorConfig 1.0 CompositorConfig.qml
 CompositorHyprland 1.0 CompositorHyprland.qml
 CompositorRules 1.0 CompositorRules.qml
-CompositorService 1.0 CompositorService.qml
-CustomWidgets 1.0 CustomWidgets.qml
-DateTime 1.0 DateTime.qml
-Events 1.0 Events.qml
-GameMode 1.0 GameMode.qml
-Hub 1.0 Hub.qml
-LiveActivities 1.0 LiveActivities.qml
-Lume 1.0 Lume.qml
-MaterialThemeLoader 1.0 MaterialThemeLoader.qml
-MinimizedWindows 1.0 MinimizedWindows.qml
-MprisController 1.0 MprisController.qml
-Network 1.0 Network.qml
-NiriService 1.0 NiriService.qml
-Notifications 1.0 Notifications.qml
-Plugins 1.0 Plugins.qml
-PolkitService 1.0 PolkitService.qml
+singleton CompositorService 1.0 CompositorService.qml
+singleton CustomWidgets 1.0 CustomWidgets.qml
+singleton DateTime 1.0 DateTime.qml
+singleton Events 1.0 Events.qml
+singleton GameMode 1.0 GameMode.qml
+singleton Hub 1.0 Hub.qml
+singleton LiveActivities 1.0 LiveActivities.qml
+singleton Lume 1.0 Lume.qml
+singleton MaterialThemeLoader 1.0 MaterialThemeLoader.qml
+singleton MinimizedWindows 1.0 MinimizedWindows.qml
+singleton MprisController 1.0 MprisController.qml
+singleton Network 1.0 Network.qml
+singleton NiriService 1.0 NiriService.qml
+singleton Notifications 1.0 Notifications.qml
+singleton Plugins 1.0 Plugins.qml
+singleton PolkitService 1.0 PolkitService.qml
 PolkitServiceImpl 1.0 PolkitServiceImpl.qml
-RecorderStatus 1.0 RecorderStatus.qml
-ResourceUsage 1.0 ResourceUsage.qml
-ShellLayoutController 1.0 ShellLayoutController.qml
-ShellUpdates 1.0 ShellUpdates.qml
-SystemInfo 1.0 SystemInfo.qml
-ThemeService 1.0 ThemeService.qml
-Translation 1.0 Translation.qml
-TrayService 1.0 TrayService.qml
-Undo 1.0 Undo.qml
-WallpaperListener 1.0 WallpaperListener.qml
-WallpaperLuma 1.0 WallpaperLuma.qml
-Wallpapers 1.0 Wallpapers.qml
-Weather 1.0 Weather.qml
-WebWallpaper 1.0 WebWallpaper.qml
-YtMusic 1.0 YtMusic.qml
+singleton RecorderStatus 1.0 RecorderStatus.qml
+singleton ResourceUsage 1.0 ResourceUsage.qml
+singleton ShellLayoutController 1.0 ShellLayoutController.qml
+singleton ShellUpdates 1.0 ShellUpdates.qml
+singleton SystemInfo 1.0 SystemInfo.qml
+singleton ThemeService 1.0 ThemeService.qml
+singleton Translation 1.0 Translation.qml
+singleton TrayService 1.0 TrayService.qml
+singleton Undo 1.0 Undo.qml
+singleton WallpaperListener 1.0 WallpaperListener.qml
+singleton WallpaperLuma 1.0 WallpaperLuma.qml
+singleton Wallpapers 1.0 Wallpapers.qml
+singleton Weather 1.0 Weather.qml
+singleton WebWallpaper 1.0 WebWallpaper.qml
+singleton YtMusic 1.0 YtMusic.qml

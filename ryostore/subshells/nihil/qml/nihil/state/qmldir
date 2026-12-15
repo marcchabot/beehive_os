@@ -1,2 +1,2 @@
 module nihil.state
-NihilState 1.0 NihilState.qml
+singleton NihilState 1.0 NihilState.qml

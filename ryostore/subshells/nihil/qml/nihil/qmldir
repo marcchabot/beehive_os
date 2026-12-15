@@ -1,5 +1,5 @@
 module nihil
-GlobalStates 1.0 GlobalStates.qml
+singleton GlobalStates 1.0 GlobalStates.qml
 NihilConfigSchema 1.0 NihilConfigSchema.qml
 NihilFamilyStyle 1.0 NihilFamilyStyle.qml
 NihilFamilyTransition 1.0 NihilFamilyTransition.qml

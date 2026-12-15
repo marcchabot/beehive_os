@@ -1,5 +1,5 @@
 module common.glyph
-Glyph 1.0 Glyph.qml
+singleton Glyph 1.0 Glyph.qml
 GlyphArt 1.0 GlyphArt.qml
 GlyphAtlas 1.0 GlyphAtlas.qml
 GlyphBreeze 1.0 GlyphBreeze.qml

@@ -3,8 +3,8 @@ Overlay 1.0 Overlay.qml
 OverlayButton 1.0 OverlayButton.qml
 OverlayCaptureTile 1.0 OverlayCaptureTile.qml
 OverlayContent 1.0 OverlayContent.qml
-OverlayContext 1.0 OverlayContext.qml
-OverlayLook 1.0 OverlayLook.qml
+singleton OverlayContext 1.0 OverlayContext.qml
+singleton OverlayLook 1.0 OverlayLook.qml
 OverlayPlate 1.0 OverlayPlate.qml
 OverlaySegments 1.0 OverlaySegments.qml
 OverlaySlider 1.0 OverlaySlider.qml

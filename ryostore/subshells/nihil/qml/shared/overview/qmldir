@@ -6,7 +6,7 @@ OrbitPocket 1.0 OrbitPocket.qml
 OrbitShelf 1.0 OrbitShelf.qml
 OrbitStudio 1.0 OrbitStudio.qml
 OrbitStudioWorkspace 1.0 OrbitStudioWorkspace.qml
-OrbitTuning 1.0 OrbitTuning.qml
+singleton OrbitTuning 1.0 OrbitTuning.qml
 Overview 1.0 Overview.qml
 OverviewAllAppsGrid 1.0 OverviewAllAppsGrid.qml
 OverviewDashboard 1.0 OverviewDashboard.qml

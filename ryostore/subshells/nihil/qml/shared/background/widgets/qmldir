@@ -1,10 +1,10 @@
 module shared.background.widgets
 AbstractBackgroundWidget 1.0 AbstractBackgroundWidget.qml
-DesktopWidgetDesign 1.0 DesktopWidgetDesign.qml
-DesktopWidgetLook 1.0 DesktopWidgetLook.qml
-DesktopWidgetOptions 1.0 DesktopWidgetOptions.qml
-DesktopWidgetRegistry 1.0 DesktopWidgetRegistry.qml
-DesktopWidgetShapes 1.0 DesktopWidgetShapes.qml
+singleton DesktopWidgetDesign 1.0 DesktopWidgetDesign.qml
+singleton DesktopWidgetLook 1.0 DesktopWidgetLook.qml
+singleton DesktopWidgetOptions 1.0 DesktopWidgetOptions.qml
+singleton DesktopWidgetRegistry 1.0 DesktopWidgetRegistry.qml
+singleton DesktopWidgetShapes 1.0 DesktopWidgetShapes.qml
 DesktopWidgetSlot 1.0 DesktopWidgetSlot.qml
 OrganicEdgeWidget 1.0 OrganicEdgeWidget.qml
 WidgetBlank 1.0 WidgetBlank.qml

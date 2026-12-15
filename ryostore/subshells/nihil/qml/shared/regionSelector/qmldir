@@ -3,7 +3,7 @@ AnnotationEditor 1.0 AnnotationEditor.qml
 CircleSelectionDetails 1.0 CircleSelectionDetails.qml
 OptionsToolbar 1.0 OptionsToolbar.qml
 RectCornersSelectionDetails 1.0 RectCornersSelectionDetails.qml
-RegionFunctions 1.0 RegionFunctions.qml
+singleton RegionFunctions 1.0 RegionFunctions.qml
 RegionSelection 1.0 RegionSelection.qml
 RegionSelector 1.0 RegionSelector.qml
 RegionSelectorRouter 1.0 RegionSelectorRouter.qml
