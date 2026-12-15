@@ -46,7 +46,7 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "e0efe150185037e531fdeda0e7bc5cc77b30287890f905e78bb9c6b7ccca6ee3",
+      "sha256": "0f0efe805e4c51c7487adf72491a079279b75da3eb9f63615992287c7fbc7487",
       "size": 2257,
       "source": "item.toml"
     },
@@ -2862,8 +2862,8 @@
       "destination": "qml/nihil/ShellNihilPanelsImpl.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "675fce3007d077937ad3fdd342bd444aa557bfcf5515191a7d7e1bbfce387524",
-      "size": 4904,
+      "sha256": "280af7d86d8e27e40f76dbc6b83e72b27663536889c7a1b24b763fc402aa3e98",
+      "size": 5208,
       "source": "qml/nihil/ShellNihilPanelsImpl.qml"
     },
     {
@@ -9297,7 +9297,7 @@
       ]
     },
     "desktop": {
-      "bytes": 10409098,
+      "bytes": 10409402,
       "files": [
         "data/presets/nihil-default.json",
         "preview.webp",
@@ -9638,5 +9638,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.5.28"
+  "version": "0.5.29"
 }

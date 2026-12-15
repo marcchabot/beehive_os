@@ -29,8 +29,12 @@ Item {
     component FamilyPartLoader: LazyLoader {
         required property string part
         property bool when: true
-        readonly property string url: part.length > 0 ? Plugins.part(Plugins.settingsFamily, part) : ""
-        readonly property bool wanted: when && url.length > 0 && !url.startsWith("null")
+        // Prefer the engine's part map; fall back to the bundle's own files so the
+        // parts mount even when plugin.json did not reach the module root.
+        readonly property url engineUrl: part.length > 0 ? Plugins.part(Plugins.active, part) : ""
+        readonly property url localUrl: Qt.resolvedUrl(part)
+        readonly property string url: engineUrl.length > 0 ? engineUrl : (part.length > 0 ? String(localUrl) : "")
+        readonly property bool wanted: when && url.length > 0
         source: wanted ? url : ""
         active: wanted
     }
