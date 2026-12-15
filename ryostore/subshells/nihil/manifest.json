@@ -46,8 +46,8 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "aa7bfe98ab079295dafc6d8d57a0a1a8dc209db35e25e9ffc0d7c3d7bfb40fb6",
-      "size": 2237,
+      "sha256": "35e135c9d0cca2f9043a2f7107c5e06828d50d1be9d9bb527602895cf916fd88",
+      "size": 2241,
       "source": "item.toml"
     },
     {
@@ -2971,6 +2971,14 @@
       "source": "qml/nihil/bar/NihilBar.qml"
     },
     {
+      "destination": "qml/nihil/bar/NihilBarHost.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "a7efe8a7b0812f890f6f473844d0e0f22619e405325a95ca4aca485f4b5cd93a",
+      "size": 1152,
+      "source": "qml/nihil/bar/NihilBarHost.qml"
+    },
+    {
       "destination": "qml/nihil/bar/NihilTrayMenu.qml",
       "install": true,
       "mode": "0644",
@@ -2982,8 +2990,8 @@
       "destination": "qml/nihil/bar/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "8f74535217d7987d99e3722269b30d850149b27df8097fa63589663104150164",
-      "size": 62,
+      "sha256": "feecddaf1aefd49cde20db4ac6a09270fbbb244231526029f5ff8727fbb258ea",
+      "size": 96,
       "source": "qml/nihil/bar/qmldir"
     },
     {
@@ -8454,7 +8462,7 @@
   "id": "nihil",
   "parts": {
     "bar": {
-      "bytes": 6148127,
+      "bytes": 6149317,
       "files": [
         "qml/GlobalStates.qml",
         "qml/common/AiProviderPresets.qml",
@@ -8630,6 +8638,7 @@
         "qml/nihil/assets/fonts/Geist.ttf",
         "qml/nihil/bar/BarParts.js",
         "qml/nihil/bar/NihilBar.qml",
+        "qml/nihil/bar/NihilBarHost.qml",
         "qml/nihil/bar/NihilTrayMenu.qml",
         "qml/nihil/state/NihilProfiles.js",
         "qml/nihil/state/NihilState.qml",
@@ -8946,7 +8955,7 @@
       ]
     },
     "core": {
-      "bytes": 34608,
+      "bytes": 34646,
       "files": [
         "LICENSE",
         "NOTICE",
@@ -9072,7 +9081,7 @@
       ]
     },
     "desktop": {
-      "bytes": 10402720,
+      "bytes": 10403910,
       "files": [
         "data/presets/nihil-default.json",
         "preview.webp",
@@ -9429,6 +9438,7 @@
         "qml/nihil/background/NihilDesktopMenu.qml",
         "qml/nihil/bar/BarParts.js",
         "qml/nihil/bar/NihilBar.qml",
+        "qml/nihil/bar/NihilBarHost.qml",
         "qml/nihil/bar/NihilTrayMenu.qml",
         "qml/nihil/clipboard/ClipPreview.qml",
         "qml/nihil/clipboard/ClipRow.qml",
@@ -10014,7 +10024,7 @@
   },
   "schema": 1,
   "shell": {
-    "barEntry": "qml/nihil/bar/NihilBar.qml",
+    "barEntry": "qml/nihil/bar/NihilBarHost.qml",
     "entry": "qml/nihil/ShellNihilPanelsImpl.qml",
     "env": {},
     "frameHost": "primary",
@@ -10042,5 +10052,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.5.11"
+  "version": "0.5.12"
 }
