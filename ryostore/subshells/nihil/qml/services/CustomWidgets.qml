@@ -321,7 +321,7 @@ import services              // Audio, Battery, DateTime, Network, Weather, Reso
 import common        // Config, Appearance, Directories, GlobalStates
 import "../common/functions" // ColorUtils, StringUtils, DateUtils, FileUtils
 import "../common/widgets"   // 130+ components (StyledText, MaterialSymbol, RippleButton, CircularProgress, Graph, CavaVisualizer...)
-import "../modules/shared/background/widgets" // AbstractBackgroundWidget base class
+import "../shared/background/widgets" // AbstractBackgroundWidget base class
 
 AbstractBackgroundWidget {
     id: root

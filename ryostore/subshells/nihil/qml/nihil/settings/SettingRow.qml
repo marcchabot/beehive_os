@@ -5,7 +5,7 @@ import Quickshell
 import services
 import common
 import "../style"
-import "../../modules/shared/background/widgets"
+import "../../shared/background/widgets"
 
 // One option: its name on the left and the control its kind asks for on the right. While it differs from how NiHiL came,
 // a key brings the original value back.

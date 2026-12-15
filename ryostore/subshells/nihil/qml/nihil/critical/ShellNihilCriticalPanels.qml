@@ -5,7 +5,7 @@ import Quickshell
 import Quickshell.Io
 import nihil
 import common
-import "../../modules/shared/background"
+import "../../shared/background"
 import "../stage" as NihilStageModule
 import "../overview" as NihilOverviewModule
 import "../state"

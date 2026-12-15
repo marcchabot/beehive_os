@@ -9,7 +9,7 @@ import services
 import common
 import "../../common/functions"
 import "../../common/glyph"
-import "../../modules/shared/lock"
+import "../../shared/lock"
 import "../style"
 
 // The lock: the time at the heart of a ring of sixty ticks. At rest the ring tells the minute; each key typed lights more

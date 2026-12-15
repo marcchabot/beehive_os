@@ -1,7 +1,7 @@
 #:schema ../../schema/item.schema.json
 id = "nihil"
 name = "niHIL"
-version = "0.5.25"
+version = "0.5.26"
 summary = "niHIL: glass panes subshell — port de la famille NiHiL de iNiR"
 description = """Port adapté pour Ryoku de la famille NiHiL du shell iNiR (snowarch).
 Barre flottante en verre sur n'importe quel bord, dashboard à pages, lock screen
@@ -22,13 +22,14 @@ screenshots = []
 qmlModules = ["org.kde.kirigami", "org.kde.layershell", "polkit", "dock"]
 
 [shell]
-barInclude = ["qml/common/functions", "qml/modules/shared/lock", "qml/modules/shared/background", "qml/plugin.json"]
+barInclude = ["qml/common/functions", "qml/shared/lock", "qml/shared/background", "qml/plugin.json"]
 entry = "qml/nihil/ShellNihilPanelsImpl.qml"
 barEntry = "qml/nihil/stage/StageScreen.qml"
 standaloneBar = true
 frameHost = "primary"
 owns = ["notifications", "osd"]
-modules = ["nihil", "common", "services", "modules/shared", "dock", "polkit"]
+modules = ["nihil", "common", "services", "shared", "dock", "polkit"]
+shared = ["qml/shared/**"]
 
 [shell.settings]
 ipc = "nihil-settings"

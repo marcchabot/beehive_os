@@ -4,7 +4,7 @@ import QtQuick
 import services
 import "../../common/functions"
 import "../../common/widgets"
-import "../../modules/shared/background/widgets/visualizer"
+import "../../shared/background/widgets/visualizer"
 import "../style"
 
 // The spectrum on NiHiL's glass, drawn as the visualizer's options set it, in the face's accent (or the album's colours).

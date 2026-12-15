@@ -4,7 +4,7 @@ import QtQuick
 import common
 import "../../common/functions"
 import services
-import "../../modules/shared/background/widgets"
+import "../../shared/background/widgets"
 import "../style"
 
 // Shared controls, guides and unfaced artwork follow NiHiL, not the active Material preset.

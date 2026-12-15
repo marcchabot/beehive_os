@@ -552,7 +552,7 @@ Singleton {
     property var loginEditor: null
     function editLogin(): void {
         if (!loginEditor) {
-            const component = Qt.createComponent(Qt.resolvedUrl("../modules/shared/lock/LoginEditor.qml"))
+            const component = Qt.createComponent(Qt.resolvedUrl("../shared/lock/LoginEditor.qml"))
             if (component.status !== Component.Ready) {
                 console.warn("[Login editor]", component.errorString())
                 return

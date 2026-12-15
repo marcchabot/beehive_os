@@ -9,7 +9,7 @@ import common
 import "../../common/widgets" as Shared
 import nihil
 import "../style"
-import "../../modules/shared/background/widgets"
+import "../../shared/background/widgets"
 import nihil
 import "NihilOptions.js" as Options
 import "../state/NihilProfiles.js" as Profiles

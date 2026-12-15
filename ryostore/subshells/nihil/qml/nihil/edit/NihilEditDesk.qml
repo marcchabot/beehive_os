@@ -6,8 +6,8 @@ import Quickshell.Wayland
 import nihil
 import services
 import common
-import "../../modules/shared/background/edit"
-import "../../modules/shared/background/widgets"
+import "../../shared/background/edit"
+import "../../shared/background/widgets"
 import "../style"
 
 Scope {

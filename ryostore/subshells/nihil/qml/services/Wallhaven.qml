@@ -81,7 +81,7 @@ QtObject {
     function openBrowser(id = "wallhaven", query = "", monitor = "", destination = ""): void {
         if (!(Config.options?.wallhaven?.enable ?? true)) return
         if (!browser) {
-            const component = Qt.createComponent(Qt.resolvedUrl("../modules/shared/wallpaperSelector/OnlineWallpapers.qml"))
+            const component = Qt.createComponent(Qt.resolvedUrl("../shared/wallpaperSelector/OnlineWallpapers.qml"))
             if (component.status !== Component.Ready) {
                 console.warn("[Wallhaven]", component.errorString())
                 return

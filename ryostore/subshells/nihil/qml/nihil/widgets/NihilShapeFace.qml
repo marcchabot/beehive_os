@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import "../../common/widgets"
-import "../../modules/shared/background/widgets"
+import "../../shared/background/widgets"
 import "../style"
 
 // A shape cut out of NiHiL's glass: the plate takes the silhouette and its rim catches the light. Inset and duotone set
