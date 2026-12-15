@@ -6260,7 +6260,7 @@
    "description": "Port adapté pour Ryoku de la famille NiHiL du shell iNiR (snowarch).\nBarre flottante en verre sur n'importe quel bord, dashboard à pages, lock screen\npropre, OSD, notifications, dock et widgets desktop — le look « panes of glass\nin front of your wallpaper ».",
    "id": "nihil",
    "manifest": "manifest.json",
-   "manifestSha256": "dee1f44da99f451820fe954126420a1ac9f8e46a0ee4f8c935e6025fd90f1a47",
+   "manifestSha256": "f9087e868e359db12d18ed883aeed912338b633608af400a256866f5a296c477",
    "metadata": {
     "standaloneBar": true
    },
@@ -6269,13 +6269,13 @@
    "origin": "upstream",
    "parts": {
     "bar": {
-     "bytes": 5978404,
-     "files": 605,
+     "bytes": 6099392,
+     "files": 601,
      "name": "niHIL"
     },
     "desktop": {
-     "bytes": 10176566,
-     "files": 1047,
+     "bytes": 10350407,
+     "files": 1049,
      "name": "niHIL"
     }
    },
@@ -6283,7 +6283,9 @@
    "preview": "preview.webp",
    "requiresQmlModules": [
     "org.kde.kirigami",
-    "org.kde.layershell"
+    "org.kde.layershell",
+    "polkit",
+    "dock"
    ],
    "screenshots": [],
    "summary": "niHIL: glass panes subshell — port de la famille NiHiL de iNiR",
@@ -6297,7 +6299,7 @@
     "lock"
    ],
    "upstream": "https://github.com/snowarch/iNiR",
-   "version": "0.5.5"
+   "version": "0.5.6"
   },
   {
    "accent": "#c75a2b",

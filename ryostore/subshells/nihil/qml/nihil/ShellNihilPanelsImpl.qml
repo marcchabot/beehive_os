@@ -1,23 +1,27 @@
 pragma ComponentBehavior: Bound
 
-import "../shared/lock"
-import "../shared/mascot"
-import "../shared/regionSelector"
-import "../shared/overlay"
+import shared.lock
+import shared.mascot
+import shared.regionSelector
+import shared.overlay
 
 import QtQuick
 import Quickshell
 import nihil
 import common
 import services
-import "../services/deferred"
-import "./polkit"
-import "./dock"
+import services.deferred
+import polkit
+import dock
 
 // What NiHiL loads after the first frame: the dock, Polkit, the lock and the shared tools it wears as they are. The bar and
 // its pages live on the sheet (stage/).
 Item {
     id: root
+
+    // Frame Host passes { modelData: screen } even to container roots (qslog: "Cannot assign to non-existent modelData").
+    required property var modelData
+    readonly property var screen: modelData
 
     component DeferredPanelLoader: LazyLoader {
         required property string identifier
@@ -60,11 +64,11 @@ Item {
     DeferredPanelLoader { identifier: "nLock"; component: Lock {} }
 
     // The welcome at startup is the plugin.json part `greeting`: the base builds it first, before these.
-    OnDemandPanelLoader { identifier: "iiCheatsheet"; open: GlobalStates.cheatsheetOpen; source: Plugins.baseUrl("shared/cheatsheet/Cheatsheet.qml") }
-    OnDemandPanelLoader { identifier: "iiOnScreenKeyboard"; open: GlobalStates.oskOpen; source: Plugins.baseUrl("shared/onScreenKeyboard/OnScreenKeyboard.qml") }
-    OnDemandPanelLoader { identifier: "iiOverlay"; open: OverlayContext.wanted ?? (GlobalStates.overlayOpen || OverlayContext.hasPinnedWidgets || OverlayContext.nativeDialogOpen); source: Plugins.baseUrl("shared/overlay/Overlay.qml") }
+    OnDemandPanelLoader { identifier: "iiCheatsheet"; open: GlobalStates.cheatsheetOpen; source: Plugins.baseUrl("modules/shared/cheatsheet/Cheatsheet.qml") }
+    OnDemandPanelLoader { identifier: "iiOnScreenKeyboard"; open: GlobalStates.oskOpen; source: Plugins.baseUrl("modules/shared/onScreenKeyboard/OnScreenKeyboard.qml") }
+    OnDemandPanelLoader { identifier: "iiOverlay"; open: OverlayContext.wanted ?? (GlobalStates.overlayOpen || OverlayContext.hasPinnedWidgets || OverlayContext.nativeDialogOpen); source: Plugins.baseUrl("modules/shared/overlay/Overlay.qml") }
     DeferredPanelLoader { identifier: "iiRegionSelector"; component: RegionSelector {} }
-    OnDemandPanelLoader { identifier: "iiRecordingOsd"; open: RecorderStatus.isRecording; closeGraceMs: 250; source: Plugins.baseUrl("shared/recordingOsd/RecordingOsd.qml") }
-    OnDemandPanelLoader { identifier: "iiShellUpdate"; open: ShellUpdates.overlayOpen; closeGraceMs: 250; source: Plugins.baseUrl("shared/shellUpdate/ShellUpdateOverlay.qml") }
+    OnDemandPanelLoader { identifier: "iiRecordingOsd"; open: RecorderStatus.isRecording; closeGraceMs: 250; source: Plugins.baseUrl("modules/shared/recordingOsd/RecordingOsd.qml") }
+    OnDemandPanelLoader { identifier: "iiShellUpdate"; open: ShellUpdates.overlayOpen; closeGraceMs: 250; source: Plugins.baseUrl("modules/shared/shellUpdate/ShellUpdateOverlay.qml") }
     DeferredPanelLoader { identifier: "iiMascotCompanion"; extraCondition: (Config.options?.mascot?.enable ?? false) && (Config.options?.mascot?.companion?.enable ?? true); component: MascotCompanion {} }
 }

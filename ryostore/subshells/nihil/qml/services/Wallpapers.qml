@@ -3,7 +3,6 @@ pragma Singleton
 import QtQuick
 import Quickshell
 import Quickshell.Io
-import "../common"
 
 Singleton {
     id: root
@@ -20,6 +19,11 @@ Singleton {
     readonly property string effectiveWallpaperUrl: root.stillUrlFor(root.effectiveWallpaperPath)
     readonly property bool glyphs: false
     readonly property bool batteryPauseActive: false
+
+    // Lume asks for the iNiR preview pipeline; the shim hands back the live wallpaper URL instead.
+    function internalPreviewFor(monitorName = "", path = ""): string {
+        return root.stillUrlFor(String(path || root.desktopWallpaperPath(String(monitorName ?? ""))))
+    }
 
     function stillUrlFor(path: string): string {
         // Identity for images; videos have no still frame in the shim.

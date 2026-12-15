@@ -9,8 +9,8 @@ import Quickshell.Widgets
 import nihil
 import common
 import services
-import "../style"
-import "../state"
+import ../style
+import ../state
 import "BarParts.js" as Parts
 
 // The bar: a strip of glass along one edge in three zones (start, centre, end). Each part (NiHiL's key, the
@@ -20,10 +20,9 @@ import "BarParts.js" as Parts
 Item {
     id: bar
 
-    // Ryoku's bar host hands the screen in as `modelData`; iNiR passed `output`/`screen`.
     required property var modelData
-    readonly property var screen: modelData
     readonly property string output: String(modelData?.name ?? "")
+    readonly property var screen: modelData
 
     readonly property var panel: Config.options?.nihil?.panel
     readonly property bool vertical: NihilStyle.barVertical

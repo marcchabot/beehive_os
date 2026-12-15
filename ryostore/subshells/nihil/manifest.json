@@ -46,8 +46,8 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "d8b746cb46a13c5fd8542f3cdfb11b652f64256ffe77d4909dc7a26d532e3892",
-      "size": 2200,
+      "sha256": "ff490598e8bffe2569b25cca666acc6fbb5541367350fcf493ba2497d6b97465",
+      "size": 2218,
       "source": "item.toml"
     },
     {
@@ -2830,8 +2830,8 @@
       "destination": "qml/nihil/ShellNihilPanelsImpl.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "dfc4d3a66957edd2914411f7ab539bc4747abba6acd5cc3b07540e5633184fe5",
-      "size": 3782,
+      "sha256": "4e55daaf89d31396cc876eb646c5de6f77ff810f77dd25c8d68b7b0a879cffe3",
+      "size": 3993,
       "source": "qml/nihil/ShellNihilPanelsImpl.qml"
     },
     {
@@ -2891,6 +2891,22 @@
       "source": "qml/nihil/apps/qmldir"
     },
     {
+      "destination": "qml/nihil/assets/fonts/Geist.ttf",
+      "install": true,
+      "mode": "0644",
+      "sha256": "73894e0448cae90a92b6c2f8732b7bb9acb7b94c418bff559dad4a18e1de9659",
+      "size": 169056,
+      "source": "qml/nihil/assets/fonts/Geist.ttf"
+    },
+    {
+      "destination": "qml/nihil/assets/fonts/OFL-Geist.txt",
+      "install": true,
+      "mode": "0644",
+      "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f",
+      "size": 4387,
+      "source": "qml/nihil/assets/fonts/OFL-Geist.txt"
+    },
+    {
       "destination": "qml/nihil/background/NihilDesktopMenu.qml",
       "install": true,
       "mode": "0644",
@@ -2918,8 +2934,8 @@
       "destination": "qml/nihil/bar/NihilBar.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "499734464057159698aedbd24c2e7d033ad200de23c87e859e8d4a60f952dbf4",
-      "size": 37866,
+      "sha256": "1fc6c4fcb39406ae6ff78ad3dec774330eea0f001cd12bfca06c444296e6802c",
+      "size": 37771,
       "source": "qml/nihil/bar/NihilBar.qml"
     },
     {
@@ -4646,8 +4662,8 @@
       "destination": "qml/services/DateTime.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "c7206b9c046c4d239de2195740f34b6da76005f3aa691499c02b0440f71649e0",
-      "size": 2692,
+      "sha256": "10be4b43c091fdf47dc55bcfe82d2c0501d3d1549c13ad53d0f73de552eedd9a",
+      "size": 2695,
       "source": "qml/services/DateTime.qml"
     },
     {
@@ -5182,8 +5198,8 @@
       "destination": "qml/services/Wallpapers.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "994ff86f28ea6c024844ee4385761659f00e16ea9ec719520da95e3100f28b77",
-      "size": 2977,
+      "sha256": "4376a057baceac836289a1cfbc0ab5fba685b0213d76d6a5a9ed946ef3a5fc1b",
+      "size": 3238,
       "source": "qml/services/Wallpapers.qml"
     },
     {
@@ -8382,7 +8398,7 @@
   "id": "nihil",
   "parts": {
     "bar": {
-      "bytes": 5978404,
+      "bytes": 6099392,
       "files": [
         "qml/GlobalStates.qml",
         "qml/common/AiProviderPresets.qml",
@@ -8554,18 +8570,14 @@
         "qml/common/widgets/shapes/shapes/rounded-polygon.js",
         "qml/common/widgets/shapes/shapes/utils.js",
         "qml/nihil/GlobalStates.qml",
-        "qml/nihil/NihilConfigSchema.qml",
+        "qml/nihil/assets/fonts/Geist.ttf",
         "qml/nihil/bar/BarParts.js",
         "qml/nihil/bar/NihilBar.qml",
         "qml/nihil/bar/NihilTrayMenu.qml",
-        "qml/nihil/state/NihilProfiles.js",
-        "qml/nihil/state/NihilState.qml",
         "qml/nihil/style/Glyphs.js",
-        "qml/nihil/style/NAppIcon.qml",
         "qml/nihil/style/NFold.qml",
         "qml/nihil/style/NGlass.qml",
         "qml/nihil/style/NIcon.qml",
-        "qml/nihil/style/NLogo.qml",
         "qml/nihil/style/NPopup.qml",
         "qml/nihil/style/NText.qml",
         "qml/nihil/style/NihilStyle.qml",
@@ -8873,7 +8885,7 @@
       ]
     },
     "core": {
-      "bytes": 34385,
+      "bytes": 34403,
       "files": [
         "LICENSE",
         "NOTICE",
@@ -8997,7 +9009,7 @@
       ]
     },
     "desktop": {
-      "bytes": 10176566,
+      "bytes": 10350407,
       "files": [
         "data/presets/nihil-default.json",
         "preview.webp",
@@ -9346,6 +9358,8 @@
         "qml/nihil/apps/NihilApps.qml",
         "qml/nihil/apps/NihilLauncher.qml",
         "qml/nihil/apps/NihilSearchResults.qml",
+        "qml/nihil/assets/fonts/Geist.ttf",
+        "qml/nihil/assets/fonts/OFL-Geist.txt",
         "qml/nihil/background/NihilDesktopMenu.qml",
         "qml/nihil/bar/BarParts.js",
         "qml/nihil/bar/NihilBar.qml",
@@ -9958,5 +9972,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.5.5"
+  "version": "0.5.6"
 }
