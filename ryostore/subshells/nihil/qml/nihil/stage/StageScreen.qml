@@ -166,7 +166,13 @@ Scope {
                 ", barOpen=" + (GlobalStates.barOpen ?? true) + ")",
                 "fullscreen=" + stage.fullscreen, "onStage=" + NihilState.onStage,
                 "vis=" + stage.visibility, "widgetEdit=" + GlobalStates.widgetEditMode,
-                "outputs=" + stage.outputs.length, "inclOut=" + (stage.outputs.length === 0 || stage.outputs.includes(stage.output)))
+                "outputs=" + stage.outputs.length, "inclOut=" + (stage.outputs.length === 0 || stage.outputs.includes(stage.output)),
+                "cfgReady=" + Config.ready, "panels=" + JSON.stringify(Config.options?.enabledPanels))
+        }
+        Item {
+            property bool dbg2: Config.ready
+            onDbg2Changed: console.warn("[stage-dbg]", "cfgChanged ->", dbg2,
+                "nBar=" + stage.panelOn("nBar"), "panels=" + JSON.stringify(Config.options?.enabledPanels))
         }
         readonly property real barSpace: NihilStyle.barSpace * barShown.value
 
