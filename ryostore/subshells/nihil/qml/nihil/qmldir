@@ -1,2 +1,27 @@
 module nihil
 singleton GlobalStates 1.0 GlobalStates.qml
+apps 1.0 apps/qmldir
+background 1.0 background/qmldir
+bar 1.0 bar/qmldir
+clipboard 1.0 clipboard/qmldir
+control 1.0 control/qmldir
+critical 1.0 critical/qmldir
+dashboard 1.0 dashboard/qmldir
+dock 1.0 dock/qmldir
+edit 1.0 edit/qmldir
+focus 1.0 focus/qmldir
+lock 1.0 lock/qmldir
+media 1.0 media/qmldir
+notifications 1.0 notifications/qmldir
+osd 1.0 osd/qmldir
+overview 1.0 overview/qmldir
+polkit 1.0 polkit/qmldir
+power 1.0 power/qmldir
+settings 1.0 settings/qmldir
+stage 1.0 stage/qmldir
+state 1.0 state/qmldir
+style 1.0 style/qmldir
+today 1.0 today/qmldir
+wallpapers 1.0 wallpapers/qmldir
+welcome 1.0 welcome/qmldir
+widgets 1.0 widgets/qmldir

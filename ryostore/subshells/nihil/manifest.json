@@ -46,7 +46,7 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "f5abf98d310f61d156debac0047393ca2b82ab87fb9a3bedb842a1b84f9a82b6",
+      "sha256": "fb3a81e84b29f1bd20c135d7911ef9275600a6cd3b1f28c85f92e12ee4e69e81",
       "size": 2200,
       "source": "item.toml"
     },
@@ -590,8 +590,8 @@
       "destination": "qml/common/models/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "ff913d66d0e2fccc73f9c1aea4fdaac4b78745c8ff9e95870acbbffbba9cd4f3",
-      "size": 21,
+      "sha256": "db9a9452ae2cdcf8ccbf49cdb9743b0eb875179a933f8aa106a67cbeb468e6f1",
+      "size": 58,
       "source": "qml/common/models/qmldir"
     },
     {
@@ -766,8 +766,8 @@
       "destination": "qml/common/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "01d80ef186d0103c0d6253b720f9258c8a7b5034f30bfa1ab5bb4b0f4246068e",
-      "size": 130,
+      "sha256": "26d61323edd0c0b06be55a2517780a3067acbace2bcf37c525444a139b793db9",
+      "size": 236,
       "source": "qml/common/qmldir"
     },
     {
@@ -2270,8 +2270,8 @@
       "destination": "qml/common/widgets/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "0d9602bc80eba543e928614bf1ed5529724abcc24539a2610efbe78d5351699f",
-      "size": 7716,
+      "sha256": "939fa738f61fb386c4bbfb519d38681601fe35af115fb9b57fa1d76e54b5186a",
+      "size": 7741,
       "source": "qml/common/widgets/qmldir"
     },
     {
@@ -2337,6 +2337,14 @@
       "sha256": "93938fe29c05714a72e07c2317f3656957b3e35cbefc04737173e4a58aba575b",
       "size": 26522,
       "source": "qml/common/widgets/shapes/material-shapes.js"
+    },
+    {
+      "destination": "qml/common/widgets/shapes/qmldir",
+      "install": true,
+      "mode": "0644",
+      "sha256": "728787b99e92001d46289e29fca9c2dc69d3a280128271accd06f09c7ccf1fdb",
+      "size": 101,
+      "source": "qml/common/widgets/shapes/qmldir"
     },
     {
       "destination": "qml/common/widgets/shapes/shapes/corner-rounding.js",
@@ -2998,8 +3006,8 @@
       "destination": "qml/nihil/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "ba5d335714d82361a3fcef2a8f1ddd3e00094edd4e2c5a598b71e9b654583d46",
-      "size": 57,
+      "sha256": "a859050e728c448a9703562d19c0b32b5801e3afd7180dfa8cbeba7fa6da4aaf",
+      "size": 700,
       "source": "qml/nihil/qmldir"
     },
     {
@@ -4678,8 +4686,8 @@
       "destination": "qml/services/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "6af1ab90c7144b13489beccfe3ab705c41ddf1eb62c7c44203015564e8ce1242",
-      "size": 1864,
+      "sha256": "586bfe085cf032ea26d13eb01e5f77a532d6bcd61eb9ba85a4d19d44285bbc74",
+      "size": 1920,
       "source": "qml/services/qmldir"
     },
     {
@@ -4814,8 +4822,8 @@
       "destination": "qml/shared/background/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "b35357d0deac1b0b114e1e3aee1f002d82a8128f6d263d3f47f4f8eb15ee7498",
-      "size": 123,
+      "sha256": "0b7118b5d5ed41c29fb08b75913c4396008dd9a45e74dcd7dcf59729927bd177",
+      "size": 208,
       "source": "qml/shared/background/qmldir"
     },
     {
@@ -5286,8 +5294,8 @@
       "destination": "qml/shared/background/widgets/clock/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "90f99f597ed635281789a03e8c442510ebba5903159d58ad551997aab005d6f5",
-      "size": 357,
+      "sha256": "b9424b8f494ca7d94aadf343903663812eb8c995ba296354e34540ccffa7ba0b",
+      "size": 431,
       "source": "qml/shared/background/widgets/clock/qmldir"
     },
     {
@@ -5726,8 +5734,8 @@
       "destination": "qml/shared/background/widgets/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "e583378311253884eacb663847dcbcde2c04809f4474349dbde0a110b8f0c5ae",
-      "size": 1571,
+      "sha256": "a1080562dbd0d363a0995ffa7618ff24d5a47e2ad216f19f1d84fc7439f6d888",
+      "size": 2449,
       "source": "qml/shared/background/widgets/qmldir"
     },
     {
@@ -6542,8 +6550,8 @@
       "destination": "qml/shared/mediaControls/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "3b7e23a02ebba3450c6d6f14936bdb06fb74d3675e2ff0f7f6fd28fd6e9a274b",
-      "size": 136,
+      "sha256": "77a789e25b35651d6211f84aeb651a659626b3bff00a290ffd2d085b7370f098",
+      "size": 196,
       "source": "qml/shared/mediaControls/qmldir"
     },
     {
@@ -6854,8 +6862,8 @@
       "destination": "qml/shared/overlay/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "6d3091b1a94d49ba115d4ef460d16aa452d39f61d2f9c852e3353b33d0aa28ad",
-      "size": 554,
+      "sha256": "af6ab5a0fd8653c8a611db16f9ba416fdbfc55a9d874ad6c7cb8226bf0e99222",
+      "size": 957,
       "source": "qml/shared/overlay/qmldir"
     },
     {
@@ -7102,8 +7110,8 @@
       "destination": "qml/shared/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "505ac13000fc035abff7c4f60f6401ba660b64ba17d8dc024d80a49d0ce530fe",
-      "size": 14,
+      "sha256": "90364390c677e5bf67a0ed3a17d8a4e9ad8da8d491a7b3606c43559fdf761c86",
+      "size": 852,
       "source": "qml/shared/qmldir"
     },
     {
@@ -7526,7 +7534,7 @@
   "id": "nihil",
   "parts": {
     "bar": {
-      "bytes": 4827363,
+      "bytes": 4830669,
       "files": [
         "qml/common/Appearance.qml",
         "qml/common/Config.qml",
@@ -7940,7 +7948,7 @@
       ]
     },
     "core": {
-      "bytes": 33588,
+      "bytes": 36894,
       "files": [
         "LICENSE",
         "NOTICE",
@@ -7953,6 +7961,7 @@
         "qml/common/models/quickToggles/qmldir",
         "qml/common/qmldir",
         "qml/common/widgets/qmldir",
+        "qml/common/widgets/shapes/qmldir",
         "qml/nihil/apps/qmldir",
         "qml/nihil/background/qmldir",
         "qml/nihil/bar/qmldir",
@@ -8059,7 +8068,7 @@
       ]
     },
     "desktop": {
-      "bytes": 9018886,
+      "bytes": 9022192,
       "files": [
         "data/presets/nihil-default.json",
         "preview.webp",
@@ -8918,5 +8927,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.2.0"
+  "version": "0.3.0"
 }

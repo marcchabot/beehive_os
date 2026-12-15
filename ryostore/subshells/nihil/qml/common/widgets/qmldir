@@ -183,3 +183,4 @@ SurfaceBlurRegion 1.0 SurfaceBlurRegion.qml
 SurfaceBlurRegions 1.0 SurfaceBlurRegions.qml
 CornerBlurRegion 1.0 CornerBlurRegion.qml
 WallpaperContourMaterial 1.0 WallpaperContourMaterial.qml
+shapes 1.0 shapes/qmldir

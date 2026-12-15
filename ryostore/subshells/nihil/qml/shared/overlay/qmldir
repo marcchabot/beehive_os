@@ -12,3 +12,16 @@ OverlayButton 1.0 OverlayButton.qml
 OverlaySlider 1.0 OverlaySlider.qml
 OverlayCaptureTile 1.0 OverlayCaptureTile.qml
 OverlaySwitch 1.0 OverlaySwitch.qml
+clock 1.0 clock/qmldir
+crosshair 1.0 crosshair/qmldir
+discord 1.0 discord/qmldir
+floatingImage 1.0 floatingImage/qmldir
+fpsLimiter 1.0 fpsLimiter/qmldir
+gamePerformance 1.0 gamePerformance/qmldir
+network 1.0 network/qmldir
+notes 1.0 notes/qmldir
+notifications 1.0 notifications/qmldir
+recorder 1.0 recorder/qmldir
+resources 1.0 resources/qmldir
+timer 1.0 timer/qmldir
+volumeMixer 1.0 volumeMixer/qmldir

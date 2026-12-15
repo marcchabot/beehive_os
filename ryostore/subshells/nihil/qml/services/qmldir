@@ -42,3 +42,5 @@ singleton Wallpapers 1.0 Wallpapers.qml
 singleton Weather 1.0 Weather.qml
 singleton WebWallpaper 1.0 WebWallpaper.qml
 singleton YtMusic 1.0 YtMusic.qml
+deferred 1.0 deferred/qmldir
+network 1.0 network/qmldir

@@ -9,3 +9,5 @@ HourMarks 1.0 HourMarks.qml
 MinuteHand 1.0 MinuteHand.qml
 SecondHand 1.0 SecondHand.qml
 TimeColumn 1.0 TimeColumn.qml
+dateIndicator 1.0 dateIndicator/qmldir
+minuteMarks 1.0 minuteMarks/qmldir

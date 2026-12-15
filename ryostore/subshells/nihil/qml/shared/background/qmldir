@@ -2,3 +2,6 @@ module shared.background
 Backdrop 1.0 Backdrop.qml
 Background 1.0 Background.qml
 WebWallpaperHost 1.0 WebWallpaperHost.qml
+desktopItems 1.0 desktopItems/qmldir
+edit 1.0 edit/qmldir
+widgets 1.0 widgets/qmldir

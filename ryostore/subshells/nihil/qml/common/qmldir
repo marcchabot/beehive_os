@@ -2,3 +2,7 @@ module common
 singleton Config 1.0 Config.qml
 singleton NihilConfigSchema 1.0 NihilConfigSchema.qml
 singleton Icons 1.0 Icons.qml
+functions 1.0 functions/qmldir
+glyph 1.0 glyph/qmldir
+models 1.0 models/qmldir
+widgets 1.0 widgets/qmldir

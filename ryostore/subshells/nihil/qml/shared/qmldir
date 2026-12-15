@@ -1,1 +1,25 @@
 module shared
+background 1.0 background/qmldir
+bootGreeting 1.0 bootGreeting/qmldir
+cheatsheet 1.0 cheatsheet/qmldir
+clipboard 1.0 clipboard/qmldir
+closeConfirm 1.0 closeConfirm/qmldir
+japaneseLookup 1.0 japaneseLookup/qmldir
+livePins 1.0 livePins/qmldir
+lock 1.0 lock/qmldir
+mascot 1.0 mascot/qmldir
+mediaControls 1.0 mediaControls/qmldir
+onScreenKeyboard 1.0 onScreenKeyboard/qmldir
+overlay 1.0 overlay/qmldir
+overview 1.0 overview/qmldir
+polkit 1.0 polkit/qmldir
+recordingOsd 1.0 recordingOsd/qmldir
+regionSelector 1.0 regionSelector/qmldir
+rest 1.0 rest/qmldir
+screenCorners 1.0 screenCorners/qmldir
+sessionScreen 1.0 sessionScreen/qmldir
+shellUpdate 1.0 shellUpdate/qmldir
+tilingOverlay 1.0 tilingOverlay/qmldir
+wallpaperLauncher 1.0 wallpaperLauncher/qmldir
+wallpaperSelector 1.0 wallpaperSelector/qmldir
+workspaceStrip 1.0 workspaceStrip/qmldir
