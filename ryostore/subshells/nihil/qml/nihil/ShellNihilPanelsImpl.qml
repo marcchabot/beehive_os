@@ -1,16 +1,16 @@
 pragma ComponentBehavior: Bound
 
-import shared.lock
-import shared.mascot
-import shared.regionSelector
-import shared.overlay
+import "../shared/lock"
+import "../shared/mascot"
+import "../shared/regionSelector"
+import "../shared/overlay"
 
 import QtQuick
 import Quickshell
 import nihil
 import common
 import services
-import services.deferred
+import "../services/deferred"
 import polkit
 import dock
 

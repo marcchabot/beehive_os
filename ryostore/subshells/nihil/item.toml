@@ -1,7 +1,7 @@
 #:schema ../../schema/item.schema.json
 id = "nihil"
 name = "niHIL"
-version = "0.5.6"
+version = "0.5.7"
 summary = "niHIL: glass panes subshell — port de la famille NiHiL de iNiR"
 description = """Port adapté pour Ryoku de la famille NiHiL du shell iNiR (snowarch).
 Barre flottante en verre sur n'importe quel bord, dashboard à pages, lock screen
@@ -28,7 +28,7 @@ barEntry = "qml/nihil/bar/NihilBar.qml"
 standaloneBar = true
 frameHost = "primary"
 owns = ["notifications", "osd"]
-modules = ["nihil", "common", "services", "shared"]
+modules = ["nihil", "common", "services", "shared", "dock", "polkit"]
 shared = []
 
 [shell.settings]

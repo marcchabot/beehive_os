@@ -9,8 +9,8 @@ import Quickshell.Widgets
 import nihil
 import common
 import services
-import ../style
-import ../state
+import "../style"
+import "../state"
 import "BarParts.js" as Parts
 
 // The bar: a strip of glass along one edge in three zones (start, centre, end). Each part (NiHiL's key, the

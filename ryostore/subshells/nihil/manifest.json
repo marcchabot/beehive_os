@@ -46,8 +46,8 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "ff490598e8bffe2569b25cca666acc6fbb5541367350fcf493ba2497d6b97465",
-      "size": 2218,
+      "sha256": "341a4048be949e091742a192fff2812e7e0a4e3a3a2b58864f06990f73c9e061",
+      "size": 2236,
       "source": "item.toml"
     },
     {
@@ -2787,6 +2787,38 @@
       "source": "qml/common/widgets/widgetCanvas/WidgetCanvas.qml"
     },
     {
+      "destination": "qml/dock/DockPreview.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "f284d08373e7384170e9abdbc5029387a2312b2e54c47b5c383bcd842884c8e2",
+      "size": 8106,
+      "source": "qml/dock/DockPreview.qml"
+    },
+    {
+      "destination": "qml/dock/DockStrip.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "1ce0bd39a6eca26fe66c2c716bac2b84b1c6526cda9d5538d92029b166afbee0",
+      "size": 22875,
+      "source": "qml/dock/DockStrip.qml"
+    },
+    {
+      "destination": "qml/dock/NihilDock.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "114b4a82ec7b62b3067696002c66ed7767a8f446350410a06ce89fec19063c00",
+      "size": 15605,
+      "source": "qml/dock/NihilDock.qml"
+    },
+    {
+      "destination": "qml/dock/qmldir",
+      "install": true,
+      "mode": "0644",
+      "sha256": "a893b7f0a3b997407ccc669f12c0fafc6ad900869ad8895c3316344562116961",
+      "size": 100,
+      "source": "qml/dock/qmldir"
+    },
+    {
       "destination": "qml/nihil/GlobalStates.qml",
       "install": true,
       "mode": "0644",
@@ -2830,8 +2862,8 @@
       "destination": "qml/nihil/ShellNihilPanelsImpl.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "4e55daaf89d31396cc876eb646c5de6f77ff810f77dd25c8d68b7b0a879cffe3",
-      "size": 3993,
+      "sha256": "8c9a78c1f5a8be53323f7cbcb1aa3eb9101c96de0d0ef37168991c190eda6357",
+      "size": 4018,
       "source": "qml/nihil/ShellNihilPanelsImpl.qml"
     },
     {
@@ -2934,8 +2966,8 @@
       "destination": "qml/nihil/bar/NihilBar.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "1fc6c4fcb39406ae6ff78ad3dec774330eea0f001cd12bfca06c444296e6802c",
-      "size": 37771,
+      "sha256": "3d17ec38d64fd7d6b788ef99f94ec71ff2b701519b788e0bc2072c466c0499ed",
+      "size": 37775,
       "source": "qml/nihil/bar/NihilBar.qml"
     },
     {
@@ -4465,6 +4497,30 @@
       "sha256": "ec3bdd4ccfe414dc19d1d558e0b4ca7e67d2de546ed48d3acdd4aec09c60c527",
       "size": 5248,
       "source": "qml/plugin.json"
+    },
+    {
+      "destination": "qml/polkit/NihilPolkit.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "b230c4ad0c1c959aa2794e4d0446f7b90ded391e7ee7db2e72825791603e1472",
+      "size": 1253,
+      "source": "qml/polkit/NihilPolkit.qml"
+    },
+    {
+      "destination": "qml/polkit/NihilPolkitCard.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "e075092f9fd4671e74aa647faf9db416f7646da25f1d8feeb774dfa3804d958e",
+      "size": 3909,
+      "source": "qml/polkit/NihilPolkitCard.qml"
+    },
+    {
+      "destination": "qml/polkit/qmldir",
+      "install": true,
+      "mode": "0644",
+      "sha256": "d74b581833fabdeddde00dc49bbd79d00eb92eb05c452c74e804c25af54a6c3a",
+      "size": 86,
+      "source": "qml/polkit/qmldir"
     },
     {
       "destination": "qml/qmldir",
@@ -8398,7 +8454,7 @@
   "id": "nihil",
   "parts": {
     "bar": {
-      "bytes": 6099392,
+      "bytes": 6147855,
       "files": [
         "qml/GlobalStates.qml",
         "qml/common/AiProviderPresets.qml",
@@ -8570,14 +8626,19 @@
         "qml/common/widgets/shapes/shapes/rounded-polygon.js",
         "qml/common/widgets/shapes/shapes/utils.js",
         "qml/nihil/GlobalStates.qml",
+        "qml/nihil/NihilConfigSchema.qml",
         "qml/nihil/assets/fonts/Geist.ttf",
         "qml/nihil/bar/BarParts.js",
         "qml/nihil/bar/NihilBar.qml",
         "qml/nihil/bar/NihilTrayMenu.qml",
+        "qml/nihil/state/NihilProfiles.js",
+        "qml/nihil/state/NihilState.qml",
         "qml/nihil/style/Glyphs.js",
+        "qml/nihil/style/NAppIcon.qml",
         "qml/nihil/style/NFold.qml",
         "qml/nihil/style/NGlass.qml",
         "qml/nihil/style/NIcon.qml",
+        "qml/nihil/style/NLogo.qml",
         "qml/nihil/style/NPopup.qml",
         "qml/nihil/style/NText.qml",
         "qml/nihil/style/NihilStyle.qml",
@@ -8885,7 +8946,7 @@
       ]
     },
     "core": {
-      "bytes": 34403,
+      "bytes": 34607,
       "files": [
         "LICENSE",
         "NOTICE",
@@ -8900,6 +8961,7 @@
         "qml/common/utils/qmldir",
         "qml/common/widgets/qmldir",
         "qml/common/widgets/shapes/qmldir",
+        "qml/dock/qmldir",
         "qml/nihil/apps/qmldir",
         "qml/nihil/background/qmldir",
         "qml/nihil/bar/qmldir",
@@ -8926,6 +8988,7 @@
         "qml/nihil/wallpapers/qmldir",
         "qml/nihil/welcome/qmldir",
         "qml/nihil/widgets/qmldir",
+        "qml/polkit/qmldir",
         "qml/services/ai/qmldir",
         "qml/services/deferred/qmldir",
         "qml/services/network/qmldir",
@@ -9009,7 +9072,7 @@
       ]
     },
     "desktop": {
-      "bytes": 10350407,
+      "bytes": 10402388,
       "files": [
         "data/presets/nihil-default.json",
         "preview.webp",
@@ -9346,6 +9409,9 @@
         "qml/common/widgets/widgetCanvas/AbstractOverlayWidget.qml",
         "qml/common/widgets/widgetCanvas/AbstractWidget.qml",
         "qml/common/widgets/widgetCanvas/WidgetCanvas.qml",
+        "qml/dock/DockPreview.qml",
+        "qml/dock/DockStrip.qml",
+        "qml/dock/NihilDock.qml",
         "qml/nihil/GlobalStates.qml",
         "qml/nihil/NihilConfigSchema.qml",
         "qml/nihil/NihilFamilyStyle.qml",
@@ -9530,6 +9596,8 @@
         "qml/nihil/widgets/NihilWidgetLook.qml",
         "qml/nihil/widgets/NihilWorldClockFace.qml",
         "qml/plugin.json",
+        "qml/polkit/NihilPolkit.qml",
+        "qml/polkit/NihilPolkitCard.qml",
         "qml/qmldir",
         "qml/services/Ai.qml",
         "qml/services/AppCatalog.qml",
@@ -9955,7 +10023,9 @@
       "nihil",
       "common",
       "services",
-      "shared"
+      "shared",
+      "dock",
+      "polkit"
     ],
     "owns": [
       "notifications",
@@ -9972,5 +10042,5 @@
     },
     "standaloneBar": true
   },
-  "version": "0.5.6"
+  "version": "0.5.7"
 }
