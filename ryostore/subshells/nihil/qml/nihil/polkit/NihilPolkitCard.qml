@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import ../style
+import "../style"
 
 // The screen dimmed and one pane of glass in its middle: what asks, why, the password, Cancel and Allow. Escape cancels;
 // a wrong password clears the field and keeps the pane.

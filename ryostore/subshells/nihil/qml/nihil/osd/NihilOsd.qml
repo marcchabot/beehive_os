@@ -5,7 +5,7 @@ import Quickshell
 import nihil
 import services
 import common
-import ../style
+import "../style"
 
 // Volume and brightness, on a tag pulled from the band when a level moves: the icon, the level and the number. The hand
 // keeps it out and can set the level on it.

@@ -6,9 +6,9 @@ import Quickshell.Io
 import nihil
 import common
 import shared.background
-import ../stage as NihilStageModule
-import ../overview as NihilOverviewModule
-import ../state
+import "../stage" as NihilStageModule
+import "../overview" as NihilOverviewModule
+import "../state"
 
 // NiHiL's first frame: the bar and the dashboard, the desktop, the overview and its commands.
 Item {

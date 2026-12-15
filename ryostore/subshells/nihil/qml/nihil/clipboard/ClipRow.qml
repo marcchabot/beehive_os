@@ -4,7 +4,7 @@ import QtQuick
 import services
 import services.deferred
 import common
-import ../style
+import "../style"
 
 // One copied thing on one line. The marked one stands solid in the light; what it holds is read beside the list.
 MouseArea {

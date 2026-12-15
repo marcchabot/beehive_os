@@ -4,8 +4,8 @@ import QtQuick
 import Quickshell.Widgets
 import services
 import common
-import ../style
-import ../state
+import "../style"
+import "../state"
 import "../state/NihilProfiles.js" as Profiles
 
 // The four whole desktop layouts: wear one, keep the current desktop over it, or take it back to how it came. A profile

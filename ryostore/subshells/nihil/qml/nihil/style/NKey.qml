@@ -1,5 +1,5 @@
 import QtQuick
-import ../style
+import "../style"
 
 // A round key, solid in the light while on, its word under it.
 MouseArea {

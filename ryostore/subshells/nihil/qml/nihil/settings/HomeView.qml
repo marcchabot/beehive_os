@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import ../style
+import "../style"
 import "NihilOptions.js" as Options
 import "../state/NihilProfiles.js" as Profiles
 

@@ -2,7 +2,7 @@ import QtQuick
 import Quickshell
 import services
 import common
-import ../style
+import "../style"
 
 // NiHiL's Settings as its own window. It draws no frame of its own besides the view's head (move, fill the screen,
 // close), so it looks the same under Niri and Umbriel, which leave decorations to the app.

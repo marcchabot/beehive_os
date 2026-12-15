@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // The cities: side by side, each its name, its time large and how far it is; in rows when there are many or room for
 // more. One city alone fills the card at any size. A city where it is night steps back a shade.

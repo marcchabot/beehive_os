@@ -5,8 +5,8 @@ import Quickshell.Widgets
 import services
 import common
 import common.widgets
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // The web beside the folder: pictures (Wallhaven, Commons, Konachan, yande.re) or live wallpapers (MotionBGs, MoeWalls,
 // LiveWallpapers4Free), found by words or, with none, each catalog's best or newest.

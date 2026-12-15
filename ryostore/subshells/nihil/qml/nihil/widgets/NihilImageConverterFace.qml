@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // A place to drop pictures on NiHiL's glass: the well says what a drop does and how the work goes, the keys under it
 // pick what the pictures become. Large leads with that format in Geist, as NiHiL leads a surface.

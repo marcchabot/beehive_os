@@ -1,6 +1,6 @@
 import QtQuick
 import Quickshell
-import ../style
+import "../style"
 
 // A level as a ruler: the dial's ticks laid along a line, lit up to the level, the needle where it stands. Ticks rise
 // under the pointer. `moved` follows the hand, `seekRequested` is where it let go. With no `handled` it only shows.

@@ -5,8 +5,8 @@ import Quickshell
 import Quickshell.Wayland
 import nihil
 import services
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // A window pinned as a floating thumbnail. It rests on one of eight spots round the free area of its screen (the corners
 // and the middle of each side), clear of the bar and of a dock that keeps its room. Drag it: it follows the pointer

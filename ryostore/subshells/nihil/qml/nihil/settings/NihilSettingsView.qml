@@ -8,7 +8,7 @@ import services
 import common
 import common.widgets as Shared
 import nihil
-import ../style
+import "../style"
 import shared.background.widgets
 import nihil
 import "NihilOptions.js" as Options

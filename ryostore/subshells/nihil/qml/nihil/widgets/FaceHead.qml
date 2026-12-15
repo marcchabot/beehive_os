@@ -1,5 +1,5 @@
 import QtQuick
-import ../style
+import "../style"
 
 // A face's head: its glyph in the accent, what it is, and one short fact at the right. `keys` holds what acts on it.
 Item {

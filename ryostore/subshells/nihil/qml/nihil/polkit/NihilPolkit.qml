@@ -6,7 +6,7 @@ import Quickshell.Wayland
 import nihil
 import services
 import common
-import ../style
+import "../style"
 
 // A request for a password from the system: built only while one is open, on the screen in use when it came.
 Scope {

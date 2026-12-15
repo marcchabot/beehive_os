@@ -5,7 +5,7 @@ import QtQuick.Effects
 import Quickshell.Widgets
 import services
 import common.glyph
-import ../style
+import "../style"
 
 // A choice of looks, each drawn as what it gives instead of named in a list: `art` "glass" lays a pane of every material
 // over the wallpaper, "pattern" paints every pattern, "hand" takes the wallpaper apart with every glyph. The arrows walk them, as in any of the family's choices.

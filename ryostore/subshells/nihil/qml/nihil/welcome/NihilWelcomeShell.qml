@@ -5,7 +5,7 @@ import services
 import common
 import common.glyph
 import nihil.welcome
-import ../style
+import "../style"
 
 // The wizard in NiHiL: a pane of its glass, the bar standing at the left with a place for each step, light words, and the
 // dial's ruler counting the way.

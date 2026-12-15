@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import ../style
+import "../style"
 
 // What comes next: small leads with the next event alone; larger lists them, each with its calendar's colour, what
 // it is and when.

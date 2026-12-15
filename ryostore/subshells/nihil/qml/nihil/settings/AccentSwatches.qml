@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell.Widgets
 import services
-import ../style
+import "../style"
 
 // The accents as swatches, drawn on the sheet or over a picture: white is the text colour, the wallpaper accent shows the
 // picture it comes from. With the keys, Left and Right move the choice.

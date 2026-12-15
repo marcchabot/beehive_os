@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // The list: what is left in the head, a ring to tick each task, a cross to drop it under the pointer, and a field that
 // opens under the head for the next one.

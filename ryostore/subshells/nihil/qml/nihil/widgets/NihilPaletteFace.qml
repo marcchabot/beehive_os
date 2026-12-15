@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // Five colours read from the wallpaper, the song's cover, or dealt at random. A press copies one; the right button keeps
 // it through the next read. Large names each and offers where they come from.

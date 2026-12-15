@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import nihil
 import services
-import ../style
+import "../style"
 
 Item {
     id: root

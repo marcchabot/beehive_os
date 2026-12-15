@@ -7,8 +7,8 @@ import Quickshell.Wayland
 import nihil
 import common
 import services
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // What the compositor's overview stands on. Niri draws this surface in its backdrop, behind the workspaces it shrinks:
 // the wallpaper, blurred and dimmed under a soft vignette, or NiHiL's pattern. Nothing here takes input.

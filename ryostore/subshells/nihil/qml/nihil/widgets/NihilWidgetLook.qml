@@ -5,7 +5,7 @@ import common
 import common.functions
 import services
 import shared.background.widgets
-import ../style
+import "../style"
 
 // Shared controls, guides and unfaced artwork follow NiHiL, not the active Material preset.
 WidgetLook {

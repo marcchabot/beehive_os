@@ -1,6 +1,6 @@
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // The month in the accent, the day of the month large, its weekday beside it and, with room, how far the year has gone.
 NihilWidgetFace {

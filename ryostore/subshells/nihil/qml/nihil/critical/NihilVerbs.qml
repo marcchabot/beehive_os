@@ -1,7 +1,7 @@
 import QtQuick
 import nihil
 import services
-import ../state
+import "../state"
 
 // How NiHiL answers the shell's shared verbs. The overview's is the shell's launcher key (Super+Space), so it opens
 // NiHiL's launcher; the task view is the overview of the windows.

@@ -4,7 +4,7 @@ import QtQuick
 import Quickshell.Widgets
 import services
 import common
-import ../style
+import "../style"
 
 // One notification on its plate: the app's mark, the summary, the body, a picture if it brought one, then its actions.
 // A click opens it, resting on it keeps it, the round key lets it go.

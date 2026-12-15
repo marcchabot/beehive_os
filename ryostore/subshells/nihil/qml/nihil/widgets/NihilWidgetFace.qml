@@ -7,7 +7,7 @@ import Quickshell.Widgets
 import nihil
 import services
 import shared.background.widgets
-import ../style
+import "../style"
 
 // A desktop widget on NiHiL's glass: the plate the widget's material asks for, the content inside it, and the page turn
 // of a stack. Faces only lay out what they say.

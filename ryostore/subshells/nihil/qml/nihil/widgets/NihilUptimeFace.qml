@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // How long the machine has been on: hours and minutes as the figure, when it started, and today's hours with the
 // session drawn over them up to now. Large adds when it started, its hours today and the day of the session.

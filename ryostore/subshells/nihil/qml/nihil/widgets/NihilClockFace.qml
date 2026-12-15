@@ -1,7 +1,7 @@
 import QtQuick
 import services
 import common
-import ../style
+import "../style"
 
 // The hour, tight and large, with the weekday over it in the accent and the date, and the weather with room, under it.
 NihilWidgetFace {

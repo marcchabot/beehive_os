@@ -8,7 +8,7 @@ import common
 import common.glyph
 import common.widgets
 import services
-import ../style
+import "../style"
 
 // Media: what plays. The cover stands on a glow of its own colours, with the title, the timeline, the keys, the sound and
 // the players there are to switch between. A panel of its own puts the cover beside the title; the dashboard sets it large

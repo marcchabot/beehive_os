@@ -9,8 +9,8 @@ import services
 import common
 import common.functions
 import common.models.quickToggles
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // Quick settings: the sound, microphone and screen dials across the top; under them Wi-Fi and Bluetooth, six round keys
 // and what plays. What is on is solid in the accent. A radio's arrow, the name under a dial or a right click on it opens

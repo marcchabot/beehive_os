@@ -5,7 +5,7 @@ import nihil
 import services
 import common
 import shared.background.widgets
-import ../style
+import "../style"
 
 // What a desktop widget wears while the desktop is arranged under NiHiL (the family's part `widgetOutfit`): under the
 // pointer a hairline and its name; chosen, a lit ring and a floating pill of glass (its name, S M L, the plate, its

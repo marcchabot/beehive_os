@@ -6,8 +6,8 @@ import services
 import common
 import common.functions
 import common.widgets
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // The wallpapers: the marked one large, moving if it moves, with light or dark for the colours taken from it, over the
 // folder in a panel of its own and beside it in the dashboard. The shelf holds the folder's own folders, then its

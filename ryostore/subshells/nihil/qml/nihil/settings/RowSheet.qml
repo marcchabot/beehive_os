@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import Quickshell
-import ../style
+import "../style"
 
 // A section's rows on the sheet, a hairline between one and the next. Each row is kept by what it sets, so one that comes
 // or goes with another's choice leaves the rest standing, with the keys where they were.

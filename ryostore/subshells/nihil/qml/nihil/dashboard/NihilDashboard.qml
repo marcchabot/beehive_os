@@ -7,8 +7,8 @@ import nihil
 import common
 import common.functions
 import services
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // The dashboard: one pane of glass beside the bar that holds every page of NiHiL. The sidebar lists the pages, the
 // person and the ways out; the rest is the page. The pane keeps one size for every page (`nihil.dashboard.width` and

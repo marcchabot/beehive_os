@@ -10,7 +10,7 @@ import common
 import common.functions
 import common.glyph
 import shared.lock
-import ../style
+import "../style"
 
 // The lock: the time at the heart of a ring of sixty ticks. At rest the ring tells the minute; each key typed lights more
 // of it, and a wrong password turns it red. What the computer is doing and the ways out wait in the corners.

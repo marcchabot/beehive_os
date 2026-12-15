@@ -1,7 +1,7 @@
 import QtQuick
 import services
 import common.functions
-import ../style
+import "../style"
 
 Item {
     visible: false

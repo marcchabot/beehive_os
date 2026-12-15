@@ -8,7 +8,7 @@ import services
 import common
 import shared.background.edit
 import shared.background.widgets
-import ../style
+import "../style"
 
 Scope {
     id: scope

@@ -6,8 +6,8 @@ import services
 import common
 import shared.background.edit
 import shared.background.widgets
-import ../style
-import ../edit
+import "../style"
+import "../edit"
 
 // The registry is the source of truth for both the editor and Settings.
 NScroller {

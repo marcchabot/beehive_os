@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import common
-import ../style
+import "../style"
 
 Item {
     id: desk

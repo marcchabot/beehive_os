@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // The app grid: pages of launchers and folders, filling the room it is given. The arrows walk the tiles, the wheel and the
 // page keys turn the pages. A tile let go on the middle of another makes a folder, on its edge it takes that place.

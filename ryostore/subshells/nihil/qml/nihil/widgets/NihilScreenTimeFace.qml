@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import ../style
+import "../style"
 
 // Today at the screen: the total as the figure, the day's hours as bars up to now, and the apps that held it, each
 // with its share. Off, it says so and turns it on in one press.

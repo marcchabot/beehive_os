@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell
 import services
-import ../style
+import "../style"
 
 // A tray app's own menu on NiHiL's glass: its entries, marks, icons and submenus (walked in place, with a way back),
 // under the icon that asked. Arrows move, Enter takes, Left goes back; a click outside or Escape closes it.

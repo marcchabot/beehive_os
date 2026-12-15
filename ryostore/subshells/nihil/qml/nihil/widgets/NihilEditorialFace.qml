@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // Words set as NiHiL sets a surface's lead: Geist large, thin and tight. Poster leads with the caption, Quote centres the
 // words under a quotation mark, Label hangs them on the accent's rule. Each text keeps the colour the person gave it.

@@ -1,5 +1,5 @@
 import QtQuick
-import ../style
+import "../style"
 
 // A level on a face, in the face's inks. With `seekable` the hand picks a point on it, as NSlider's knob does: the run
 // follows the hand and `picked` says where (0 to 1) once it lets go; the arrow keys step it.

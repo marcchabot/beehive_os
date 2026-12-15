@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import ../style
+import "../style"
 
 // The month: today's number large beside its weekday and month, the weeks under them, a dot on a day with something
 // written on it, and what comes next at the foot. The wheel, the arrows or the chevrons walk the months; a tap on the

@@ -7,8 +7,8 @@ import common
 import common.functions
 import common.widgets
 import common.glyph
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // One place on the shelf. A wallpaper is its cached thumbnail, and one that moves plays once the pointer rests on it; a
 // folder is the first picture it holds, its name and how many it holds. The marked one wears the light, the one in use

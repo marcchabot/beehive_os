@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // A choice of a few, in pills that wrap: the words stay whole in every language. Options are [value, label, glyph].
 Flow {

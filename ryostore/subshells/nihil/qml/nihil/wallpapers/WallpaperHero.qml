@@ -7,7 +7,7 @@ import common
 import common.functions
 import common.widgets
 import common.glyph
-import ../style
+import "../style"
 
 // The marked wallpaper, large and moving as it moves on the desktop, or the marked folder as the first picture it holds,
 // with its name and how many it holds. A new one keeps the last on show until it is decoded, and walking past a moving

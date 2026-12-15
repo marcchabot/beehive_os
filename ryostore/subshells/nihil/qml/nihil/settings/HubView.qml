@@ -4,7 +4,7 @@ import QtQuick
 import QtQuick.Layouts
 import services
 import common
-import ../style
+import "../style"
 
 // The Hub owns catalogue state. This page owns only navigation and a bounded shelf of delegates.
 Item {

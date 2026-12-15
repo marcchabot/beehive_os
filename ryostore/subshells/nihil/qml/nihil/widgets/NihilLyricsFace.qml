@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 import "../../common/functions/LyricsMath.js" as LyricsMath
 
 // The song sung along: the line before, small and dim; the sung line large, its words lighting as they are sung; the

@@ -5,7 +5,7 @@ import services
 import common.functions
 import common.widgets
 import shared.background.widgets.visualizer
-import ../style
+import "../style"
 
 // The spectrum on NiHiL's glass, drawn as the visualizer's options set it, in the face's accent (or the album's colours).
 // It runs to the plate's edges; Medium and Large name what plays above it, and with nothing playing the face says so.

@@ -1,7 +1,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-import ../style
+import "../style"
 
 // The shelf's Style page: every widget at once (`NihilWidgetStyle`), scrolled when it runs past the shelf.
 Item {

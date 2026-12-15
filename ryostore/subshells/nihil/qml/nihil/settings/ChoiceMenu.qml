@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // Long choices are searched and virtualised, including time zones and icon themes.
 FocusScope {

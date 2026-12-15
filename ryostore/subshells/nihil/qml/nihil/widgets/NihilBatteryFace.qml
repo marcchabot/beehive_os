@@ -1,6 +1,6 @@
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // The charge as a number over its line. The line turns to the error colour only when the battery is low and not charging.
 NihilWidgetFace {

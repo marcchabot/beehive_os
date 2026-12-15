@@ -4,8 +4,8 @@ import QtQuick
 import Quickshell
 import common
 import services
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // What a right click on an icon of the dash or the dock offers: the app's name, a new window and its own actions, pinning,
 // and what can be done to its windows. `app` is the entry; empty closes the menu.

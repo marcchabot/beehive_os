@@ -4,8 +4,8 @@ import QtQuick
 import Quickshell
 import common
 import services
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // The dash: pinned and running apps on a strip of glass, and the key to the app grid.
 NGlass {

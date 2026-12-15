@@ -1,5 +1,5 @@
 import QtQuick
-import ../style
+import "../style"
 
 // What a face says while it has nothing to show: what is missing and, when there is room, what brings it.
 Column {

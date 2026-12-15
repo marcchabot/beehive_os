@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // Focus, the stopwatch and the timer. The one that runs leads with its time large, how far it is, and its keys; the
 // others wait beside it (medium) or under it (large), each one press from running.

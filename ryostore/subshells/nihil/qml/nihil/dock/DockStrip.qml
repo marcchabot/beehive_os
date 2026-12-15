@@ -4,8 +4,8 @@ import QtQuick
 import Quickshell
 import common
 import services
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // The dock's strip of glass: the pinned apps, a hairline, the running ones, the key to the app grid. Icons swell under
 // the pointer, a pinned icon dragged along the strip takes a new place, an app clicked without a window bounces until

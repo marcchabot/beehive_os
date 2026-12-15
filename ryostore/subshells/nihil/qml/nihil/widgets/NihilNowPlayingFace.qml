@@ -7,7 +7,7 @@ import Quickshell.Widgets
 import services
 import common
 import common.glyph
-import ../style
+import "../style"
 import shared.mediaControls.components
 
 // What plays, as NiHiL's Media page shows it: the cover on a glow of its own colours, the title, a timeline the hand

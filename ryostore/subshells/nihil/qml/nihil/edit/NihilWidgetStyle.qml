@@ -5,7 +5,7 @@ import nihil
 import services
 import common
 import shared.background.widgets
-import ../style
+import "../style"
 
 // Every widget at once, as the shelf's Style page and Settings show it: the design they wear, the glass NiHiL's faces
 // stand on, what every widget shares, the rows of the other designs, and the lock. A row shows only while a widget on

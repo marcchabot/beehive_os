@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // One place in the grid: an app, or a folder showing what it holds. The place lights from below under the pointer or the keys.
 // A press and a drag carries the tile; `dropped` says where it landed.

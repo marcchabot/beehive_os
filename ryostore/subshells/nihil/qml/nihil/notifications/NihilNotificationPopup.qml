@@ -5,7 +5,7 @@ import Quickshell.Services.Notifications
 import nihil
 import services
 import common
-import ../style
+import "../style"
 
 // What just arrived, on a tag pulled from the band: a plate for each.
 Item {

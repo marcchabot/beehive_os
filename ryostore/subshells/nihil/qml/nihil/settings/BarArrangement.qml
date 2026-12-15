@@ -4,7 +4,7 @@ import QtQuick
 import services
 import common
 import common.widgets
-import ../style
+import "../style"
 import "../bar/BarParts.js" as Parts
 
 Item {

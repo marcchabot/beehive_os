@@ -6,9 +6,9 @@ import Quickshell.Wayland
 import nihil
 import common
 import services
-import ../style
-import ../state
-import ../overview
+import "../style"
+import "../state"
+import "../overview"
 
 // The dock: a strip of glass on an edge of each screen with the pinned and running apps (DockStrip). Resting on an
 // icon shows the app's windows over it (DockPreview); a right click opens its menu. It stays through the compositor's

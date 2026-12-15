@@ -5,7 +5,7 @@ import nihil
 import services
 import common
 import common.functions
-import ../style
+import "../style"
 
 // The way out: a selector you turn. Five ways stand round a ring and the light follows the chosen one; its name is at the
 // heart. The pointer, the wheel or the arrows turn it, Enter or a click goes.

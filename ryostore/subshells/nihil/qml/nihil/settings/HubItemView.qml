@@ -5,7 +5,7 @@ import QtQuick.Layouts
 import services
 import common
 import common.functions
-import ../style
+import "../style"
 
 // An item's own place in Settings. Metadata, install state and links all come from Hub.
 NScroller {

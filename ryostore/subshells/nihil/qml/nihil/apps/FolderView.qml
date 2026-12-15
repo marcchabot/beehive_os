@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // An open folder: a pane of glass over the grid with its name to edit, its apps, and the key that dissolves it. An app
 // dragged off the pane leaves the folder. A click outside or Escape closes it.

@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import Quickshell
 import services
-import ../style
+import "../style"
 
 // A page of options: each section's name over its rows, on the sheet itself. A section may be a whole group of the compositor's
 // settings, as Niri or Umbriel can do them now; the screen's section also picks which screen it sets.

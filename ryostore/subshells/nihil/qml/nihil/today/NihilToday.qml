@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // The day, on the slab pulled from under the clock: the month and what comes next, then what arrived, newest first. A
 // panel of its own stacks them; the dashboard sets them side by side.

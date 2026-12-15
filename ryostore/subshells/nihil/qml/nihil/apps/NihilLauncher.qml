@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import common
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // The launcher, a page of the sheet: the search on top, the kinds of app under it and the grid. Typing turns the grid into
 // what was found. The field keeps the keys the whole time and steers whatever is on show. A panel of its own is as large

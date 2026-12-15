@@ -6,8 +6,8 @@ import Quickshell.Wayland
 import nihil
 import common
 import services
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // NiHiL's parts over the compositor's own overview, on one screen. The compositor draws the workspaces and the live
 // windows (their motion, drags between workspaces, a window opening or closing), so nothing here can lag behind them.

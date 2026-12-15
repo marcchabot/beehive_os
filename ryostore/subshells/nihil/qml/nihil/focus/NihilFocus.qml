@@ -4,7 +4,7 @@ import QtQuick
 import nihil
 import common
 import services
-import ../style
+import "../style"
 
 // Focus: the work at hand. A timer you start in one press (Pomodoro or a countdown), the tasks and a note that saves as
 // you write. Everything lives in the shell's own Todo, timers and notepad, so it is the same list and the same note in

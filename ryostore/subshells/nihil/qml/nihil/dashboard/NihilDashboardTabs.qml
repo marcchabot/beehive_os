@@ -6,8 +6,8 @@ import nihil
 import services
 import common
 import common.functions
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 FocusScope {
     id: root

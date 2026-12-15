@@ -4,7 +4,7 @@ import QtQuick
 import nihil
 import services
 import common
-import ../style
+import "../style"
 
 Item {
     id: root

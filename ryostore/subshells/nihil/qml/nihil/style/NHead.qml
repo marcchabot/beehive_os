@@ -1,5 +1,5 @@
 import QtQuick
-import ../style
+import "../style"
 
 // What names a part of a panel: the title, what it counts beside it, and its keys at the end.
 Item {

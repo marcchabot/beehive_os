@@ -6,12 +6,12 @@ import Quickshell.Wayland
 import nihil
 import common
 import services
-import ../style
-import ../state
-import ../bar
-import ../dashboard
-import ../osd
-import ../notifications
+import "../style"
+import "../state"
+import "../bar"
+import "../dashboard"
+import "../osd"
+import "../notifications"
 
 // What NiHiL stands on one screen: the bar along its edge, the dashboard beside it while a page is open, the level and
 // what just arrived as tags of glass, and the hint that names the key under the pointer. One layer surface; the room

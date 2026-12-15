@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // The one head of a category: its name and real controls on the sheet, the wallpaper coming apart beside them.
 Item {

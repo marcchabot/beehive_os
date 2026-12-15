@@ -4,7 +4,7 @@ import QtQuick
 import Quickshell.Io
 import services
 import common.functions
-import ../style
+import "../style"
 import "NihilOptions.js" as Options
 
 // NiHiL's own sheet: its mark, its version and what it is; then every option that differs from how it came, page by page,

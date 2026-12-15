@@ -1,5 +1,5 @@
 import QtQuick
-import ../style
+import "../style"
 
 // A key on a face, in the face's own inks so it reads on glass and bare on the wallpaper: a glyph, a word, or both.
 // `lit` fills it with the accent (what runs, what is chosen).

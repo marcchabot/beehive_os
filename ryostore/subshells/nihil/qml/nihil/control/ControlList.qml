@@ -6,7 +6,7 @@ import Quickshell.Bluetooth
 import services
 import common
 import common.models.quickToggles
-import ../style
+import "../style"
 
 // What a control leads to: the Wi-Fi networks, the Bluetooth devices, the sound outputs and inputs, the cable or the
 // battery. A locked network asks for its password in place. `direct` is a panel of its own, `plain` a list with no head,

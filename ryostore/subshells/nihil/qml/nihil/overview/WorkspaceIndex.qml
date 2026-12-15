@@ -3,8 +3,8 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import common
 import services
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // The workspaces of one screen as a list: the icons of what lives there and its name. The active one sits on a raised
 // plate; a click goes there, the wheel walks through them. Short of room, the list keeps the icons only.

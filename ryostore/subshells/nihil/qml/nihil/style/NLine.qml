@@ -1,5 +1,5 @@
 import QtQuick
-import ../style
+import "../style"
 
 // One row of a list: its glyph, its name and, at the end, how it stands. The one in use wears the accent on its glyph
 // and a check at the end.

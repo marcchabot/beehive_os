@@ -5,7 +5,7 @@ import Quickshell.Io
 import services
 import services.deferred
 import common
-import ../style
+import "../style"
 
 // What the marked entry really holds: the whole text or the picture, read from the history once the marks stop moving.
 Item {

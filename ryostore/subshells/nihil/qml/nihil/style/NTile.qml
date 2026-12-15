@@ -1,7 +1,7 @@
 import QtQuick
 import services
 import common
-import ../style
+import "../style"
 
 // What is on or off, with its name and how it stands: solid in the light while on. `listed` ends it with the key that
 // opens its list.

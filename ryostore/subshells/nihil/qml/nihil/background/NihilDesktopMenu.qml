@@ -5,7 +5,7 @@ import Quickshell
 import nihil
 import services
 import common
-import ../style
+import "../style"
 
 // The desktop's right-click menu under NiHiL, handed to the shared Background as its part `desktopMenu`: dense glass
 // at the pointer. On the desktop it offers Settings, the wallpaper and arranging; while arranging, the grid and Done.

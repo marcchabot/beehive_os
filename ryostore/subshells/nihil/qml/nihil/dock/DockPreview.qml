@@ -4,9 +4,9 @@ import QtQuick
 import Quickshell
 import common
 import services
-import ../style
-import ../state
-import ../overview
+import "../style"
+import "../state"
+import "../overview"
 
 // What an app in the dock holds, shown beside its icon after a moment: its name, and a picture of each of its windows to
 // click (the middle button or the cross closes one). An app without windows, or with pictures off, shows its name alone.

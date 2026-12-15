@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // The note on NiHiL's glass: its name and length at the head, the widget's own editor under it in NiHiL's inks, and an
 // empty page that says what it is for.

@@ -5,8 +5,8 @@ import Quickshell
 import Quickshell.Io
 import services
 import common
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // What the launcher's search finds. As a list: launchers and open windows on the page itself, or only the windows, or
 // only the recent files, when that is what was asked for. As a filter: the app grid itself, narrowed in place. The search

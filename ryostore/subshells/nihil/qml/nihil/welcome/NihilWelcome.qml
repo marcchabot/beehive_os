@@ -7,7 +7,7 @@ import Quickshell.Wayland
 import nihil
 import services
 import common
-import ../style
+import "../style"
 
 // NiHiL's welcome at startup: the desktop goes soft behind the glass, and the lock's ring of sixty ticks fills round the
 // greeting while the shell settles. Then the ring opens out, the picture comes into focus and the desktop is there. A

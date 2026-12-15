@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // How much of the span has gone: the share as the figure, what is left under it, the bar; large lists the other spans.
 NihilWidgetFace {

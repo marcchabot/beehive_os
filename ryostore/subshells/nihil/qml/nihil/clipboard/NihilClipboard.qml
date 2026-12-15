@@ -6,8 +6,8 @@ import nihil
 import services
 import services.deferred
 import common
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // What was copied: the list, and the marked entry read in full under it in a panel of its own, beside it in the
 // dashboard. The search keeps the keys: the arrows walk the rows, Enter copies the marked one and closes.

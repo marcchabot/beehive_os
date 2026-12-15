@@ -2,7 +2,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import services
-import ../style
+import "../style"
 
 // The month: its name in the accent, the days under it, today a round accent dot. The wheel or the
 // arrows turn the months; a click on the name comes back to this one.

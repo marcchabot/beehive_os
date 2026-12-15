@@ -6,7 +6,7 @@ import Quickshell.Widgets
 import nihil
 import services
 import common
-import ../style
+import "../style"
 
 // Who is here: the picture, a greeting and the name, the machine under it, and the keys to lock, to Settings and to
 // the session. Large adds how long the machine has been on, the shell, the desktop and the weather outside.

@@ -4,7 +4,7 @@ import QtQuick
 import Quickshell.Services.Notifications
 import services
 import common
-import ../style
+import "../style"
 
 // One notification kept: the app's mark, the summary and when, the body under them. A tap or Enter opens it as its
 // sender asks; the cross on the body's line, or Delete, lets it go.

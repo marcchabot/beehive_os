@@ -5,7 +5,7 @@ import QtQuick
 import Quickshell
 import services
 import common
-import ../style
+import "../style"
 import "NihilOptions.js" as Options
 
 // NiHiL's Settings while it is the one in use: its page names for everyone who opens a page by name, and the overlay

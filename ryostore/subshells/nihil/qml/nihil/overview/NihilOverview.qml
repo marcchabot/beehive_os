@@ -6,8 +6,8 @@ import Quickshell.Wayland
 import nihil
 import common
 import services
-import ../style
-import ../state
+import "../style"
+import "../state"
 
 // The overview on every screen, the hot corner that opens it, the popup that names the workspace on a switch, and the
 // windows pinned as thumbnails.

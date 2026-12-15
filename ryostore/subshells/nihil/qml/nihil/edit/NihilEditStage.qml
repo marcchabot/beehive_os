@@ -5,7 +5,7 @@ import QtQuick.Effects
 import nihil
 import services
 import common
-import ../style
+import "../style"
 
 // Arranging widgets under NiHiL: what the desktop recedes onto, and the card's edge. Loaded three times by the shared
 // Background: `under` lays the void with the person's wallpaper out of focus behind the shrunk desktop, `over` draws the

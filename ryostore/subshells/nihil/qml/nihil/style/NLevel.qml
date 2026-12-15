@@ -1,5 +1,5 @@
 import QtQuick
-import ../style
+import "../style"
 
 // A level on one line: its key, the ruler and the figure. The key is the mute where there is one (`keyed`).
 Item {

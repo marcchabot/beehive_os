@@ -4,7 +4,7 @@ import QtQuick
 import Quickshell.Widgets
 import common.widgets
 import services
-import ../style
+import "../style"
 
 // A window's picture: the last still, the live stream over it where the runtime has one, its app's icon until then.
 ClippingRectangle {

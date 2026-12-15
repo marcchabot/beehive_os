@@ -5,7 +5,7 @@ import nihil
 import services
 import common
 import shared.background.widgets
-import ../style
+import "../style"
 
 QtObject {
     id: face

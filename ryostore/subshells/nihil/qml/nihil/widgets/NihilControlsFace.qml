@@ -4,7 +4,7 @@ import QtQuick
 import Quickshell.Bluetooth
 import services
 import common
-import ../style
+import "../style"
 
 // The widget's four switches as the Control page's round keys, solid in the light while on: two by two in a square, in a
 // row when wide. A key wears its word under it while the key keeps a good size with it.

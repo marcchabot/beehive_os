@@ -3,7 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import services
 import services.deferred
-import ../style
+import "../style"
 
 // The story on now: its title as large as the room holds, where it comes from and when, keys to the one before and
 // after; large lists what comes next under it. A press opens the story.
