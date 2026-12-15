@@ -146,6 +146,12 @@ Scope {
 
         // The bar slides out of its edge and back.
         NSpring { id: barShown; to: stage.barWanted ? 1 : 0; pace: 16 }
+        onValueChanged: {
+            if (barShown.value.toFixed(2) === "0.00" || barShown.value.toFixed(2) === "1.00")
+                console.info("[stage-dbg]", "spring=" + barShown.value.toFixed(3), "barWanted=" + stage.barWanted,
+                    "barOn=" + stage.barOn, "full=" + stage.fullscreen, "vis=" + stage.visibility,
+                    "out=" + stage.outputs.length, "edge=" + stage.edge)
+        }
         readonly property real barSpace: NihilStyle.barSpace * barShown.value
 
         // A quiet dim behind the dashboard, so the page reads over anything.
