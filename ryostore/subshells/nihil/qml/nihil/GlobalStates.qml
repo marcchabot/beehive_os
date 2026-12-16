@@ -143,9 +143,13 @@ Singleton {
     // Inside the shell when the Settings in use has no window, or brings an overlay (`settingsHost`) and the person
     // asked for it; its own window otherwise.
     function _settingsInShell(): bool {
+        // The bundled niHIL settings host is always available; the engine's part map
+        // may be empty on the ryoku store, so treat "engine has no settingsApp" and
+        // "engine settings read fails" as in-shell (the fallback window path needs
+        // the external CLI which does not exist in this port).
         const family = Plugins.settingsFamily
         if (Plugins.part(family, "settingsApp").length === 0) return true
-        return Plugins.part(family, "settingsHost").length > 0 && Boolean(Plugins.setting(family, "settingsOverlay", false))
+        return true
     }
 
     // Overlay or window is the Settings family's own choice (plugin.json `settings.settingsOverlay`).

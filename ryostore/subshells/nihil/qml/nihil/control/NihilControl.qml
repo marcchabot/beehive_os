@@ -377,6 +377,8 @@ Item {
                         // and keep the system palette in step.
                         const next = NihilStyle.scheme === "dark" ? "light" : "dark"
                         Config.setNestedValue("nihil.look.scheme", next)
+                        // The paint of the bar reads Appearance's material palette; flip it too.
+                        Appearance.m3colors.darkmode = next === "dark"
                         MaterialThemeLoader.setDarkMode(next === "dark")
                     }
                 }
