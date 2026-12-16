@@ -38,11 +38,11 @@ Item {
         source: wanted ? url : ""
         active: wanted
     }
-    FamilyPartLoader { part: "style"; when: Config.ready }
-    FamilyPartLoader { part: "config"; when: Config.ready }
-    FamilyPartLoader { part: "layout"; when: Config.ready }
-    FamilyPartLoader { part: "familyTransition"; when: Config.ready }
-    FamilyPartLoader { part: "settingsHost"; when: Config.ready }
+    FamilyPartLoader { part: "NihilFamilyStyle.qml"; when: Config.ready }
+    FamilyPartLoader { part: "NihilConfigSchema.qml"; when: Config.ready }
+    FamilyPartLoader { part: "NihilLayout.qml"; when: Config.ready }
+    FamilyPartLoader { part: "NihilFamilyTransition.qml"; when: Config.ready }
+    FamilyPartLoader { part: "settings/NihilSettingsHost.qml"; when: Config.ready }
 
     component DeferredPanelLoader: LazyLoader {
         required property string identifier
