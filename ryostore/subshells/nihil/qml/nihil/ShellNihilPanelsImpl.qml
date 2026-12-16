@@ -41,7 +41,6 @@ Item {
     FamilyPartLoader { part: "NihilFamilyStyle.qml"; when: Config.ready }
     FamilyPartLoader { part: "NihilConfigSchema.qml"; when: Config.ready }
     FamilyPartLoader { part: "NihilLayout.qml"; when: Config.ready }
-    FamilyPartLoader { part: "NihilFamilyTransition.qml"; when: Config.ready }
     FamilyPartLoader { part: "settings/NihilSettingsHost.qml"; when: Config.ready }
 
     component DeferredPanelLoader: LazyLoader {
